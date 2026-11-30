@@ -34,8 +34,10 @@
   button:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
   button svg { width: 26px; height: 26px; }
   button.playing { opacity: 0.75; }
-  .say.word { font-size: 30px; color: var(--ink); margin-top: 0; }
-  .word .gu { margin-right: 18px; }
+  .named { font-size: 19px; line-height: 1.7; }
+  .named .gu, .named .de { font-size: 24px; color: var(--ink); }
+  button.inline { display: inline-grid; width: 36px; height: 36px; vertical-align: middle; margin-left: 6px; }
+  button.inline svg { width: 19px; height: 19px; }
   .gu { font-family: "Gurmukhi Sangam MN", "Gurmukhi MN", "Noto Sans Gurmukhi", "Raavi", sans-serif; }
   .de { font-family: "Kohinoor Devanagari", "Devanagari Sangam MN", "Noto Sans Devanagari", "Mangal", sans-serif; }
   p { color: var(--muted); line-height: 1.5; margin: 0 0 8px; }
@@ -55,15 +57,13 @@
       </svg>
     </button>
   </div>
-  <div class="say word">
-    <span><span class="gu" lang="pa">ਟੱਬਰ</span><span class="de" lang="hi">टब्बर</span></span>
-    <button type="button" data-clip="say-tabbar.mp3" aria-label="Hear tabbar said in Punjabi">
+  <p class="named">Named after <i>tabbar</i>, the Punjabi word for family, written
+    <span class="gu" lang="pa">ਟੱਬਰ</span> in Punjabi and <span class="de" lang="hi">टब्बर</span> in Hindi
+    <button type="button" class="inline" data-clip="say-tabbar.mp3" aria-label="Hear tabbar said in Punjabi">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>
       </svg>
-    </button>
-  </div>
-  <p>Named after <i>tabbar</i>, the Punjabi word for family, written ਟੱਬਰ in Punjabi and टब्बर in Hindi.</p>
+    </button></p>
   <p class="back"><a href="https://github.com/swapanshridhar/tabberhealth">TabberHealth on GitHub</a></p>
 </main>
 <script>
