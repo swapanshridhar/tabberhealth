@@ -106,6 +106,25 @@ def test_seed_demo(db, admin):
     heights = db.scalars(select(Vital).where(Vital.person_id == alex.id, Vital.metric == "height")).all()
     assert [v.value for v in heights] == [175]
     assert len(db.scalars(select(Vital).where(Vital.person_id == alex.id, Vital.metric == "weight")).all()) > 40
+
+    # three months from a Whoop and a Wyze scale; the cramp nights show as short sleep and low recovery
+    def readings(metric, source):
+        return {v.at.date(): v for v in db.scalars(select(Vital).where(
+            Vital.person_id == alex.id, Vital.metric == metric, Vital.source == source))}
+    recovery, sleep = readings("whoop_recovery", "whoop"), readings("sleep", "whoop")
+    assert len(recovery) == 90 and len(sleep) == 90
+    assert {readings(m, "whoop") and m for m in ("hrv_rmssd", "sleep_deep", "sleep_rem", "sleep_light", "sleep_awake",
+                                                 "whoop_strain", "steps")} == {"hrv_rmssd", "sleep_deep", "sleep_rem",
+                                                                               "sleep_light", "sleep_awake", "whoop_strain", "steps"}
+    cramp_mornings = [d for d in (date(2026, 9, 13), date(2026, 9, 27), date(2026, 10, 10), date(2026, 10, 21)) if d in recovery]
+    others = [v.value for d, v in recovery.items() if d not in cramp_mornings]
+    for d in cramp_mornings:
+        assert recovery[d].value < min(others) and sleep[d].value < 6
+    wyze = readings("weight", "wyze")
+    assert len(wyze) >= 20 and all(v.origin == "Wyze scale" for v in wyze.values())
+    fat, muscle = readings("body_fat", "wyze"), readings("muscle_mass", "wyze")
+    assert set(fat) == set(wyze) == set(muscle)
+    assert all(15 < v.value < 30 for v in fat.values())
     tsh = [p["value"] for p in series(db, mom, "tsh")["points"]]
     assert tsh == pytest.approx([3.8, 2.6, 2.2])
     assert len(db.scalars(select(Document).where(Document.person_id == jamie.id)).all()) == 2

@@ -26,6 +26,7 @@ from ..ai.llm import LLMConfig
 from ..ingest import pdf, pipeline, storage
 from ..ingest.pipeline import Candidate, build_result, process_document
 from ..ingest.rules import parse_range
+from ..ingest.structured import on_day
 from ..models import (
     Account,
     CheckIn,
@@ -300,7 +301,9 @@ def _alex_life(db: Session, p: Person, rng: random.Random, today: date) -> None:
     for k in range(0, 182, 4):  # weight twice a week, drifting down a little
         d = start + timedelta(days=k)
         w = 81.6 - 2.4 * k / 182 + rng.uniform(-0.4, 0.4)
-        db.add(Vital(person_id=pid, metric="weight", value=round(w, 1), unit="kg", at=_at(d, 7, 10), source="manual"))
+        scale = k >= 182 - WYZE_DAYS  # the last three months come from the Wyze scale (_alex_wearables)
+        db.add(Vital(person_id=pid, metric="weight", value=round(w, 1), unit="kg", at=_at(d, 7, 10),
+                     source="wyze" if scale else "manual", origin="Wyze scale" if scale else None))
     for k in range(0, 182, 2):  # home blood pressure every other morning
         d = start + timedelta(days=k)
         db.add(Vital(person_id=pid, metric="bp", value=round(rng.gauss(129 - 4 * k / 182, 4)),
@@ -319,6 +322,48 @@ def _alex_life(db: Session, p: Person, rng: random.Random, today: date) -> None:
     db.add(Reminder(person_id=pid, text="Retest HbA1c", due_on=today + timedelta(days=55), analyte="hba1c"))
     db.add(Target(person_id=pid, analyte="ldl", high=100, note="Dr Demo: keep LDL under 100"))
     _alex_checkins(db, pid, today)
+    _alex_wearables(db, pid, today)
+
+
+WYZE_DAYS = 90
+WHOOP_DAYS = 90
+CRAMP_MORNINGS = {date(2026, 9, 13), date(2026, 9, 27), date(2026, 10, 10), date(2026, 10, 21)}  # woken by the cramps
+
+
+def _alex_wearables(db: Session, pid, today: date) -> None:
+    """Three months from a Whoop and a Wyze scale. Each night's sleep and the next morning's recovery
+    come in as Whoop's daily figures; the mornings after the journal's calf cramps are short, broken
+    nights with low recovery. Each weigh-in in that time also brings the scale's body composition."""
+    rng = random.Random(23)  # its own, so the rest of the demo stays the same
+    for back in range(WHOOP_DAYS, 0, -1):
+        day = today - timedelta(days=back)
+        poor = day in CRAMP_MORNINGS
+        asleep = rng.gauss(5.3, 0.2) if poor else rng.gauss(7.1, 0.35)
+        deep, rem = asleep * rng.uniform(0.17, 0.22), asleep * rng.uniform(0.2, 0.25)
+        figures = {
+            "whoop_recovery": (rng.uniform(24, 34) if poor else min(96, max(42, rng.gauss(66, 10))), "%", 0),
+            "hrv_rmssd": (rng.gauss(31, 2) if poor else rng.gauss(46, 5), "ms", 1),
+            "sleep": (asleep, "h", 2), "sleep_deep": (deep, "h", 2), "sleep_rem": (rem, "h", 2),
+            "sleep_light": (asleep - deep - rem, "h", 2),
+            "sleep_awake": (rng.uniform(1.1, 1.5) if poor else rng.uniform(0.3, 0.7), "h", 2),
+            "whoop_strain": (rng.uniform(6, 9) if poor else rng.gauss(10.5, 2), "", 1),
+            "steps": (rng.gauss(4800, 600) if poor else rng.gauss(8600, 1500), "steps", 0),
+        }
+        for metric, (value, unit, digits) in figures.items():
+            db.add(Vital(person_id=pid, metric=metric, value=round(value, digits), unit=unit, at=on_day(day),
+                         source="whoop", origin="Whoop"))
+    start = today - timedelta(days=182)
+    for k in range(0, 182, 4):  # the same mornings as the weigh-ins in _alex_life
+        if k < 182 - WYZE_DAYS:
+            continue
+        at, f = _at(start + timedelta(days=k), 7, 10), (k - (182 - WYZE_DAYS)) / WYZE_DAYS
+        for metric, value, unit, digits in (("body_fat", 24.8 - 1.2 * f + rng.uniform(-0.3, 0.3), "%", 1),
+                                            ("muscle_mass", 57.4 + 0.3 * f + rng.uniform(-0.2, 0.2), "kg", 1),
+                                            ("body_water", 54.6 + 0.5 * f + rng.uniform(-0.3, 0.3), "%", 1),
+                                            ("bone_mass", 3.1, "kg", 2), ("visceral_fat", 11 if f < 0.5 else 10, "", 0),
+                                            ("bmr", 1655 + rng.uniform(-8, 8), "kcal", 0)):
+            db.add(Vital(person_id=pid, metric=metric, value=round(value, digits), unit=unit, at=at,
+                         source="wyze", origin="Wyze scale"))
 
 
 def _alex_checkins(db: Session, pid, today: date) -> None:
