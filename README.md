@@ -7,7 +7,8 @@
 <p align="center"><b>Your family's health records, from every lab and portal, in one place you own.</b></p>
 
 <p align="center">
-  Say it <i>TUB-ber health</i>. <i>Tabber</i> means family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.
+  Named after <i>tabbar</i>, the Punjabi word for family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.<br>
+  Say it <i>TAB-ber health</i>.
 </p>
 
 <p align="center">
