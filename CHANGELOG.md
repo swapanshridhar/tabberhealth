@@ -5,6 +5,10 @@ published as `ghcr.io/swapanshridhar/tabberhealth:<version>` and `:latest`.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-30
+
+The first public release. Everything since 0.1.0, which was used only by one family:
+
 - **More from Whoop.** Workouts now come into Exercise, with Whoop's strain, average and highest heart rate, energy
   and minutes in each heart-rate zone; one also brought in by an export file is there once. Body gains steps, energy
   burned, deep, REM and light sleep, time awake, wake-ups, sleep need and consistency, and Whoop's height, weight and max

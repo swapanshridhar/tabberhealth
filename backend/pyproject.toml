@@ -1,6 +1,6 @@
 [project]
 name = "tabberhealth"
-version = "0.1.0"
+version = "0.2.0"
 description = "Private, local-first family health record: lab reports, medicines and visits, with a local LLM."
 license = "AGPL-3.0-only"
 authors = [{ name = "Swapan Shridhar" }]
