@@ -34,8 +34,8 @@
   button:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
   button svg { width: 26px; height: 26px; }
   button.playing { opacity: 0.75; }
-  .word { font-size: 30px; margin: 0 0 6px; }
-  .word span { margin: 0 10px; }
+  .say.word { font-size: 30px; color: var(--ink); margin-top: 0; }
+  .word .gu { margin-right: 18px; }
   .gu { font-family: "Gurmukhi Sangam MN", "Gurmukhi MN", "Noto Sans Gurmukhi", "Raavi", sans-serif; }
   .de { font-family: "Kohinoor Devanagari", "Devanagari Sangam MN", "Noto Sans Devanagari", "Mangal", sans-serif; }
   p { color: var(--muted); line-height: 1.5; margin: 0 0 8px; }
@@ -49,29 +49,43 @@
   <h1>TabberHealth</h1>
   <div class="say">
     <span>Say it <b>TAB-ber health</b></span>
-    <button id="play" type="button" aria-label="Play how to say TabberHealth">
+    <button type="button" data-clip="say-name.mp3" aria-label="Hear how to say TabberHealth">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>
       </svg>
     </button>
   </div>
-  <p class="word"><span class="gu" lang="pa">ਟੱਬਰ</span><span class="de" lang="hi">टब्बर</span></p>
+  <div class="say word">
+    <span><span class="gu" lang="pa">ਟੱਬਰ</span><span class="de" lang="hi">टब्बर</span></span>
+    <button type="button" data-clip="say-tabbar.mp3" aria-label="Hear tabbar said in Punjabi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>
+      </svg>
+    </button>
+  </div>
   <p>Named after <i>tabbar</i>, the Punjabi word for family, written ਟੱਬਰ in Punjabi and टब्बर in Hindi.</p>
-  <p>Press the speaker to hear the name, then <i>tabbar</i> the Punjabi way.</p>
   <p class="back"><a href="https://github.com/swapanshridhar/tabberhealth">TabberHealth on GitHub</a></p>
 </main>
-<audio id="clip" src="say-tabberhealth.mp3" preload="auto"></audio>
 <script>
-  const clip = document.getElementById('clip');
-  const btn = document.getElementById('play');
-  const play = () => { clip.currentTime = 0; clip.play().catch(() => {}); };
-  btn.addEventListener('click', play);
-  clip.addEventListener('play', () => btn.classList.add('playing'));
-  clip.addEventListener('ended', () => btn.classList.remove('playing'));
-  clip.addEventListener('pause', () => btn.classList.remove('playing'));
-  // Arriving from the README's speaker link, try to play once; browsers that block sound
-  // until a tap leave the button to do it.
-  if (location.hash === '#say') play();
+  // Each speaker plays its own clip; one at a time.
+  const buttons = [...document.querySelectorAll('button[data-clip]')];
+  const clips = buttons.map(b => {
+    const a = new Audio(b.dataset.clip);
+    a.preload = 'auto';
+    a.addEventListener('play', () => b.classList.add('playing'));
+    a.addEventListener('ended', () => b.classList.remove('playing'));
+    a.addEventListener('pause', () => b.classList.remove('playing'));
+    return a;
+  });
+  const play = i => {
+    clips.forEach((a, j) => { if (j !== i) a.pause(); });
+    clips[i].currentTime = 0;
+    return clips[i].play().catch(() => {});
+  };
+  buttons.forEach((b, i) => b.addEventListener('click', () => play(i)));
+  // Arriving from the README's speaker link, try to say the name once; browsers that block
+  // sound until a tap leave the button to do it.
+  if (location.hash === '#say') play(0);
 </script>
 </body>
 </html>
