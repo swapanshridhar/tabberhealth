@@ -1,10 +1,20 @@
-# TabberHealth
+<p align="center">
+  <img src="docs/brand/logo.svg" alt="The TabberHealth logo: a T and an H above a line of readings, white on violet" width="96">
+</p>
 
-**Your family's health records, from every lab and portal, in one place you own.**
+<h1 align="center">TabberHealth</h1>
 
-[![CI](https://github.com/swapanshridhar/tabberhealth/actions/workflows/ci.yml/badge.svg)](https://github.com/swapanshridhar/tabberhealth/actions/workflows/ci.yml)
-[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/swapanshridhar/tabberhealth)](https://github.com/swapanshridhar/tabberhealth/releases)
+<p align="center"><b>Your family's health records, from every lab and portal, in one place you own.</b></p>
+
+<p align="center">
+  Say it <i>TUB-ber health</i>. <i>Tabber</i> means family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.
+</p>
+
+<p align="center">
+  <a href="https://github.com/swapanshridhar/tabberhealth/actions/workflows/ci.yml"><img src="https://github.com/swapanshridhar/tabberhealth/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="License: AGPL-3.0"></a>
+  <a href="https://github.com/swapanshridhar/tabberhealth/releases"><img src="https://img.shields.io/github/v/release/swapanshridhar/tabberhealth" alt="Release"></a>
+</p>
 
 TabberHealth turns the lab reports, portal downloads and phone data scattered
 across clinics, labs and countries into one clean timeline per person. Every
@@ -22,8 +32,6 @@ every number and date in the answer is checked against the record. Nothing you a
 and public data. After the Ask fixes it held all 35 questions that test its limits, such as never advising on a dose,
 in three runs, and passed 52 of 54 new questions. Clear PDFs read 100%. No clinician has reviewed it.
 [How we tested](evals/REPORT.md)
-
-*Tabber* (ਟੱਬਰ) is Punjabi for family, so TabberHealth is a health record for the whole family.
 
 ![Today: how Alex is today, a report waiting for review, what changed in the last report, and Ask on the side](docs/media/today.png)
 
