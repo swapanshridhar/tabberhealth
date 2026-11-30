@@ -83,9 +83,10 @@
     return clips[i].play().catch(() => {});
   };
   buttons.forEach((b, i) => b.addEventListener('click', () => play(i)));
-  // Arriving from the README's speaker link, try to say the name once; browsers that block
-  // sound until a tap leave the button to do it.
+  // Arriving from one of the README's speaker links, try to play that clip once; browsers
+  // that block sound until a tap leave the button to do it.
   if (location.hash === '#say') play(0);
+  if (location.hash === '#tabbar') play(1);
 </script>
 </body>
 </html>

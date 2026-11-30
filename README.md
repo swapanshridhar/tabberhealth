@@ -7,7 +7,8 @@
 <p align="center"><b>Your family's health records, from every lab and portal, in one place you own.</b></p>
 
 <p align="center">
-  Named after <i>tabbar</i>, the Punjabi word for family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.<br>
+  Named after <i>tabbar</i>, the Punjabi word for family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.
+  <a href="https://swapanshridhar.github.io/tabberhealth/#tabbar" title="Opens a page that says tabbar aloud">Hear it 🔊</a><br>
   Say it <i>TAB-ber health</i>. <a href="https://swapanshridhar.github.io/tabberhealth/#say" title="Opens a page that says the name aloud">Hear it 🔊</a>
 </p>
 
