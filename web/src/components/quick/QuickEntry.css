@@ -1,0 +1,35 @@
+.qe-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.qe-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) 0;
+  border-bottom: 1px solid var(--divider);
+}
+
+.qe-row .input {
+  min-width: 0;
+}
+
+.qe-amount .input {
+  width: 6.5em;
+}
+
+.qe-when {
+  width: 200px;
+}
+
+@media (max-width: 600px) {
+  .qe-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .qe-when {
+    width: 100%;
+  }
+}

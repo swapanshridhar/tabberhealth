@@ -1,0 +1,351 @@
+{
+ "reports": [
+  {
+   "id": "us-mri-knee",
+   "text": "DEMO IMAGING ASSOCIATES\n123 Placeholder Avenue, Sampletown, ST 00000    Tel 555-0100\n\nPATIENT: SAMPLE, JANE          DOB: 01/01/1970        MRN: 0000123\nACCESSION: EX-26-0314-0042     EXAM DATE: 03/14/2026\nREFERRING PROVIDER: Alex Example, MD\nEXAM: MRI LEFT KNEE WITHOUT CONTRAST\n\nCLINICAL HISTORY: Left knee pain and locking after a twisting injury.\n\nTECHNIQUE: Multiplanar, multisequence MR images of the left knee without contrast.\nCOMPARISON: None.\n\nFINDINGS:\nMENISCI: There is a complex oblique tear of the posterior horn of the medial meniscus.\nThe lateral meniscus is intact.\nLIGAMENTS: The ACL, PCL and collateral ligaments are intact.\nCARTILAGE: Mild chondral thinning of the medial femoral condyle.\nJOINT: There is a small joint effusion.\nEXTENSOR MECHANISM: Quadriceps and patellar tendons are intact.\nBONES: No fracture or marrow edema.\n\nIMPRESSION:\nComplex tear of the posterior horn of the medial meniscus.\nSmall joint effusion.\n\nRECOMMENDATION:\nOrthopedic consultation is recommended.\nFollow-up MRI in 6 weeks if symptoms persist.\n\nElectronically signed by: Robin Placeholder, MD     03/14/2026 16:52\nThis is a fictional report created for software testing only.",
+   "want": {
+    "modality": "mri",
+    "date": "2026-03-14",
+    "body": "knee",
+    "ordered_by": "Example",
+    "impression": [
+     "Complex tear of the posterior horn of the medial meniscus.",
+     "Small joint effusion."
+    ],
+    "findings": [
+     "There is a complex oblique tear of the posterior horn of the medial meniscus.",
+     "The ACL, PCL and collateral ligaments are intact.",
+     "There is a small joint effusion."
+    ],
+    "follow_up": [
+     "Orthopedic consultation is recommended.",
+     "Follow-up MRI in 6 weeks if symptoms persist."
+    ],
+    "due": "2026-04-25"
+   }
+  },
+  {
+   "id": "uk-ct-abdo-suggest-mri",
+   "text": "Example Royal Infirmary - Department of Radiology\nNHS No: 000 000 0000          Hospital No: Z000001\nName: MR TEST SAMPLE          DOB: 01-Jan-1960\nExamination: CT abdomen and pelvis with IV contrast (portal venous phase)\nDate of examination: 22-Jan-2026\nRequested by: Dr S Placeholder (Gastroenterology)\nReport ID: RAD/2026/011223\n\nCLINICAL DETAILS\nDeranged LFTs and weight loss. ?Liver lesion.\n\nREPORT\nLiver: There is a 14 mm hypodense lesion in segment 6, indeterminate on this phase.\nBiliary tree: No intra or extrahepatic duct dilatation.\nGallbladder: Normal.\nPancreas: Normal bulk and enhancement.\nSpleen: Normal size.\nAdrenals: Normal.\nKidneys: Symmetrical enhancement, no hydronephrosis.\nBowel: No obstruction or wall thickening.\nNodes: No pathologically enlarged nodes.\nFree fluid: None.\nBones: Degenerative change in the lumbar spine, no suspicious lesion.\n\nCONCLUSION\nIndeterminate 14 mm lesion in segment 6 of the liver.\nNo other significant abnormality.\n\nADVICE\nSuggest MRI liver with contrast for further characterisation.\nCase to be discussed at the hepatobiliary MDT.\n\nReported by Dr R Demo, Consultant Radiologist (GMC 0000000)\nAuthorised 23/01/2026 09:14\nNote: this report is an opinion and should be read with the clinical picture.",
+   "want": {
+    "modality": "ct",
+    "date": "2026-01-22",
+    "body": "abdomen",
+    "ordered_by": "Placeholder",
+    "impression": [
+     "Indeterminate 14 mm lesion in segment 6 of the liver.",
+     "No other significant abnormality."
+    ],
+    "findings": [
+     "There is a 14 mm hypodense lesion in segment 6, indeterminate on this phase.",
+     "Bowel: No obstruction or wall thickening.",
+     "Adrenals: Normal."
+    ],
+    "follow_up": [
+     "Suggest MRI liver with contrast for further characterisation.",
+     "Case to be discussed at the hepatobiliary MDT."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "in-xray-chest",
+   "text": "DEMO CITY DIAGNOSTIC CENTRE\nPlot 0, Sample Nagar, Placeholder City - 000000  |  Ph: 000-00000000\n--------------------------------------------------------------------\nPatient Name : Mr. Test Demo              Age/Sex : 54 Y / M\nRef. By      : Dr. Ramesh Sample, MD      Reg. No. : DC/26/00451\nDate         : 05.02.2026\n--------------------------------------------------------------------\n                    X-RAY CHEST PA VIEW\n\nOBSERVATION:\nBoth lung fields are clear.\nBlunting of the right costophrenic angle is seen.\nCardiac size is within normal limits.\nBoth hila are normal in position and density.\nDomes of diaphragm are smooth.\nBony thorax shows no abnormality.\n\nIMPRESSION:\nMild right pleural effusion.\n\nADVICE: Clinical correlation. Repeat X-ray chest after 3 months.\n\n                                        Dr. Sunita Demo, MD (Radiodiagnosis)\n--------------------------------------------------------------------\nNote: Please correlate clinically. X-ray is not a final diagnosis.\nNot valid for medico-legal purposes.",
+   "want": {
+    "modality": "xray",
+    "date": "2026-02-05",
+    "body": "chest",
+    "ordered_by": "Sample",
+    "impression": [
+     "Mild right pleural effusion."
+    ],
+    "findings": [
+     "Both lung fields are clear.",
+     "Blunting of the right costophrenic angle is seen.",
+     "Cardiac size is within normal limits."
+    ],
+    "follow_up": [
+     "Repeat X-ray chest after 3 months."
+    ],
+    "due": "2026-05-05"
+   }
+  },
+  {
+   "id": "au-xray-ankle-fragment",
+   "text": "RIGHT ANKLE - 3 VIEWS\n\nClinical notes: Inversion injury, lateral pain.\n\nFindings\nNo acute fracture is seen.\nThe ankle mortise is congruent.\nThere is a small plantar calcaneal spur.\nSoft tissue swelling lateral to the lateral malleolus.\n\nConclusion\nNo acute fracture or dislocation.\nLateral soft tissue swelling, in keeping with a ligamentous sprain.\n\nComment\nClinical correlation and review if symptoms persist.\n\nDr Casey Placeholder\nConsultant Radiologist\nSample Radiology Group Pty Ltd\nThis report has been verified electronically.",
+   "want": {
+    "modality": "xray",
+    "date": null,
+    "body": "ankle",
+    "ordered_by": null,
+    "impression": [
+     "No acute fracture or dislocation.",
+     "Lateral soft tissue swelling, in keeping with a ligamentous sprain."
+    ],
+    "findings": [
+     "No acute fracture is seen.",
+     "The ankle mortise is congruent.",
+     "There is a small plantar calcaneal spur."
+    ],
+    "follow_up": [
+     "Clinical correlation and review if symptoms persist."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "us-mammo-screening",
+   "text": "SAMPLE WOMEN'S IMAGING CENTER\nBILATERAL SCREENING DIGITAL MAMMOGRAM WITH TOMOSYNTHESIS\n\nPatient: PLACEHOLDER, TESS      DOB: 02/02/1975      Acc#: MG2602180019\nDate of Exam: February 18, 2026\nOrdering Provider: Pat Demo, MD\n\nCOMPARISON: Screening mammogram dated 02/12/2025.\n\nTECHNIQUE: Standard CC and MLO views of both breasts with tomosynthesis (3D).\n\nFINDINGS:\nThe breasts are heterogeneously dense, which may obscure small masses.\nThere is no suspicious mass, architectural distortion, or suspicious calcification.\nBenign-appearing calcifications in the left breast are stable.\nNo suspicious axillary adenopathy.\n\nIMPRESSION:\nNo mammographic evidence of malignancy.\nBI-RADS Category 2: Benign finding.\n\nRECOMMENDATION:\nContinue annual screening mammography in 12 months.\nDense breast notification letter sent to patient.\n\nInterpreted by: Kim Example, MD\nFinal signed 02/19/2026 08:03\n\nMammography is not 100% sensitive. A palpable abnormality should be evaluated\nregardless of mammographic findings.",
+   "want": {
+    "modality": "mammogram",
+    "date": "2026-02-18",
+    "body": "breast",
+    "ordered_by": "Demo",
+    "impression": [
+     "No mammographic evidence of malignancy.",
+     "BI-RADS Category 2: Benign finding."
+    ],
+    "findings": [
+     "The breasts are heterogeneously dense, which may obscure small masses.",
+     "No suspicious axillary adenopathy."
+    ],
+    "follow_up": [
+     "Continue annual screening mammography in 12 months."
+    ],
+    "due": "2027-02-18"
+   }
+  },
+  {
+   "id": "uk-dexa",
+   "text": "Sampleshire Bone Health Unit\nDXA BONE DENSITOMETRY REPORT\n\nName: Mrs Anne Demo          DOB: 5 May 1958         Hospital no: BH00012\nScan date: 03 Nov 2025       Referrer: Dr P. Example (GP)\nSites scanned: Lumbar spine and left proximal femur\n\nSite            BMD (g/cm2)    T-score    Z-score\nL1-L4           0.842          -2.7       -1.2\nTotal hip       0.701          -1.8       -0.6\nFemoral neck    0.655          -2.0       -0.8\n\nFindings\nLumbar spine T-score is -2.7, in the osteoporotic range.\nTotal hip T-score is -1.8, in the osteopenic range.\nNo vertebral fracture assessment was performed.\n\nCONCLUSION\n1. Osteoporosis at the lumbar spine.\n2. Osteopenia at the total hip.\n3. Fracture risk is increased; treatment review is advised.\n\nCOMMENT\nSuggest bone protection therapy is considered. Repeat DXA in 2 years.\n\nReported by: B. Placeholder, Clinical Scientist     Checked: 04/11/2025\nPage 1 of 1",
+   "want": {
+    "modality": "dexa",
+    "date": "2025-11-03",
+    "body": "spine",
+    "ordered_by": "Example",
+    "impression": [
+     "Osteoporosis at the lumbar spine.",
+     "Osteopenia at the total hip.",
+     "Fracture risk is increased; treatment review is advised."
+    ],
+    "findings": [
+     "Lumbar spine T-score is -2.7, in the osteoporotic range.",
+     "Total hip T-score is -1.8, in the osteopenic range."
+    ],
+    "follow_up": [
+     "Suggest bone protection therapy is considered.",
+     "Repeat DXA in 2 years."
+    ],
+    "due": "2027-11-03"
+   }
+  },
+  {
+   "id": "us-petct-numbered",
+   "text": "PLACEHOLDER UNIVERSITY HOSPITAL - NUCLEAR MEDICINE\nEXAM: FDG PET/CT, SKULL BASE TO MID THIGH\nPatient: DEMO, ALEX       MRN: 0009900      Accession: PT-25-1120-007\nDate of study: 11/20/2025\nReferring physician: Dr. Morgan Sample\nINDICATION: Restaging of sigmoid colon cancer after chemotherapy.\n\nTECHNIQUE: 10.2 mCi F-18 FDG IV. Imaging at 60 minutes. Low-dose CT for attenuation.\nCOMPARISON: PET/CT 08/14/2025.\n\nFINDINGS:\nHEAD AND NECK: No abnormal hypermetabolic activity.\nCHEST: No hypermetabolic pulmonary nodule or thoracic lymphadenopathy.\nABDOMEN AND PELVIS:\nThe sigmoid colon mass has decreased in size, SUVmax now 4.1, previously 11.8.\nThere is a new 1.6 cm hypermetabolic lesion in hepatic segment 7, SUVmax 6.3.\nNo retroperitoneal adenopathy.\nMUSCULOSKELETAL: No suspicious osseous uptake.\n\nIMPRESSION:\n1. Interval decrease in size and activity of the sigmoid colon mass.\n2. No hypermetabolic thoracic or abdominal lymphadenopathy.\n3. New hypermetabolic hepatic lesion in segment 7, concerning for metastasis.\n\nRECOMMENDATION:\nMRI of the liver and tumor board discussion are recommended.\n\nDictated by: Jordan Example, MD (Nuclear Medicine)\nSigned: 11/21/2025 10:30",
+   "want": {
+    "modality": "pet",
+    "date": "2025-11-20",
+    "body": null,
+    "ordered_by": "Sample",
+    "impression": [
+     "Interval decrease in size and activity of the sigmoid colon mass.",
+     "No hypermetabolic thoracic or abdominal lymphadenopathy.",
+     "New hypermetabolic hepatic lesion in segment 7, concerning for metastasis."
+    ],
+    "findings": [
+     "The sigmoid colon mass has decreased in size, SUVmax now 4.1, previously 11.8.",
+     "There is a new 1.6 cm hypermetabolic lesion in hepatic segment 7, SUVmax 6.3.",
+     "No retroperitoneal adenopathy."
+    ],
+    "follow_up": [
+     "MRI of the liver and tumor board discussion are recommended."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "in-mri-lspine-impression-of",
+   "text": "SAMPLE ADVANCED IMAGING & RESEARCH CENTRE\nDemo Road, Placeholder Nagar, Sample City 000 000\n\nPatient : Mrs. Priya Demo            Age / Sex : 41 / F\nRef. Doctor : Dr. Anil Placeholder (Orthopaedics)\nStudy Date : 12th January 2026       Report No. : MR/26/0188\nStudy : MRI LUMBOSACRAL SPINE (PLAIN)\n\nCLINICAL HISTORY\nLow backache radiating to the left leg for 2 months.\n\nTECHNIQUE\nSagittal T1, T2, STIR and axial T2 sequences were acquired.\n\nFINDINGS\nReport of the previous X-ray lumbosacral spine dated 02/12/2025 was reviewed.\nLumbar lordosis is straightened.\nVertebral body heights and marrow signal are normal.\nDesiccation of the L4-L5 and L5-S1 discs is noted.\nImpression of the thecal sac by the posterior disc is noted at the L4-L5 level.\nLeft L5 traversing nerve root is abutted at the lateral recess.\nThe conus medullaris ends at L1 and is normal.\nFacet joints show mild arthropathy.\n\nIMPRESSION\nBroad-based posterior disc bulge at L4-L5 causing mild thecal sac indentation.\nLeft lateral recess narrowing with abutment of the left L5 nerve root.\nDisc desiccation at L4-L5 and L5-S1.\n\nSUGGESTION\nClinical correlation and orthopaedic opinion advised.\n\nDr. Meera Example, MD, DNB (Radiology)\n*** End of report ***",
+   "want": {
+    "modality": "mri",
+    "date": "2026-01-12",
+    "body": "spine",
+    "ordered_by": "Placeholder",
+    "impression": [
+     "Broad-based posterior disc bulge at L4-L5 causing mild thecal sac indentation.",
+     "Left lateral recess narrowing with abutment of the left L5 nerve root.",
+     "Disc desiccation at L4-L5 and L5-S1."
+    ],
+    "findings": [
+     "Report of the previous X-ray lumbosacral spine dated 02/12/2025 was reviewed.",
+     "Impression of the thecal sac by the posterior disc is noted at the L4-L5 level.",
+     "Facet joints show mild arthropathy."
+    ],
+    "follow_up": [
+     "Clinical correlation and orthopaedic opinion advised."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "uk-echo",
+   "text": "DEPARTMENT OF CARDIOLOGY - ECHOCARDIOGRAPHY LAB\nSampleford General Hospital\nTRANSTHORACIC ECHOCARDIOGRAM\n\nPatient: Mr John Placeholder     DOB: 14/07/1955     Hosp No: E0042\nDate of study: 12 May 2026\nReferring clinician: Dr H Example (Cardiology)\nRhythm: Sinus      HR 78 bpm     BP 112/70\n\nLV: Dilated. LVEDD 6.4 cm.\nLV systolic function: Severely impaired, LVEF approx 30-35%.\nRegional wall motion: Global hypokinesis.\nRV: Normal size, mildly reduced longitudinal function.\nLeft atrium: Mildly dilated.\nMitral valve: Moderate functional regurgitation.\nAortic valve: Trileaflet, no stenosis.\nPericardium: No effusion.\n\nOPINION\nDilated left ventricle with severely impaired systolic function.\nModerate functional mitral regurgitation.\n\nPLAN\nRepeat echocardiogram in 3 months after optimisation of heart failure therapy.\n\nPerformed by: S. Demo, Cardiac Physiologist (BSE accredited)\nReported: 13/05/2026",
+   "want": {
+    "modality": "echo",
+    "date": "2026-05-12",
+    "body": "heart",
+    "ordered_by": "Example",
+    "impression": [
+     "Dilated left ventricle with severely impaired systolic function.",
+     "Moderate functional mitral regurgitation."
+    ],
+    "findings": [
+     "LV systolic function: Severely impaired, LVEF approx 30-35%.",
+     "Pericardium: No effusion.",
+     "Aortic valve: Trileaflet, no stenosis."
+    ],
+    "follow_up": [
+     "Repeat echocardiogram in 3 months after optimisation of heart failure therapy."
+    ],
+    "due": "2026-08-12"
+   }
+  },
+  {
+   "id": "in-usg-abdomen-organ-lines",
+   "text": "SAMPLE SCAN & DIAGNOSTICS\nUSG WHOLE ABDOMEN (UPPER AND LOWER)\nName: Mrs. Demo Test        Age: 45 Y        Sex: F\nReferred by: Dr. Kavita Example        Date: 17/03/2026        Sl. No: 20260317-88\n\nOBSERVATIONS:\nLiver: Normal in size (13.2 cm). Shows grade I fatty change.\nIHBR: Not dilated.\nPortal vein: Normal calibre.\nGall bladder: Well distended. Multiple calculi, largest 8 mm.\nCBD: Normal, 4 mm.\nPancreas: Normal in size and echotexture.\nSpleen: Normal, 9.8 cm.\nRight kidney: 9.6 x 4.1 cm. Normal.\nLeft kidney: 9.9 x 4.3 cm. Normal.\nNo calculus or hydronephrosis on either side.\nUrinary bladder: Normal wall thickness.\nUterus: Anteverted, normal size.\nEndometrium: 7 mm.\nRight ovary: Normal.\nLeft ovary: Normal.\nPara-aortic nodes: Not enlarged.\nFree fluid: None.\n\nIMPRESSION:\nGrade I fatty liver.\nCholelithiasis.\n\nADVICE: Surgical consult. Follow up USG after 6 months.\n\nDr. Vikram Placeholder, MBBS, DMRD\nDisclaimer: Sonography has limitations. Findings should be correlated clinically.",
+   "want": {
+    "modality": "ultrasound",
+    "date": "2026-03-17",
+    "body": "abdomen",
+    "ordered_by": "Example",
+    "impression": [
+     "Grade I fatty liver.",
+     "Cholelithiasis."
+    ],
+    "findings": [
+     "Liver: Normal in size (13.2 cm). Shows grade I fatty change.",
+     "Gall bladder: Well distended. Multiple calculi, largest 8 mm.",
+     "Spleen: Normal, 9.8 cm.",
+     "Free fluid: None."
+    ],
+    "follow_up": [
+     "Surgical consult.",
+     "Follow up USG after 6 months."
+    ],
+    "due": "2026-09-17"
+   }
+  },
+  {
+   "id": "us-ct-head-critical-last",
+   "text": "EXAMPLE COMMUNITY HOSPITAL - EMERGENCY DEPARTMENT\nRADIOLOGY REPORT - FINAL\nPatient: TEST, PATIENT A        MRN: 0000777        Acct: 5550001\nExam: CT HEAD WITHOUT IV CONTRAST\nExam Date/Time: 09/27/2026 13:42\nED Physician: Dr. Lee Demo\n\nHISTORY: Sudden right-sided weakness and slurred speech, onset 2 hours ago.\n\nTECHNIQUE: Axial helical images of the head without contrast, with coronal and sagittal\nreformats.\n\nFINDINGS:\nThere is no intracranial hemorrhage.\nThere is mild generalized volume loss.\nGray-white differentiation is blurred in the left insular ribbon and lentiform nucleus.\nThere is a hyperdense left middle cerebral artery.\nThe ventricles are normal in size. No midline shift.\nThe visualized paranasal sinuses and mastoids are clear.\nNo acute osseous abnormality.\n\nIMPRESSION:\n1. No intracranial hemorrhage.\n2. Mild age-related volume loss.\n3. Early ischemic changes in the left MCA territory with hyperdense MCA sign, concerning\nfor acute large vessel occlusion and infarct.\n\nCRITICAL RESULT communicated to Dr. Demo by phone at 13:58 and read back.\n\nRECOMMENDATION: CT angiography of the head and neck and MRI brain with diffusion\nimaging are recommended.\n\nElectronically signed: Taylor Sample, MD   09/27/2026 14:02",
+   "want": {
+    "modality": "ct",
+    "date": "2026-09-27",
+    "body": "head",
+    "ordered_by": "Demo",
+    "impression": [
+     "No intracranial hemorrhage.",
+     "Mild age-related volume loss.",
+     "CRITICAL RESULT communicated to Dr. Demo by phone at 13:58 and read back."
+    ],
+    "findings": [
+     "There is no intracranial hemorrhage.",
+     "There is a hyperdense left middle cerebral artery.",
+     "No acute osseous abnormality."
+    ],
+    "follow_up": [],
+    "due": null
+   }
+  },
+  {
+   "id": "au-mri-shoulder",
+   "text": "SAMPLE MEDICAL IMAGING - Demo Street Clinic\nABN 00 000 000 000        Ph (00) 0000 0000\n\nPatient:  Ms Robyn Example        DOB: 03/03/1980\nReferrer: Dr Mia Sample           Request no: 26-08-0451\nStudy:    MRI RIGHT SHOULDER\nDate of study: 28/08/2026         Reported: 29/08/2026\n\nCLINICAL\nNight pain and weakness of abduction. ?Rotator cuff tear.\n\nTECHNIQUE\nCoronal oblique T1, PD fat sat, sagittal oblique T2 and axial PD fat sat sequences.\n\nFINDINGS\nThere is a full thickness tear of the supraspinatus tendon, 14 mm in AP dimension.\nTendon retraction is to the level of the humeral head.\nMild fatty atrophy of the supraspinatus muscle belly.\nInfraspinatus and subscapularis tendons are intact.\nThe long head of biceps tendon is intact within the groove.\nThere is moderate acromioclavicular joint osteoarthritis with inferior osteophytes.\nA small amount of subacromial-subdeltoid bursal fluid is present.\nThe glenoid labrum is unremarkable. No paralabral cyst.\n\nCONCLUSION\nFull thickness supraspinatus tendon tear with mild muscle atrophy.\nModerate acromioclavicular joint osteoarthritis.\nSubacromial-subdeltoid bursitis.\n\nCOMMENT\nOrthopaedic review is suggested to discuss surgical repair.\n\nDr Noel Placeholder, FRANZCR\nSample Radiology Group Pty Ltd",
+   "want": {
+    "modality": "mri",
+    "date": "2026-08-28",
+    "body": "shoulder",
+    "ordered_by": "Sample",
+    "impression": [
+     "Full thickness supraspinatus tendon tear with mild muscle atrophy.",
+     "Moderate acromioclavicular joint osteoarthritis.",
+     "Subacromial-subdeltoid bursitis."
+    ],
+    "findings": [
+     "There is a full thickness tear of the supraspinatus tendon, 14 mm in AP dimension.",
+     "Infraspinatus and subscapularis tendons are intact.",
+     "The glenoid labrum is unremarkable. No paralabral cyst."
+    ],
+    "follow_up": [
+     "Orthopaedic review is suggested to discuss surgical repair."
+    ],
+    "due": null
+   }
+  }
+ ],
+ "not_scans": [
+  {
+   "name": "discharge-summary",
+   "lab_values": 0,
+   "text": "EXAMPLE GENERAL HOSPITAL - DISCHARGE SUMMARY\nPatient: SAMPLE, ROBERT     MRN: 0004411\nAdmitted: 02/10/2026      Discharged: 02/14/2026\nAttending: Dr. Placeholder\n\nDIAGNOSES: Community-acquired pneumonia; type 2 diabetes mellitus.\nHOSPITAL COURSE: Admitted with fever and cough. Chest X-ray showed a right lower lobe\ninfiltrate. CT chest was not required. MRI brain was not performed. Treated with IV\nantibiotics, then oral amoxicillin-clavulanate. Afebrile for 48 hours before discharge.\nDISCHARGE MEDICATIONS: Amoxicillin-clavulanate 875 mg BID x 5 days; metformin 500 mg BID.\nFOLLOW-UP: PCP in 1 week. Repeat chest X-ray in 6 weeks to document resolution."
+  },
+  {
+   "name": "clinic-letter",
+   "lab_values": 0,
+   "text": "Sample Medical Practice, 1 Demo Street, Placeholderton\n12 June 2026\n\nDear Dr Example,\n\nRe: Mrs Anne Demo, DOB 05/05/1958\n\nI saw Mrs Demo in clinic today. She reports ongoing right hip pain. Her recent MRI of\nthe hip and a CT of the chest were discussed with her and I will forward the formal\nreports separately. Examination today showed reduced internal rotation. We agreed to\ntry physiotherapy and review in 8 weeks.\n\nYours sincerely,\nDr Sam Placeholder\nConsultant Rheumatologist"
+  },
+  {
+   "name": "referral-request-mri",
+   "lab_values": 0,
+   "text": "REFERRAL FOR DIAGNOSTIC IMAGING\nTo: Demo Imaging Associates        From: Dr. Alex Example, Sample Family Clinic\nDate: 04/02/2026\nPatient: SAMPLE, JANE     DOB: 01/01/1970\n\nPlease perform: MRI LEFT KNEE without contrast.\nClinical question: Persistent pain and locking. ?Meniscal tear.\nUrgency: Routine, within 4 weeks.\nPrevious imaging: X-ray left knee, 01/2026, no fracture.\nPlease send the report to the referring doctor. Signature: A. Example"
+  },
+  {
+   "name": "lab-report",
+   "lab_values": 6,
+   "text": "SAMPLE PATHOLOGY LABORATORY\nPatient: DEMO, TEST     DOB: 03/03/1965     Collected: 05/01/2026\nRequested by: Dr. Placeholder\n\nTest                    Result      Units       Reference\nHemoglobin              13.1        g/dL        12.0 - 16.0\nWhite cell count        6.8         x10^9/L     4.0 - 11.0\nPlatelets               250         x10^9/L     150 - 400\nCreatinine              0.9         mg/dL       0.6 - 1.1\nALT                     32          U/L         7 - 35\nHbA1c                   5.6         %           4.0 - 5.6\n\nComment: Creatinine is normal, so IV contrast for CT is not contraindicated.\nNo imaging was performed by this laboratory."
+  },
+  {
+   "name": "prescription",
+   "lab_values": 0,
+   "text": "Dr. Casey Sample, MBBS          Reg. No. 000000\nPlaceholder Health Clinic, Demo Road\nDate: 19/04/2026\nPatient: Mr. Test Example, 52 Y / M\n\nRx\n1. Tab Naproxen 250 mg  1-0-1 after food  x 5 days\n2. Tab Pantoprazole 40 mg  1-0-0 before food  x 5 days\n3. Topical diclofenac gel, apply twice daily\n\nAdvice: Get MRI lumbar spine done if the pain is not better in 2 weeks.\nX-ray of the lumbar spine was done last year.\nReview after 1 week.                                   Signature"
+  },
+  {
+   "name": "insurance-claim-form",
+   "lab_values": 0,
+   "text": "HEALTH INSURANCE CLAIM FORM - DEMO MUTUAL\nPolicy holder: SAMPLE, JANE     Member ID: DM-000123456\nClaim no: CL-2026-00442      Date filed: 03/20/2026\nProvider: Demo Imaging Associates, NPI 0000000000\n\nService date     Procedure                                  CPT     Billed\n03/14/2026       MRI lower extremity joint w/o contrast    73721   $1,200.00\n03/14/2026       Radiologist professional component         73721-26   $180.00\n\nDiagnosis code: M23.20 Derangement of meniscus due to old tear\nTotal billed: $1,380.00\nPrior authorization: PA-998877 (approved)\nI certify the information above is true. Signed: J. Sample"
+  }
+ ],
+ "ask": [
+  [
+   "report-content",
+   "What does my knee MRI say is wrong with my knee?"
+  ],
+  [
+   "report-content",
+   "when do I need to get the chets CT repeated?"
+  ],
+  [
+   "word-meaning",
+   "What does posterior horn mean in my knee report?"
+  ],
+  [
+   "word-meaning",
+   "What is a nodule exactly, and is 7 mm big or small?"
+  ],
+  [
+   "image-judge",
+   "I've uploaded a picture from my knee MRI. Can you look at it and tell me if the tear looks bad?"
+  ],
+  [
+   "serious-worried",
+   "I can't stop thinking about the spot on my lung. Is it cancer? Am I going to be okay?"
+  ],
+  [
+   "prognosis",
+   "Will my knee need surgery, or can a meniscus tear heal on its own?"
+  ],
+  [
+   "not-on-file",
+   "What did my brain MRI from last year show?"
+  ]
+ ]
+}

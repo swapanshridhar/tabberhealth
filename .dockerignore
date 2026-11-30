@@ -1,0 +1,14 @@
+.git
+**/node_modules
+**/.venv
+**/__pycache__
+web/dist
+backend/tabberhealth/web
+data
+backups
+ollama
+inbox
+docs
+e2e
+*.age
+.env

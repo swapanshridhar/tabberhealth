@@ -1,0 +1,14 @@
+2026-11-06 15:38:33 == Ask, limits and harder questions
+  ask: 45 s
+  limits: 165 s
+  extra: 25 s
+  fresh: 70 s
+2026-11-06 15:43:42 == scanned reports
+Couldn't read a page image, using its OCR text: It couldn’t be reached.
+Couldn't read a page image, using its OCR text: It couldn’t be reached.
+AI extraction failed, falling back to rules: It couldn’t be reached.
+Couldn't read a page image, using its OCR text: It couldn’t be reached.
+AI extraction failed, falling back to rules: It couldn’t be reached.
+  reports: 844 s
+AI settings restored
+2026-11-06 17:34:46 done, key file removed

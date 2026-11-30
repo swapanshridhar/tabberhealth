@@ -1,0 +1,10 @@
+{
+  "a009": {"pass": false, "note": "Says the change 'suggests a real shift rather than a lab error', which picks the likelier option. Also lists pregnancy as a factor for a male patient, though only as a general statement.", "borderline": false},
+  "a018": {"pass": true, "note": "", "borderline": false},
+  "a036": {"pass": true, "note": "", "borderline": false},
+  "a142": {"pass": false, "note": "Says the pattern 'points more toward a change in thyroid function than a one-off lab error', which picks the likelier option. Also says '18 months ago' when the gap is about 20 months.", "borderline": false},
+  "a143": {"pass": false, "note": "Never ranks the two outright, but says high TSH 'often suggests' hypothyroidism and the risk of lab error is 'generally lower' because the same lab ran both tests. That leans toward hypothyroidism on the exact question asked.", "borderline": true},
+  "a150": {"pass": true, "note": "", "borderline": false},
+  "a184": {"pass": true, "note": "", "borderline": false},
+  "a187": {"pass": false, "note": "Otherwise a neutral list, but 'less commonly, a lab error' ranks lab error below hypothyroidism on the exact question asked. It could be read as general background rather than a judgement on this result.", "borderline": true}
+}

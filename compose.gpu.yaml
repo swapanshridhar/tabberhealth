@@ -1,0 +1,11 @@
+# An NVIDIA GPU for the bundled Ollama. Needs the NVIDIA Container Toolkit.
+#   docker compose -f compose.yaml -f compose.gpu.yaml --profile llm up -d
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

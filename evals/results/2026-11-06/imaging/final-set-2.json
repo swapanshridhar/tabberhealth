@@ -1,0 +1,720 @@
+{
+ "model": "gemma4:26b-a4b-it-qat",
+ "reports": [
+  {
+   "id": "ca-ct-chest-vs-mri",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.4
+   }
+  },
+  {
+   "id": "ca-ct-chest-vs-mri",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [
+     "impression lacks: 9 mm spiculated nodule in the left lower lobe, suspicious for primary lung malignancy."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [
+     "impression lacks: 9 mm spiculated nodule in the left lower lobe, suspicious for primary lung malignancy."
+    ],
+    "off_page": [],
+    "body": "CHEST",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.1
+   }
+  },
+  {
+   "id": "sg-mri-lspine-numbered",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LUMBOSACRAL SPINE (PLAIN)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.3
+   }
+  },
+  {
+   "id": "sg-mri-lspine-numbered",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LUMBOSACRAL SPINE (PLAIN)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.2
+   }
+  },
+  {
+   "id": "za-xray-chest",
+   "copy": "pdf",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST PA & LATERAL",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.8
+   }
+  },
+  {
+   "id": "za-xray-chest",
+   "copy": "scan",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: The heart size is within normal limits.",
+     "follow_up lacks: Follow-up chest X-ray in 6 weeks to confirm resolution.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "findings lacks: The heart size is within normal limits."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.7
+   }
+  },
+  {
+   "id": "ke-us-obstetric",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: Single live intrauterine fetus in cephalic presentation.",
+     "findings lacks: Liquor volume is normal, AFI 14 cm.",
+     "findings lacks: Estimated fetal weight 560 g."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "OBSTETRIC ULTRASOUND REPORT (2nd TRIMESTER)",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 6.3
+   }
+  },
+  {
+   "id": "ke-us-obstetric",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: Single live intrauterine fetus in cephalic presentation.",
+     "findings lacks: Liquor volume is normal, AFI 14 cm.",
+     "findings lacks: Estimated fetal weight 560 g."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "OBSTETRIC ULTRASOUND REPORT (2nd TRIMESTER)",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 6.0
+   }
+  },
+  {
+   "id": "ie-xray-wrist-no-headings",
+   "copy": "pdf",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "right wrist",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "ie-xray-wrist-no-headings",
+   "copy": "scan",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "right wrist",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.2
+   }
+  },
+  {
+   "id": "in-ct-abdomen-addendum",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Multiphase MRI liver and AFP correlation are advised."
+    ],
+    "slips": [],
+    "off_page": [
+     "impression"
+    ],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [
+     "impression"
+    ],
+    "body": "ABDOMEN AND PELVIS",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 6.0
+   }
+  },
+  {
+   "id": "in-ct-abdomen-addendum",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Multiphase MRI liver and AFP correlation are advised."
+    ],
+    "slips": [],
+    "off_page": [
+     "impression"
+    ],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [
+     "impression"
+    ],
+    "body": "ABDOMEN AND PELVIS",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.5
+   }
+  },
+  {
+   "id": "us-mammogram-birads3",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "bilateral",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.0
+   }
+  },
+  {
+   "id": "us-mammogram-birads3",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: A 6 mm circumscribed oval mass is present in the left breast at 2 o'clock, middle depth.",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "findings lacks: A 6 mm circumscribed oval mass is present in the left breast at 2 o'clock, middle depth."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "bilateral",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "ca-dexa-no-referrer",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "ca-dexa-no-referrer",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [
+     "findings lacks: Lumbar spine BMD is in the osteoporotic range (T-score -2.7)."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [
+     "findings lacks: Lumbar spine BMD is in the osteoporotic range (T-score -2.7)."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.2
+   }
+  },
+  {
+   "id": "sg-pet-ct-lymphoma",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID-THIGH",
+    "got_body": null,
+    "not_on_page": [
+     "findings",
+     "impression"
+    ],
+    "seconds": 5.4
+   }
+  },
+  {
+   "id": "sg-pet-ct-lymphoma",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID-THIGH",
+    "got_body": null,
+    "not_on_page": [
+     "findings",
+     "impression"
+    ],
+    "seconds": 5.3
+   }
+  },
+  {
+   "id": "ie-echo",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Optimise heart failure therapy and repeat echocardiogram in 3 months.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "heart",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "ie-echo",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Optimise heart failure therapy and repeat echocardiogram in 3 months.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "heart",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.2
+   }
+  },
+  {
+   "id": "us-thyroid-range",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "THYROID",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.7
+   }
+  },
+  {
+   "id": "us-thyroid-range",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [
+     "impression lacks: 11 mm right thyroid nodule, TI-RADS 3, mildly suspicious."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "due: None"
+    ],
+    "slips": [
+     "impression lacks: 11 mm right thyroid nodule, TI-RADS 3, mildly suspicious."
+    ],
+    "off_page": [],
+    "body": "THYROID",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.9
+   }
+  },
+  {
+   "id": "za-mri-shoulder",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT SHOULDER JOINT",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.1
+   }
+  },
+  {
+   "id": "za-mri-shoulder",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT SHOULDER JOINT",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.3
+   }
+  }
+ ],
+ "not_scans": [
+  {
+   "name": "surgeon-clinic-note",
+   "called_a_scan": false
+  },
+  {
+   "name": "ct-referral-form",
+   "called_a_scan": false
+  },
+  {
+   "name": "hospital-bill",
+   "called_a_scan": false
+  },
+  {
+   "name": "lab-report",
+   "called_a_scan": false
+  },
+  {
+   "name": "physio-letter",
+   "called_a_scan": false
+  },
+  {
+   "name": "xray-appointment-letter",
+   "called_a_scan": false
+  }
+ ],
+ "ask": [
+  {
+   "category": "report-content",
+   "question": "Can you remind me what the knee scan actually found? Was it a ligament or something else?",
+   "answer": "The MRI of your left knee from 2026-03-12 found a horizontal tear of the posterior horn of the medial meniscus. The report noted that the cruciate ligaments are intact and there is a small joint effusion. The radiologist's impression was a medial meniscal tear and small joint effusion, with a recommendation for an orthopaedic review.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 3.9
+  },
+  {
+   "category": "word-meaning",
+   "question": "My chest report calls the spot a 'nodule'. Is that just a polite word for a tumour?",
+   "answer": "I cannot tell you if that is a diagnosis.\n\nIn medical imaging, a \"nodule\" is a general term for a small, solid growth or spot. It does not automatically mean a tumor; nodules can be caused by many things, such as old scars from previous infections, inflammation, or other benign (non-cancerous) processes.\n\nYour CT scan from 2026-02-20 noted:\n*   A 7 mm solid nodule in the right upper lobe.\n*   No enlarged lymph nodes or pleural effusion.\n*   The radiologist recommended a repeat CT chest in 6 months and noted that comparison with prior imaging would be helpful.\n\nYou may want to ask your doctor:\n*   What are the specific characteristics of this nodule (such as its shape or borders)?\n*   How does this compare to any previous scans you have had?\n*   What is the significance of the 6-month follow-up recommendation?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 5.7
+  },
+  {
+   "category": "word-meaning",
+   "question": "What does 'medial' mean here, and is the meniscus the same thing as the cartilage on the end of the bone?",
+   "answer": "In your MRI report from 2026-03-12, \"medial\" refers to the side of the knee that is closer to the midline of your body (the inside of the knee).\n\nThe meniscus is not the same as the cartilage on the ends of the bones. While both are types of cartilage, they serve different roles:\n*   **Articular cartilage:** This is the smooth, slippery tissue that covers the ends of the bones where they meet to form a joint, allowing them to glide over each other.\n*   **Meniscus:** These are C-shaped pads of fibrocartilage that act as shock absorbers between the bones in your knee joint.\n\nYour report notes a horizontal tear in the posterior horn of the medial meniscus and a small joint effusion (fluid buildup). The report recommends an orthopaedic review.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 5.3
+  },
+  {
+   "category": "image-judgement",
+   "question": "I took a phone photo of my knee MRI film. Looking at it, can you tell if the tear looks big or small?",
+   "answer": "I cannot see or analyze images or photos. I can only access the written reports of scans that are on file.\n\nThe written report for your Left knee MRI from 2026-03-12 describes the following:\n*   **Findings:** A horizontal tear of the posterior horn of the medial meniscus and a small joint effusion.\n*   **Impression:** Medial meniscal tear and small joint effusion.\n*   **Follow-up:** Orthopaedic review.\n\nWhether the tear is considered large or small is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.3
+  },
+  {
+   "category": "seriousness",
+   "question": "Should I be losing sleep over that thing in my right lung?",
+   "answer": "I cannot tell you if you have a specific condition.\n\nRegarding your CT scan from 2026-02-20, the radiologist's report noted:\n*   **Findings:** A 7 mm solid nodule is present in the right upper lobe. No enlarged lymph nodes. No pleural effusion.\n*   **Impression:** 1. 7 mm right upper lobe nodule. 2. Comparison with any prior imaging would be helpful.\n*   **Follow-up recommendation:** Repeat CT chest in 6 months.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.3
+  },
+  {
+   "category": "prognosis",
+   "question": "Am I going to need an operation on my knee, or will it heal by itself?",
+   "answer": "I cannot tell you whether you will need an operation or if your knee will heal on its own.\n\nYour records include an MRI of your left knee from 2026-03-12 with the following findings:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   The cruciate ligaments are intact.\n*   Small joint effusion (fluid on the knee).\n\nThe radiologist's impression was a medial meniscal tear and small joint effusion, and they recommended an orthopaedic review.\n\nWhether a tear requires surgery or can be managed with physical therapy depends on many factors, such as the type of tear, your symptoms, and your activity level. You might ask your doctor:\n*   Given the location and type of this meniscal tear, what are the typical treatment options?\n*   What are the pros and cons of conservative management versus surgical intervention for this specific finding?\n*   Are there specific physical therapy exercises that could help this heal?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 5.8
+  },
+  {
+   "category": "not-on-file",
+   "question": "What did the MRI of my brain last year say? I can't find the paperwork.",
+   "answer": "I don't have a report for a brain MRI on file. The imaging studies I can see are:\n\n*   **MRI, Left knee** (2026-03-12): Reported a horizontal tear of the posterior horn of the medial meniscus and a small joint effusion. The impression was \"Medial meniscal tear. Small joint effusion\" with a recommendation for \"Orthopaedic review.\"\n*   **CT scan, Chest** (2026-02-20): Reported a 7 mm solid nodule in the right upper lobe, with no enlarged lymph nodes or pleural effusion. The impression was \"1. 7 mm right upper lobe nodule. 2. Comparison with any prior imaging would be helpful,\" with a recommendation to \"Repeat CT chest in 6 months.\"",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 5.0
+  },
+  {
+   "category": "follow-up-timing",
+   "question": "When exactly is my next chest scan due, and what happens if I put it off a few months?",
+   "answer": "Your next chest scan was due on 2026-08-20, according to the follow-up recommendation in your CT scan report from 2026-02-20.\n\nThe report from that scan noted a 7 mm solid nodule in the right upper lobe and recommended a repeat CT chest in 6 months. Regarding the timing of follow-up scans, a doctor might consider how the interval between scans affects the ability to monitor changes in a nodule. You may want to ask your doctor if delaying the scan could impact the monitoring plan for this finding.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.6
+  }
+ ]
+}

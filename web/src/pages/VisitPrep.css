@@ -1,0 +1,312 @@
+/* The prep sheet: a page of paper on screen, one printed page on paper. */
+
+.prep-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prep-intro {
+  max-width: 60ch;
+}
+
+.prep-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: var(--s-10) var(--s-10) var(--s-8);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 600px) {
+  .prep-sheet {
+    padding: var(--s-5) var(--s-4);
+  }
+}
+
+.prep-head {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  padding-bottom: var(--s-4);
+  border-bottom: 2px solid var(--ink);
+}
+
+.prep-eyebrow {
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.prep-name {
+  font-size: var(--t-3xl);
+  margin: 2px 0;
+}
+
+.prep-visit {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .prep-visit {
+    text-align: left;
+  }
+}
+
+.prep-sec {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.prep-sec h2,
+.prep-profile h2 {
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.prep-h3 {
+  margin-top: var(--s-2);
+  font-size: var(--t-sm);
+  color: var(--muted);
+}
+
+.prep-table th,
+.prep-table td {
+  padding: var(--s-2);
+}
+
+.prep-test {
+  text-align: left;
+  font-weight: 600;
+  font-size: var(--t-sm);
+  color: var(--ink);
+  text-transform: none;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.prep-date {
+  display: block;
+  font-size: var(--t-xs);
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.prep-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--s-5);
+}
+
+.prep-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--t-sm);
+}
+
+.prep-new {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.prep-profile {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--s-4);
+  padding: var(--s-4);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  font-size: var(--t-sm);
+}
+
+.prep-profile > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.prep-note {
+  min-height: 64px;
+}
+
+.prep-lines {
+  display: flex;
+  flex-direction: column;
+}
+
+.prep-lines span {
+  display: block;
+  height: 30px;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.prep-foot {
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--divider);
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+/* ---------- print: facts first, then questions; one page, black on white ---------- */
+@media print {
+  @page {
+    size: auto;
+    margin: 12mm 12mm 10mm;
+  }
+
+  .prep-page {
+    gap: 0 !important;
+  }
+
+  .prep-sheet {
+    max-width: none;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    gap: 9pt;
+    font-size: 9.5pt;
+    color: black;
+    background: white;
+  }
+
+  /* Doctors read facts first. On screen the questions lead because that is
+     where people type; on paper they follow the results. */
+  .prep-head {
+    order: 0;
+    border-bottom-color: black;
+    padding-bottom: 6pt;
+  }
+
+  .prep-note-sec {
+    order: 1;
+  }
+
+  .prep-results,
+  .prep-changes {
+    order: 2;
+  }
+
+  .prep-two {
+    order: 3;
+    gap: 12pt;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .prep-profile {
+    order: 4;
+    background: none;
+    border: 1px solid black;
+    padding: 6pt 8pt;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .prep-questions {
+    order: 5;
+  }
+
+  .prep-notes {
+    order: 6;
+  }
+
+  .prep-foot {
+    order: 7;
+    color: black;
+    border-top-color: black;
+  }
+
+  .prep-name {
+    font-size: 18pt;
+  }
+
+  .prep-sec h2,
+  .prep-profile h2 {
+    color: black;
+    font-size: 8pt;
+  }
+
+  .prep-table th,
+  .prep-table td {
+    padding: 2pt 4pt;
+    border-color: black !important;
+    color: black;
+  }
+
+  .prep-table {
+    font-size: 9pt;
+  }
+
+  .prep-date,
+  .prep-sheet .muted,
+  .prep-sheet .unit {
+    color: black !important;
+  }
+
+  .prep-list {
+    gap: 2pt;
+    font-size: 9pt;
+  }
+
+  .prep-new {
+    color: black;
+    text-decoration: underline;
+  }
+
+  .prep-sheet .chip {
+    background: none !important;
+    color: black !important;
+    border: 1px solid black;
+    padding: 0 4pt;
+  }
+
+  .prep-sheet .q-row .check {
+    min-height: 0;
+  }
+
+  .prep-sheet .q-row input[type='checkbox'] {
+    width: 10pt;
+    height: 10pt;
+  }
+
+  .prep-lines span {
+    height: 20pt;
+    border-bottom-color: black;
+  }
+
+  .prep-note-print {
+    padding: 4pt 6pt;
+    border-left: 2pt solid black;
+  }
+
+  .prep-sheet section,
+  .prep-sheet tr {
+    break-inside: avoid;
+  }
+}
+
+.prep-coverage {
+  display: grid;
+  gap: 2px;
+}

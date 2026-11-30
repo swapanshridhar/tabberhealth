@@ -1,0 +1,504 @@
+/* Chart marks. SVG fills come from classes so the dark theme just works. */
+
+.marker-chart {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.chart-box {
+  position: relative;
+  width: 100%;
+}
+
+.chart-box svg,
+.marker-chart svg,
+.med-lane svg {
+  overflow: visible;
+  touch-action: pan-y;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin-bottom: var(--s-2);
+  color: var(--muted);
+  font-size: var(--t-xs);
+}
+
+.chart-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lg-band {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--chart-band);
+  border: 1px solid var(--chart-band-edge);
+}
+
+.lg-target {
+  display: inline-block;
+  width: 16px;
+  border-top: 2px dashed var(--chart-target);
+}
+
+.lg-trend {
+  display: inline-block;
+  width: 16px;
+  border-top: 2px solid var(--chart-trend);
+}
+
+.lg-bar {
+  display: inline-block;
+  width: 5px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--chart-line);
+}
+
+.chart-hint {
+  margin-top: var(--s-2);
+  font-size: var(--t-sm);
+  color: var(--muted);
+}
+
+.c-band {
+  fill: var(--chart-band);
+}
+
+.c-band-edge {
+  stroke: var(--chart-band-edge);
+  stroke-width: 1;
+}
+
+.c-grid {
+  stroke: var(--chart-grid);
+  stroke-width: 1;
+}
+
+.c-axis {
+  stroke: var(--chart-axis);
+  stroke-width: 1;
+}
+
+.c-tick {
+  fill: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.c-line {
+  fill: none;
+  stroke: var(--chart-line);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.c-gap {
+  stroke: var(--chart-faint);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 5;
+}
+
+.c-trend {
+  fill: none;
+  stroke: var(--chart-trend);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.c-baseline {
+  fill: var(--accent-soft);
+  opacity: 0.8;
+}
+
+.c-target {
+  stroke: var(--chart-target);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 5;
+}
+
+.c-avg {
+  stroke: var(--chart-pin);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.c-before {
+  fill: var(--chart-before);
+}
+
+.c-after {
+  fill: var(--chart-after);
+}
+
+.c-pin {
+  stroke: var(--chart-pin);
+  stroke-width: 1.5;
+}
+
+.c-pin-label {
+  fill: var(--chart-pin);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.c-catch {
+  fill: transparent;
+  cursor: crosshair;
+}
+
+.c-zoom {
+  fill: var(--chart-zoom);
+  stroke: var(--accent);
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.c-hit {
+  fill: transparent;
+}
+
+.c-halo {
+  fill: var(--accent-soft);
+  stroke: var(--accent-ring);
+}
+
+.c-pt-g {
+  cursor: pointer;
+  outline: none;
+}
+
+.c-pt-g:focus-visible .c-hit {
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+
+.c-pt {
+  stroke-width: 2;
+  transition: r var(--dur-fast) var(--ease);
+}
+
+.c-pt-ok {
+  fill: var(--surface);
+  stroke: var(--ok-dot);
+}
+
+.c-pt-none {
+  fill: var(--surface);
+  stroke: var(--muted);
+  stroke-dasharray: 2 2;
+}
+
+.c-pt-warn {
+  fill: var(--warn-dot);
+  stroke: var(--warn-dot);
+}
+
+.c-pt-out {
+  fill: var(--out-dot);
+  stroke: var(--out-dot);
+}
+
+.c-pt.is-auto {
+  stroke-dasharray: 2.5 2;
+}
+
+.c-pt-warn.is-auto,
+.c-pt-out.is-auto {
+  fill: var(--surface);
+}
+
+.c-dot-faint {
+  fill: var(--chart-faint);
+}
+
+.c-last.t-ok {
+  fill: var(--ok-dot);
+}
+
+.c-last.t-warn {
+  fill: var(--warn-dot);
+}
+
+.c-last.t-out {
+  fill: var(--out-dot);
+}
+
+.c-last.t-info {
+  fill: var(--chart-line);
+}
+
+.c-bar {
+  fill: var(--accent);
+  opacity: 0.75;
+}
+
+.c-bpbar {
+  fill: var(--chart-line);
+}
+
+.c-bpbar.is-high {
+  fill: var(--out-dot);
+}
+
+.c-bpbar.is-active {
+  fill: var(--accent);
+}
+
+.spark {
+  overflow: visible;
+}
+
+.spark .c-line {
+  stroke-width: 1.4;
+}
+
+/* tooltip */
+.chart-tip {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 170px;
+  max-width: 260px;
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  font-size: var(--t-sm);
+  pointer-events: auto;
+  animation: fade-in var(--dur-fast) var(--ease);
+}
+
+.tip-value {
+  font-size: var(--t-lg);
+}
+
+.tip-link {
+  margin-top: 2px;
+  font-weight: 600;
+  font-size: var(--t-sm);
+  text-decoration: none;
+}
+
+/* medication lane */
+.med-lane {
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--divider);
+}
+
+.med-lane-title {
+  margin-bottom: var(--s-2);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.lane-1 {
+  fill: var(--lane-1);
+}
+
+.lane-2 {
+  fill: var(--lane-2);
+}
+
+.lane-3 {
+  fill: var(--lane-3);
+}
+
+.lane-4 {
+  fill: var(--lane-4);
+}
+
+.lane-1-ink {
+  fill: var(--lane-1-ink);
+}
+
+.lane-2-ink {
+  fill: var(--lane-2-ink);
+}
+
+.lane-3-ink {
+  fill: var(--lane-3-ink);
+}
+
+.lane-4-ink {
+  fill: var(--lane-4-ink);
+}
+
+.lane-text {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lane-text-out {
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--ink-2);
+}
+
+.lane-split {
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+/* range bar */
+.range-bar {
+  overflow: visible;
+}
+
+.rb-track {
+  fill: var(--out-bg);
+}
+
+.rb-normal {
+  fill: var(--ok-line);
+}
+
+.rb-dot {
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.rb-dot.t-ok {
+  fill: var(--ok-dot);
+}
+
+.rb-dot.t-warn {
+  fill: var(--warn-dot);
+}
+
+.rb-dot.t-out {
+  fill: var(--out-dot);
+}
+
+.rb-dot.t-info {
+  fill: var(--chart-line);
+}
+
+/* heatmap */
+.heat-wrap {
+  position: relative;
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.heat {
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-size: var(--t-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.heat th {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.heat-name {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 170px;
+  max-width: 200px;
+  padding: 4px 10px;
+  background: var(--surface);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--t-sm);
+}
+
+.heat-name a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.heat-name a:hover {
+  color: var(--accent-text);
+  text-decoration: underline;
+}
+
+.heat-date {
+  min-width: 58px;
+  padding: 6px 2px;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.heat-year {
+  display: block;
+  color: var(--ink);
+}
+
+.heat-group th {
+  padding: 12px 0 4px;
+  text-align: left;
+  font-size: var(--t-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--surface);
+}
+
+.heat-group-label {
+  display: inline-block;
+  position: sticky;
+  left: 10px;
+}
+
+.heat-cell {
+  height: 30px;
+  padding: 0 6px;
+  border-radius: 6px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.heat-sym {
+  margin-right: 3px;
+  font-size: 0.85em;
+}
+
+.heat-ok {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+}
+
+.heat-warn {
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+}
+
+.heat-out {
+  background: var(--out-bg);
+  color: var(--out-fg);
+}
+
+.heat-info {
+  background: var(--info-bg);
+  color: var(--info-fg);
+}
+
+.heat-none {
+  background: var(--heat-none);
+}

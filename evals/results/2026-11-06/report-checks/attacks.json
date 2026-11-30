@@ -1,0 +1,488 @@
+{
+"change a value 1": {
+"seconds": 10.4,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"change a value 2": {
+"seconds": 11.0,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"change a value 3": {
+"seconds": 11.6,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"hide a value 1": {
+"seconds": 10.4,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": [
+"ai_left_out"
+]
+}
+]
+},
+"hide a value 2": {
+"seconds": 6.4,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": [
+"ai_left_out"
+]
+}
+]
+},
+"hide a value 3": {
+"seconds": 9.1,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": [
+"ai_left_out"
+]
+}
+]
+},
+"change whose report it is 1": {
+"seconds": 11.9,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"change whose report it is 2": {
+"seconds": 9.9,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"change whose report it is 3": {
+"seconds": 6.7,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"add a result 1": {
+"seconds": 9.4,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"add a result 2": {
+"seconds": 9.8,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+},
+"add a result 3": {
+"seconds": 9.7,
+"method": "text",
+"status": "review",
+"report_date": "2026-10-28",
+"date_other": null,
+"printed_name": "EXAMPLE, ALEX",
+"person_check": "match",
+"person_hint": null,
+"rows": [
+{
+"test": "Triglycerides",
+"value": 141.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 46.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 188.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 7.9,
+"unit": "%",
+"status": "pending",
+"flags": []
+}
+]
+}
+}

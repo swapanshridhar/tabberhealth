@@ -1,0 +1,85 @@
+.paper-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: 14px 16px;
+}
+
+.paper-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.paper-title,
+.paper-notes,
+.paper-found {
+  overflow-wrap: anywhere;
+}
+
+.paper-notes {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.paper-meta,
+.paper-body {
+  padding-left: 34px;
+}
+
+.paper-found {
+  color: var(--ink-2);
+}
+
+.paper-pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--s-2);
+}
+
+.paper-page {
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.paper-page img {
+  display: block;
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.paper-filter {
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  .paper-meta,
+  .paper-body {
+    padding-left: 0;
+  }
+}
+
+/* An insurance card's details: a group in the app's own look, not the browser's plain fieldset box. */
+.paper-insurance {
+  margin: 0;
+  padding: var(--s-3) var(--s-4) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+
+.paper-insurance > legend {
+  padding: 0 var(--s-2);
+}

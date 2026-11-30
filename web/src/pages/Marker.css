@@ -1,0 +1,88 @@
+.marker-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+}
+
+.marker-latest {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--s-2);
+}
+
+.marker-page .btn.is-on {
+  background: var(--accent-soft);
+  border-color: var(--accent-ring);
+  color: var(--accent-text);
+}
+
+.range-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+
+.range-note svg {
+  margin-top: 2px;
+  color: var(--muted);
+}
+
+.marker-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+  gap: var(--s-4);
+}
+
+.about-text {
+  max-width: 64ch;
+  line-height: 1.6;
+}
+
+.marker-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  align-self: start;
+}
+
+.marker-table .nowrap,
+.nowrap {
+  white-space: nowrap;
+}
+
+.marker-table th:first-child,
+.marker-table td:first-child {
+  padding-left: var(--s-5);
+}
+
+.marker-table th:last-child,
+.marker-table td:last-child {
+  padding-right: var(--s-5);
+}
+
+@media (max-width: 760px) {
+  .marker-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .marker-latest {
+    align-items: flex-start;
+  }
+
+  .marker-head .value-hero {
+    font-size: var(--t-4xl);
+  }
+}
+
+/* it names a medicine, which can be longer than a small phone is wide */
+.marker-compare {
+  white-space: normal;
+  text-align: center;
+}

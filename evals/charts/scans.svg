@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 239" role="img" aria-label="Scanned values read right, of 333" font-family="system-ui,sans-serif">
+<style>
+.bg{fill:#FFFFFF;stroke:#E6E8EE}.t{font:600 15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#0F1115}.s{font:12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#5B6170}
+.l{font:12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#5B6170}.n{font:12px ui-monospace,'SF Mono',Menlo,monospace;fill:#3A4150}.p{font:500 12px ui-monospace,'SF Mono',Menlo,monospace;fill:#4F46E5}
+.v{font:500 12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#0F1115;font-variant-numeric:tabular-nums}.g{stroke:#E6E8EE}.b{stroke:#8A3A12;stroke-dasharray:3 3}.bl{font:12px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#8A3A12}
+.r{stroke:#C9CED8;stroke-width:2;stroke-linecap:round}.f{fill:#4F46E5;stroke:#FFFFFF;stroke-width:2}.h{fill:#FFFFFF;stroke:#5B6170;stroke-width:2}.q{fill:#8D93A1;stroke:#FFFFFF;stroke-width:2}
+.c2{fill:#C2570C;stroke:#FFFFFF;stroke-width:2}.c3{fill:#00928F;stroke:#FFFFFF;stroke-width:2}.band{fill:#F2F3F7}.ok{fill:#E7F6EF}.no{fill:#F7E0D3}.okt{font:500 12.5px system-ui,sans-serif;fill:#0F7A52}.not{font:500 12.5px system-ui,sans-serif;fill:#8A3A12}
+.mo{fill:#EEF0FF;stroke:#4F46E5;stroke-width:1.5}.co{fill:#F2F3F7;stroke:#8D93A1}.pe{fill:#E7F6EF;stroke:#0F7A52}.st{fill:#FFFFFF;stroke:#0F1115;stroke-width:1.5}.in{fill:#FFFFFF;stroke:#C9CED8}.bt{font:600 13px system-ui,-apple-system,sans-serif;fill:#0F1115}.bs{font:11.5px system-ui,-apple-system,sans-serif;fill:#3A4150}.al{font:11.5px system-ui,-apple-system,sans-serif;fill:#5B6170}.ar{fill:none;stroke:#5B6170;stroke-width:1.5}.ah{fill:#5B6170}.key{font:600 12.5px system-ui,-apple-system,sans-serif;fill:#0F1115}.ro{fill:none;stroke:#4F46E5;stroke-width:1.8}.rol{font:600 11.5px system-ui,-apple-system,sans-serif;fill:#4F46E5}
+@media (prefers-color-scheme:dark){.bg{fill:#161920;stroke:#262B35}.t,.v{fill:#ECEEF2}.s,.l{fill:#A0A6B3}.n{fill:#C9CDD6}.p{fill:#ABA6FF}.g{stroke:#262B35}.b{stroke:#F4B08C}.bl{fill:#F4B08C}.r{stroke:#4A5160}
+.f{fill:#7D77F7;stroke:#161920}.h{fill:#161920;stroke:#A0A6B3}.q{fill:#6F7685;stroke:#161920}.c2{fill:#D2752B;stroke:#161920}.c3{fill:#14A5A3;stroke:#161920}.band{fill:#1F2430}.ok{fill:#12342A}.no{fill:#3D2115}.okt{fill:#6FD9AA}.not{fill:#F4B08C}
+.mo{fill:#23234A;stroke:#7D77F7}.co{fill:#1F2430;stroke:#6F7685}.pe{fill:#12342A;stroke:#6FD9AA}.st{fill:#161920;stroke:#ECEEF2}.in{fill:#161920;stroke:#4A5160}.bt,.key{fill:#ECEEF2}.bs{fill:#C9CDD6}.al{fill:#A0A6B3}.ar{stroke:#A0A6B3}.ah{fill:#A0A6B3}.ro{stroke:#ABA6FF}.rol{fill:#ABA6FF}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="238" rx="10"/>
+<text class="t" x="18" y="28">Scanned values read right, of 333</text>
+<text class="s" x="18" y="47">Hollow: through OCR. Filled: from the page image. Same 24 made-up scans, so read the gap, not the 100%.</text>
+<line class="g" x1="196.0" x2="196.0" y1="66" y2="211"/><text class="l" x="196.0" y="227" text-anchor="middle">100</text>
+<line class="g" x1="303.7" x2="303.7" y1="66" y2="211"/><text class="l" x="303.7" y="227" text-anchor="middle">150</text>
+<line class="g" x1="411.5" x2="411.5" y1="66" y2="211"/><text class="l" x="411.5" y="227" text-anchor="middle">200</text>
+<line class="g" x1="519.2" x2="519.2" y1="66" y2="211"/><text class="l" x="519.2" y="227" text-anchor="middle">250</text>
+<line class="g" x1="626.9" x2="626.9" y1="66" y2="211"/><text class="l" x="626.9" y="227" text-anchor="middle">300</text>
+<line class="g" x1="698.0" x2="698.0" y1="66" y2="211"/><text class="l" x="698.0" y="227" text-anchor="middle">333</text>
+<g><title>gemma4:26b-a4b-it-qat: 232 of 333 through OCR, 333 of 333 from the page image.</title><text class="p" x="182" y="86" text-anchor="end">gemma4:26b-a4b-it-qat</text><line class="r" x1="480.4" x2="698.0" y1="82" y2="82"/><circle class="h" cx="480.4" cy="82" r="4.5"/><circle class="f" cx="698.0" cy="82" r="6"/><text class="v" x="709.0" y="86">333</text></g>
+<g><title>gemma4:12b: 189 of 333 through OCR, 333 of 333 from the page image.</title><text class="n" x="182" y="113" text-anchor="end">gemma4:12b</text><line class="r" x1="387.8" x2="698.0" y1="109" y2="109"/><circle class="h" cx="387.8" cy="109" r="4.5"/><circle class="q" cx="698.0" cy="109" r="6"/><text class="v" x="709.0" y="113">333</text></g>
+<g><title>qwen3.5:9b: 152 of 333 through OCR, 332 of 333 from the page image.</title><text class="n" x="182" y="140" text-anchor="end">qwen3.5:9b</text><line class="r" x1="308.0" x2="695.8" y1="136" y2="136"/><circle class="h" cx="308.0" cy="136" r="4.5"/><circle class="q" cx="695.8" cy="136" r="6"/><text class="v" x="706.8" y="140">332</text></g>
+<g><title>qwen3.5:27b: 154 of 333 through OCR, 328 of 333 from the page image.</title><text class="n" x="182" y="167" text-anchor="end">qwen3.5:27b</text><line class="r" x1="312.3" x2="687.2" y1="163" y2="163"/><circle class="h" cx="312.3" cy="163" r="4.5"/><circle class="q" cx="687.2" cy="163" r="6"/><text class="v" x="698.2" y="167">328</text></g>
+<g><title>gemma3:12b: 195 of 333 through OCR, 308 of 333 from the page image.</title><text class="n" x="182" y="194" text-anchor="end">gemma3:12b</text><line class="r" x1="400.7" x2="644.1" y1="190" y2="190"/><circle class="h" cx="400.7" cy="190" r="4.5"/><circle class="q" cx="644.1" cy="190" r="6"/><text class="v" x="655.1" y="194">308</text></g>
+</svg>

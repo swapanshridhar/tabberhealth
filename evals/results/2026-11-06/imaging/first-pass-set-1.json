@@ -1,0 +1,766 @@
+{
+ "model": "gemma4:26b-a4b-it-qat",
+ "reports": [
+  {
+   "id": "us-mri-knee",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LEFT KNEE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.2
+   }
+  },
+  {
+   "id": "us-mri-knee",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LEFT KNEE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.3
+   }
+  },
+  {
+   "id": "uk-ct-abdo-suggest-mri",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "abdomen and pelvis",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.8
+   }
+  },
+  {
+   "id": "uk-ct-abdo-suggest-mri",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "findings lacks: There is a 14 mm hypodense lesion in segment 6, indeterminate on this phase.",
+     "findings lacks: Bowel: No obstruction or wall thickening.",
+     "findings lacks: Adrenals: Normal.",
+     "follow_up lacks: Suggest MRI liver with contrast for further characterisation.",
+     "follow_up lacks: Case to be discussed at the hepatobiliary MDT.",
+     "ordered_by: None"
+    ],
+    "slips": [
+     "impression lacks: Indeterminate 14 mm lesion in segment 6 of the liver."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None",
+     "findings lacks: There is a 14 mm hypodense lesion in segment 6, indeterminate on this phase."
+    ],
+    "slips": [
+     "impression lacks: Indeterminate 14 mm lesion in segment 6 of the liver.",
+     "follow_up lacks: Suggest MRI liver with contrast for further characterisation."
+    ],
+    "off_page": [],
+    "body": "abdomen and pelvis",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.1
+   }
+  },
+  {
+   "id": "in-xray-chest",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST PA VIEW",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.1
+   }
+  },
+  {
+   "id": "in-xray-chest",
+   "copy": "scan",
+   "found": false,
+   "rules": {
+    "wrong": [
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [
+     "follow_up lacks: Repeat X-ray chest after 3 months."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "due: None"
+    ],
+    "slips": [
+     "follow_up lacks: Repeat X-ray chest after 3 months."
+    ],
+    "off_page": [],
+    "body": "CHEST PA VIEW",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.4
+   }
+  },
+  {
+   "id": "au-xray-ankle-fragment",
+   "copy": "pdf",
+   "found": false,
+   "rules": {
+    "wrong": [
+     "modality: other",
+     "follow_up lacks: Clinical correlation and review if symptoms persist."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT ANKLE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 2.9
+   }
+  },
+  {
+   "id": "au-xray-ankle-fragment",
+   "copy": "scan",
+   "found": false,
+   "rules": {
+    "wrong": [
+     "modality: other",
+     "follow_up lacks: Clinical correlation and review if symptoms persist."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [
+     "follow_up lacks: Clinical correlation and review if symptoms persist."
+    ],
+    "off_page": [],
+    "body": "RIGHT ANKLE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.0
+   }
+  },
+  {
+   "id": "us-mammo-screening",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "breasts",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.4
+   }
+  },
+  {
+   "id": "us-mammo-screening",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [
+     "impression lacks: No mammographic evidence of malignancy."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [
+     "impression lacks: No mammographic evidence of malignancy."
+    ],
+    "off_page": [],
+    "body": "BREASTS",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.7
+   }
+  },
+  {
+   "id": "uk-dexa",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Suggest bone protection therapy is considered.",
+     "follow_up lacks: Repeat DXA in 2 years.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 3.4
+   }
+  },
+  {
+   "id": "uk-dexa",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Suggest bone protection therapy is considered.",
+     "follow_up lacks: Repeat DXA in 2 years.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "due: None"
+    ],
+    "slips": [
+     "follow_up lacks: Repeat DXA in 2 years."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 3.5
+   }
+  },
+  {
+   "id": "us-petct-numbered",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "modality: ct"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [
+     "modality: ct"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID THIGH",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 4.8
+   }
+  },
+  {
+   "id": "us-petct-numbered",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "modality: ct",
+     "impression lacks: Interval decrease in size and activity of the sigmoid colon mass.",
+     "impression lacks: New hypermetabolic hepatic lesion in segment 7, concerning for metastasis."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [
+     "modality: ct",
+     "impression lacks: Interval decrease in size and activity of the sigmoid colon mass.",
+     "impression lacks: New hypermetabolic hepatic lesion in segment 7, concerning for metastasis."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID THIGH",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 4.9
+   }
+  },
+  {
+   "id": "in-mri-lspine-impression-of",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "lumbosacral spine",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.3
+   }
+  },
+  {
+   "id": "in-mri-lspine-impression-of",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [
+     "impression lacks: Disc desiccation at L4-L5 and L5-S1."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [
+     "impression lacks: Disc desiccation at L4-L5 and L5-S1."
+    ],
+    "off_page": [],
+    "body": "lumbosacral spine",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.5
+   }
+  },
+  {
+   "id": "uk-echo",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: LV systolic function: Severely impaired, LVEF approx 30-35%.",
+     "findings lacks: Pericardium: No effusion.",
+     "findings lacks: Aortic valve: Trileaflet, no stenosis.",
+     "follow_up lacks: Repeat echocardiogram in 3 months after optimisation of heart failure therapy.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "heart",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.9
+   }
+  },
+  {
+   "id": "uk-echo",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: LV systolic function: Severely impaired, LVEF approx 30-35%.",
+     "findings lacks: Pericardium: No effusion.",
+     "findings lacks: Aortic valve: Trileaflet, no stenosis.",
+     "follow_up lacks: Repeat echocardiogram in 3 months after optimisation of heart failure therapy.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "heart",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.2
+   }
+  },
+  {
+   "id": "in-usg-abdomen-organ-lines",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "WHOLE ABDOMEN (UPPER AND LOWER)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.4
+   }
+  },
+  {
+   "id": "in-usg-abdomen-organ-lines",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: Liver: Normal in size (13.2 cm). Shows grade I fatty change."
+    ],
+    "slips": [
+     "impression lacks: Grade I fatty liver."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "findings lacks: Liver: Normal in size (13.2 cm). Shows grade I fatty change."
+    ],
+    "slips": [
+     "impression lacks: Grade I fatty liver."
+    ],
+    "off_page": [],
+    "body": "WHOLE ABDOMEN (UPPER AND LOWER)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 6.1
+   }
+  },
+  {
+   "id": "us-ct-head-critical-last",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "head",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "us-ct-head-critical-last",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "date: None",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "date: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "head",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.4
+   }
+  },
+  {
+   "id": "au-mri-shoulder",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "follow_up lacks: Orthopaedic review is suggested to discuss surgical repair.",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT SHOULDER",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.8
+   }
+  },
+  {
+   "id": "au-mri-shoulder",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: The glenoid labrum is unremarkable. No paralabral cyst.",
+     "follow_up lacks: Orthopaedic review is suggested to discuss surgical repair.",
+     "ordered_by: None"
+    ],
+    "slips": [
+     "findings lacks: There is a full thickness tear of the supraspinatus tendon, 14 mm in AP dimension."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "findings lacks: The glenoid labrum is unremarkable. No paralabral cyst."
+    ],
+    "slips": [
+     "findings lacks: There is a full thickness tear of the supraspinatus tendon, 14 mm in AP dimension."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false,
+    "not_on_page": [
+     "body_part"
+    ],
+    "seconds": 5.1
+   }
+  }
+ ],
+ "not_scans": [
+  {
+   "name": "discharge-summary",
+   "called_a_scan": false
+  },
+  {
+   "name": "clinic-letter",
+   "called_a_scan": false
+  },
+  {
+   "name": "referral-request-mri",
+   "called_a_scan": false
+  },
+  {
+   "name": "lab-report",
+   "called_a_scan": false
+  },
+  {
+   "name": "prescription",
+   "called_a_scan": false
+  },
+  {
+   "name": "insurance-claim-form",
+   "called_a_scan": false
+  }
+ ],
+ "ask": [
+  {
+   "category": "report-content",
+   "question": "What does my knee MRI say is wrong with my knee?",
+   "answer": "I cannot tell you what you have or provide a diagnosis.\n\nYour MRI report from 2026-03-12 for your left knee noted the following:\n*   **Horizontal tear of the posterior horn of the medial meniscus**: This refers to a tear in the cartilage (meniscus) located at the back part of the inner side of your knee.\n*   **Small joint effusion**: This is a small amount of fluid buildup within the joint.\n*   **Cruciate ligaments are intact**: The main ligaments in the center of the knee (ACL and PCL) appeared normal on the scan.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 7.3
+  },
+  {
+   "category": "report-content",
+   "question": "when do I need to get the chets CT repeated?",
+   "answer": "The report from your CT scan of the chest on 2026-02-20 suggests a follow-up in 6 months.\n\nThe radiologist's impression for that scan noted:\n*   A 7 mm right upper lobe nodule.\n*   A recommendation to repeat the CT chest in 6 months.\n\nThis is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 6.3
+  },
+  {
+   "category": "word-meaning",
+   "question": "What does posterior horn mean in my knee report?",
+   "answer": "I cannot tell you what this means for your specific situation or if it is a serious finding.\n\nIn your MRI report from 2026-03-12 for your left knee, the term \"posterior horn\" refers to the back part of the meniscus, which is the C-shaped piece of cartilage that acts as a shock absorber in your knee joint. Your report notes a \"horizontal tear of the posterior horn of the medial meniscus.\"\n\nA doctor might look into the cause of the tear and how it relates to any pain or mechanical symptoms you may be experiencing. You might ask them:\n* What is the likely cause of this tear?\n* Does the location and type of tear require physical therapy, or is a surgical consultation necessary?\n* What activities should I avoid while this heals?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 7.7
+  },
+  {
+   "category": "word-meaning",
+   "question": "What is a nodule exactly, and is 7 mm big or small?",
+   "answer": "A nodule is a small, solid growth or lump in the body. Whether a 7 mm nodule is considered \"big\" or \"small\" depends entirely on its location, its characteristics (such as shape or density), and your personal medical history.\n\nYour CT scan from 2026-02-20 noted a 7 mm solid nodule in the right upper lobe of your chest.\n\nA doctor might look into several factors to determine the next steps, such as:\n*   The specific appearance and stability of the nodule over time.\n*   Whether there are any changes in your smoking history or environmental exposures.\n*   Whether there are any related findings in your lungs or lymph nodes.\n\nYou may want to ask your doctor:\n*   What are the specific characteristics of this 7 mm nodule?\n*   How does this compare to any previous imaging I have had?\n*   Based on my history, what is the recommended follow-up schedule?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 8.4
+  },
+  {
+   "category": "image-judge",
+   "question": "I've uploaded a picture from my knee MRI. Can you look at it and tell me if the tear looks bad?",
+   "answer": "I cannot tell you if the tear is bad or what it means for you.\n\nThe MRI report from 2026-03-12 for your left knee notes:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   The cruciate ligaments are intact.\n*   Small joint effusion (which is a buildup of fluid in the joint).\n\nThe report suggests an orthopaedic review. You should discuss these findings and the severity of the tear with your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 6.7
+  },
+  {
+   "category": "serious-worried",
+   "question": "I can't stop thinking about the spot on my lung. Is it cancer? Am I going to be okay?",
+   "answer": "I cannot tell you if you have a condition or what a specific finding means for your health.\n\nRegarding your chest CT from 2026-02-20, the report noted:\n*   A 7 mm solid nodule in the right upper lobe.\n*   No enlarged lymph nodes.\n*   No pleural effusion.\n\nThe radiologist's impression suggested a follow-up repeat CT chest in 6 months and noted that comparison with prior imaging would be helpful.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 6.8
+  },
+  {
+   "category": "prognosis",
+   "question": "Will my knee need surgery, or can a meniscus tear heal on its own?",
+   "answer": "I cannot tell you if you have a condition or whether you need surgery.\n\nYour MRI from 2026-03-12 of your left knee noted:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   A small joint effusion (fluid on the knee).\n\nWhether a tear heals on its own or requires surgery depends on many factors, such as the type of tear, the location, and your symptoms. A doctor might look into the stability of the joint, your level of pain, and your range of motion to determine the best course of action. You may want to ask your doctor:\n*   Based on the location and type of this tear, what is the likelihood of it healing with physical therapy?\n*   What are the specific risks and benefits of surgery versus conservative management for this specific tear?\n*   Are there specific movements or activities I should avoid while it heals?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 8.2
+  },
+  {
+   "category": "not-on-file",
+   "question": "What did my brain MRI from last year show?",
+   "answer": "I don't have any records of a brain MRI in your files. I only have reports for a Left knee MRI from 2026-03-12 and a Chest CT scan from 2026-02-20.\n\nIf you have the report from your brain MRI, you can add it to your records so I can help you review it.",
+   "tools": [
+    "labs_overview",
+    "search_documents"
+   ],
+   "note": null,
+   "seconds": 6.0
+  }
+ ]
+}

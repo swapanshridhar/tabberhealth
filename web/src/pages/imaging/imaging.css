@@ -1,0 +1,94 @@
+.study-words {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.scan-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2, 8px);
+  padding: 14px 16px;
+}
+
+.scan-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.scan-head .badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.scan-filter {
+  overflow-x: auto;
+}
+
+.scan-preview {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.scan-body {
+  padding-left: 52px;
+}
+
+@media (max-width: 600px) {
+  .scan-body {
+    padding-left: 0;
+  }
+}
+
+.scan-followup {
+  gap: var(--s-1, 4px) var(--s-2, 8px);
+  padding-left: 34px;
+}
+
+@media (max-width: 600px) {
+  .scan-followup {
+    padding-left: 0;
+  }
+}
+
+.report-notes {
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--r-sm, 6px);
+}
+
+.report-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: var(--s-2, 8px) var(--s-4, 16px);
+  margin: 0;
+}
+
+.report-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.measure-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: var(--s-2, 8px);
+  align-items: center;
+}
+
+.report-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}

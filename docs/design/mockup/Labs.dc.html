@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TabberHealth · Labs</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Inter:wght@400..700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#4F46E5}a:hover{color:#4338CA}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: {{ground}}; color: #0F1115; font-family: Geist, Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.5; display: flex; flex-wrap: wrap">
+
+<nav aria-label="Main" style="flex: 1 1 220px; max-width: 100%; box-sizing: border-box; padding: 24px 18px; border-right: 1px solid #E6E8EE; background: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#4F46E5"></rect><path d="M7 17 L11 17 L13 11 L16 21 L18 15 L21 15" fill="none" stroke="#F7F8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-family: Geist, Inter, system-ui, sans-serif; font-size: 24px; font-weight: 600">TabberHealth</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; border: 2px solid #4F46E5; background: #FFFFFF; font-weight: 600; align-self: flex-start"><span style="width: 30px; height: 30px; border-radius: 50%; background: #4F46E5; color: #fff; display: grid; place-items: center; font-size: 13px">R</span>Alex</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Main.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Today</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Timeline</a>
+<a href="Labs.dc.html" aria-current="page" style="padding: 10px 12px; border-radius: 10px; background: #FFFFFF; color: #0F1115; font-weight: 600; text-decoration: none; box-shadow: inset 0 0 0 1px #E0E3FF">Labs</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Medicines</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Body</a>
+<a href="VisitPrep.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Visits</a>
+<a href="Review.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Records</a>
+<a href="Ask.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Ask</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6170; padding: 0 12px">Saved views</span>
+<a href="Marker.dc.html" style="padding: 8px 12px; border-radius: 10px; color: #3A4150; text-decoration: none; font-size: 14px">Lipids since the statin</a>
+<a href="#main" style="padding: 8px 12px; border-radius: 10px; color: #3A4150; text-decoration: none; font-size: 14px">Metabolic panel</a>
+</div>
+</nav>
+
+<main id="main" style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 24px clamp(16px, 3vw, 36px) 120px; display: flex; flex-direction: column; gap: 18px; max-width: 1180px">
+
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
+<div>
+<h1 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 38px; line-height: 1.1">Labs</h1>
+<p style="margin: 4px 0 0; color: #5B6170">31 markers · 10 test dates since March 2021 · 3 labs</p>
+</div>
+<div role="group" aria-label="View" style="display: flex; border: 1px solid #DADDE5; border-radius: 12px; overflow: hidden; background: #FFFFFF">
+<button type="button" onClick="{{showList}}" aria-pressed="{{listPressed}}" style="min-height: 44px; padding: 0 16px; border: 0; background: {{listBg}}; color: {{listFg}}; font: inherit; font-weight: 600; cursor: pointer">Trends</button>
+<button type="button" onClick="{{showHeat}}" aria-pressed="{{heatPressed}}" style="min-height: 44px; padding: 0 16px; border: 0; background: {{heatBg}}; color: {{heatFg}}; font: inherit; font-weight: 600; cursor: pointer">All results</button>
+</div>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+<button type="button" onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid {{f.border}}; background: {{f.bg}}; color: {{f.fg}}; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">{{f.label}}</button>
+</sc-for>
+<span style="flex: 1"></span>
+<span style="font-size: 14px; color: #5B6170">{{compareText}}</span>
+<a href="Marker.dc.html" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 10px; background: {{compareBg}}; color: {{compareFg}}; text-decoration: none; font-weight: 600; font-size: 14px">Compare</a>
+</div>
+
+<sc-if value="{{isList}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<section style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); overflow: hidden">
+<h2 style="margin: 0; padding: 12px 18px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6170; background: #F5F6F9; border-bottom: 1px solid #EEF0F4">{{g.name}}</h2>
+<sc-for list="{{g.rows}}" as="r" hint-placeholder-count="3">
+<div style="display: grid; grid-template-columns: 32px minmax(150px, 1.4fr) minmax(110px, 0.8fr) minmax(110px, 0.8fr) minmax(160px, 1.6fr) minmax(90px, 0.6fr); align-items: center; gap: 12px; padding: 10px 18px; border-top: 1px solid #F0F2F5">
+<label style="display: grid; place-items: center"><span style="position: absolute; left: -9999px">Compare {{r.name}}</span><input type="checkbox" checked="{{r.checked}}" onChange="{{r.toggle}}" style="width: 18px; height: 18px; accent-color: #4F46E5"></label>
+<a href="{{r.href}}" style="color: #0F1115; text-decoration: none"><div style="font-weight: 600">{{r.name}}</div><div style="font-size: 13px; color: #5B6170">{{r.sub}}</div></a>
+<div style="font-variant-numeric: tabular-nums"><span style="font-size: 20px; font-weight: 600">{{r.latest}}</span> <span style="font-size: 13px; color: #5B6170">{{r.unit}}</span></div>
+<span style="justify-self: start; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: {{r.chipBg}}; color: {{r.chipFg}}">{{r.status}}</span>
+<svg viewBox="0 0 240 36" width="100%" height="36" role="img" aria-label="{{r.aria}}">
+<rect x="0" y="{{r.bandY}}" width="240" height="{{r.bandH}}" fill="#E7F6EF"></rect>
+<path d="{{r.path}}" fill="none" stroke="#3A4150" stroke-width="1.4" stroke-linejoin="round"></path>
+<sc-for list="{{r.pts}}" as="p" hint-placeholder-count="5"><circle cx="{{p.x}}" cy="{{p.y}}" r="2.4" fill="{{p.fill}}"></circle></sc-for>
+</svg>
+<div style="text-align: right; font-variant-numeric: tabular-nums"><div style="font-weight: 600; color: {{r.deltaFg}}">{{r.delta}}</div><div style="font-size: 12px; color: #5B6170">{{r.date}}</div></div>
+</div>
+</sc-for>
+</section>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{isHeat}}" hint-placeholder-val="{{ false }}">
+<section aria-label="All results by date" style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 14px 18px; overflow-x: auto">
+<div style="display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: #3A4150; margin-bottom: 10px">
+<span><span style="display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: #CDEEDD; vertical-align: -2px"></span> ● in range</span>
+<span><span style="display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: #F0D9A8; vertical-align: -2px"></span> ◆ borderline</span>
+<span><span style="display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: #E8B49A; vertical-align: -2px"></span> ▲ high · ▼ low</span>
+<span>blank = not tested</span>
+</div>
+<div style="display: grid; grid-template-columns: 180px repeat(10, minmax(54px, 1fr)); gap: 3px; min-width: 760px; font-variant-numeric: tabular-nums; font-size: 13px">
+<span></span>
+<sc-for list="{{dates}}" as="d" hint-placeholder-count="10"><span style="text-align: center; color: #5B6170; font-size: 12px; white-space: pre-line">{{d}}</span></sc-for>
+<sc-for list="{{heat}}" as="h" hint-placeholder-count="12">
+<span style="font-weight: 600; padding: 6px 0">{{h.name}}</span>
+<sc-for list="{{h.cells}}" as="c" hint-placeholder-count="10"><span title="{{c.title}}" style="display: grid; place-items: center; border-radius: 4px; background: {{c.bg}}; min-height: 30px; font-size: 12px">{{c.text}}</span></sc-for>
+</sc-for>
+</div>
+</section>
+</sc-if>
+</main>
+<div style="position: fixed; left: 0; right: 0; bottom: 20px; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; z-index: 5">
+<a href="Ask.dc.html" style="pointer-events: auto; width: 100%; max-width: 680px; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 8px 0 16px; border-radius: 18px; background: rgba(255,255,255,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid #E0E3FF; box-shadow: 0 10px 30px rgba(16,24,40,0.12), 0 0 0 4px rgba(79,70,229,0.06); color: #5B6170; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C12.8 7.5 16.5 11.2 22 12 C16.5 12.8 12.8 16.5 12 22 C11.2 16.5 7.5 12.8 2 12 C7.5 11.2 11.2 7.5 12 2 Z" fill="#4F46E5"></path></svg>
+<span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #EEF0FF; color: #4338CA; white-space: nowrap">All labs</span>
+<span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Ask about your labs, e.g. “what is out of range?”</span>
+<kbd style="font-family: Geist, Inter, sans-serif; font-size: 12px; border: 1px solid #DADDE5; border-radius: 6px; padding: 1px 6px; color: #5B6170; background: #FFFFFF">⌘J</kbd>
+<span style="display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #4F46E5; color: #FFFFFF; font-weight: 700">↑</span>
+</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ground":{"editor":"color","default":"#F7F8FA","options":["#F7F8FA","#FFFFFF","#F3F5FA","#F5F5F4"],"section":"Look"},"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { view: 'list', filter: 'all', cmp: { ldl: true, a1c: true } };
+  }
+  renderVals() {
+    var self = this, s = this.state;
+    var D = ['2021-03-10', '2021-11-20', '2022-08-14', '2023-04-02', '2024-01-18', '2024-07-22', '2025-03-30', '2025-09-12', '2026-04-08', '2026-10-28'];
+    var label = ['Mar\n2021', 'Nov\n2021', 'Aug\n2022', 'Apr\n2023', 'Jan\n2024', 'Jul\n2024', 'Mar\n2025', 'Sep\n2025', 'Apr\n2026', 'Oct\n2026'];
+    var t0 = Date.parse('2021-01-01'), t1 = Date.parse('2026-12-31');
+    var _ = null;
+    var M = [
+      { g: 'Heart & lipids', id: 'ldl', name: 'LDL cholesterol', sub: '“bad” cholesterol', unit: 'mg/dL', lo: 0, hi: 100, b: 130, v: [158, 162, 171, 166, 118, 104, 96, _, 101, 88], href: 'Marker.dc.html' },
+      { g: 'Heart & lipids', id: 'hdl', name: 'HDL cholesterol', sub: '“good” cholesterol', unit: 'mg/dL', lo: 40, hi: 999, v: [41, 42, 40, 43, 44, 45, 47, _, 45, 46] },
+      { g: 'Heart & lipids', id: 'tg', name: 'Triglycerides', sub: 'blood fats', unit: 'mg/dL', lo: 0, hi: 150, b: 200, v: [168, 175, 190, 180, 150, 146, 139, _, 151, 142] },
+      { g: 'Blood sugar', id: 'a1c', name: 'HbA1c', sub: '3-month blood sugar average', unit: '%', lo: 4, hi: 5.6, b: 6.4, v: [_, _, 5.4, 5.5, _, 5.5, 5.6, _, 5.7, 5.9] },
+      { g: 'Blood sugar', id: 'glu', name: 'Glucose, fasting', sub: '', unit: 'mg/dL', lo: 70, hi: 99, b: 125, v: [_, _, 92, 95, _, 98, 96, _, 99, 101] },
+      { g: 'Liver', id: 'alt', name: 'ALT', sub: 'liver enzyme', unit: 'U/L', lo: 7, hi: 40, b: 60, v: [38, 44, 52, 41, 36, 33, _, _, 31, _] },
+      { g: 'Kidney', id: 'egfr', name: 'eGFR', sub: 'kidney filtering rate', unit: 'mL/min', lo: 90, hi: 999, v: [102, _, 101, _, 99, _, 98, _, 97, _] },
+      { g: 'Thyroid', id: 'tsh', name: 'TSH', sub: 'thyroid signal', unit: 'mIU/L', lo: 0.4, hi: 4.0, v: [2.4, _, 1.9, _, 2.2, _, 2.0, _, _, 2.1] },
+      { g: 'Vitamins & minerals', id: 'vitd', name: 'Vitamin D (25-OH)', sub: '', unit: 'ng/mL', lo: 30, hi: 100, v: [_, _, _, 16, _, 14, _, 18, 27, 34] },
+      { g: 'Vitamins & minerals', id: 'fer', name: 'Ferritin', sub: 'iron stores', unit: 'ng/mL', lo: 30, hi: 400, v: [_, _, 88, _, _, 61, _, _, _, 42] }
+    ];
+    var st = function (m, x) {
+      if (x > m.hi) return x > (m.b || m.hi) ? 'high' : 'border';
+      if (x < m.lo) return 'low';
+      return 'ok';
+    };
+    var chip = { ok: ['● In range', '#E7F6EF', '#0F7A52'], border: ['◆ Borderline', '#F6EAD2', '#7A4E00'], high: ['▲ High', '#F7E0D3', '#8A3A12'], low: ['▼ Low', '#F7E0D3', '#8A3A12'] };
+    var cell = { ok: ['#CDEEDD', '●'], border: ['#F0D9A8', '◆'], high: ['#E8B49A', '▲'], low: ['#E8B49A', '▼'] };
+    var groups = [], byName = {};
+    M.forEach(function (m) {
+      var pts = [];
+      m.v.forEach(function (x, i) { if (x !== null) pts.push({ t: Date.parse(D[i]), v: x, i: i }); });
+      var vals = pts.map(function (p) { return p.v; });
+      var lo = Math.min.apply(null, vals.concat([m.lo > 0 ? m.lo : Math.min.apply(null, vals)])), hi = Math.max.apply(null, vals.concat([m.hi < 900 ? m.hi : Math.max.apply(null, vals)]));
+      var span = (hi - lo) || 1; lo -= span * 0.12; hi += span * 0.12;
+      var X = function (t) { return 4 + (t - t0) / (t1 - t0) * 232; };
+      var Y = function (v) { return 32 - (v - lo) / (hi - lo) * 28; };
+      var bandTop = Y(Math.min(m.hi, hi)), bandBot = Y(Math.max(m.lo, lo));
+      var last = pts[pts.length - 1], prev = pts[pts.length - 2];
+      var s1 = st(m, last.v);
+      var dv = last.v - prev.v;
+      var dec = (m.unit === '%' || m.unit === 'mIU/L') ? 1 : 0;
+      var row = {
+        id: m.id, name: m.name, sub: m.sub, unit: m.unit, latest: String(last.v), href: m.href || 'Marker.dc.html',
+        status: chip[s1][0], chipBg: chip[s1][1], chipFg: chip[s1][2], s: s1,
+        path: pts.map(function (p, k) { return (k ? 'L' : 'M') + X(p.t).toFixed(1) + ' ' + Y(p.v).toFixed(1); }).join(' '),
+        pts: pts.map(function (p) { var q = st(m, p.v); return { x: X(p.t).toFixed(1), y: Y(p.v).toFixed(1), fill: q === 'ok' ? '#FFFFFF' : (q === 'border' ? '#A86B00' : '#B4441A') }; }),
+        bandY: bandTop.toFixed(1), bandH: Math.max(0, bandBot - bandTop).toFixed(1),
+        delta: (dv > 0 ? '+' : (dv < 0 ? '−' : '±')) + Math.abs(dv).toFixed(dec),
+        deltaFg: '#3A4150', date: label[last.i].replace('\n', ' '),
+        aria: m.name + ' from ' + pts[0].v + ' to ' + last.v,
+        changed: Math.abs(dv) / Math.max(1, Math.abs(prev.v)) > 0.03,
+        checked: !!s.cmp[m.id],
+        toggle: function () { var n = Object.assign({}, self.state.cmp); n[m.id] = !n[m.id]; self.setState({ cmp: n }); }
+      };
+      var keep = s.filter === 'all' || (s.filter === 'out' && s1 !== 'ok') || (s.filter === 'changed' && row.changed) || (s.filter === 'recent' && last.i === 9);
+      if (!keep) return;
+      if (!byName[m.g]) { byName[m.g] = { name: m.g, rows: [] }; groups.push(byName[m.g]); }
+      byName[m.g].rows.push(row);
+    });
+    var heat = M.map(function (m) {
+      return { name: m.name, cells: m.v.map(function (x, i) {
+        if (x === null) return { bg: '#F2F3F7', text: '', title: m.name + ': not tested ' + label[i].replace('\n', ' ') };
+        var q = st(m, x);
+        return { bg: cell[q][0], text: cell[q][1] + ' ' + x, title: m.name + ' ' + x + ' ' + m.unit + ', ' + label[i].replace('\n', ' ') };
+      }) };
+    });
+    var F = [['all', 'All markers'], ['out', 'Out of range'], ['changed', 'Changed recently'], ['recent', 'In the last report']];
+    var filters = F.map(function (f) {
+      var on = s.filter === f[0];
+      return { label: f[1], pressed: on ? 'true' : 'false', bg: on ? '#0F1115' : '#FFFFFF', fg: on ? '#FFFFFF' : '#0F1115', border: on ? '#0F1115' : '#DADDE5', pick: function () { self.setState({ filter: f[0] }); } };
+    });
+    var nc = Object.keys(s.cmp).filter(function (k) { return s.cmp[k]; }).length;
+    var on = function (v) { return v ? '#0F1115' : '#FFFFFF'; }, onf = function (v) { return v ? '#FFFFFF' : '#0F1115'; };
+    return { ground: this.props.ground ?? '#F7F8FA', 
+      groups: groups, heat: heat, dates: label, filters: filters,
+      isList: s.view === 'list', isHeat: s.view === 'heat',
+      showList: function () { self.setState({ view: 'list' }); }, showHeat: function () { self.setState({ view: 'heat' }); },
+      listPressed: s.view === 'list' ? 'true' : 'false', heatPressed: s.view === 'heat' ? 'true' : 'false',
+      listBg: on(s.view === 'list'), listFg: onf(s.view === 'list'), heatBg: on(s.view === 'heat'), heatFg: onf(s.view === 'heat'),
+      compareText: nc ? nc + ' selected' : 'Tick markers to compare',
+      compareBg: nc > 1 ? '#4F46E5' : '#ECEEF3', compareFg: nc > 1 ? '#FFFFFF' : '#5B6170'
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.cmp-title {
+  font-size: var(--t-lg);
+}
+
+.multiples {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.multiple {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.multiple-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: var(--t-lg);
+  text-decoration: none;
+}
+
+.multiple-name:hover {
+  color: var(--accent-text);
+}

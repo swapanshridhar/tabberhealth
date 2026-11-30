@@ -1,0 +1,99 @@
+.profile-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  margin-bottom: var(--s-4);
+}
+
+.profile-photo .stack-sm {
+  flex: 1;
+  min-width: 200px;
+}
+
+.profile-facts {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--s-3) var(--s-5);
+  margin: 0;
+}
+
+.profile-facts dt {
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+.profile-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--s-4);
+  align-items: start;
+}
+
+@media (max-width: 420px) {
+  .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.profile-h2 {
+  font-size: var(--t-lg);
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) 0;
+  min-height: 52px;
+}
+
+/* Coverage and care: the cards beside the care team, one column on a phone */
+.coverage-grid {
+  margin-bottom: var(--s-5);
+}
+
+.coverage-card {
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  min-width: 0;
+}
+
+.coverage-pictures {
+  display: flex;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+
+.coverage-pictures img {
+  width: 132px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border);
+  display: block;
+}
+
+.coverage-fields .input.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.care-empty {
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}

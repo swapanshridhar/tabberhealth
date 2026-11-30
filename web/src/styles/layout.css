@@ -1,0 +1,675 @@
+/* The app shell: sidebar on desktop, bottom tab bar on phones, the floating
+   Ask bar, the Ask rail, the drop overlay and the command bar. */
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  min-height: 100dvh;
+}
+
+.shell.rail-open {
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr) var(--rail-w);
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-5) var(--s-4);
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 var(--s-1);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.logo-bg {
+  fill: var(--accent);
+}
+
+.logo-line {
+  stroke: var(--on-accent);
+}
+
+.whose {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.person-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--touch);
+  padding: 6px 12px 6px 6px;
+  border-radius: var(--r-pill);
+  border: 2px solid transparent;
+  background: transparent;
+  color: var(--ink-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.person-btn:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.person-btn[aria-current='true'] {
+  border-color: var(--person, var(--accent));
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.person-btn.compact {
+  padding: 5px;
+}
+
+.person-btn.compact .person-name {
+  display: none;
+}
+
+.person-btn[aria-current='true'].compact .person-name {
+  display: inline;
+}
+
+.person-btn[aria-current='true'].compact {
+  padding-right: 12px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 var(--s-3);
+  border-radius: 10px;
+  color: var(--ink-2);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.nav a[aria-current='page'] {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--accent-ring);
+}
+
+.nav a[aria-current='page'] svg {
+  color: var(--accent-text);
+}
+
+.nav .badge {
+  margin-left: auto;
+}
+
+.nav-sep {
+  height: 1px;
+  margin: var(--s-2) var(--s-3);
+  background: var(--divider);
+}
+
+.side-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  font-size: var(--t-sm);
+  color: var(--muted);
+}
+
+.ai-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ok-dot);
+  flex: none;
+}
+
+.ai-dot.off {
+  background: var(--chart-faint);
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: var(--touch);
+  padding: 0 var(--s-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--ink);
+  text-align: left;
+}
+
+.account-btn:hover {
+  background: var(--surface-hover);
+}
+
+.main {
+  min-width: 0;
+  padding: var(--s-7) clamp(16px, 3vw, 40px) 120px;
+}
+
+.main-inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+
+.main-inner.wide {
+  max-width: 1440px;
+}
+
+.grid-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--s-3);
+}
+
+/* the person strip on phones */
+.topbar {
+  display: none;
+}
+
+/* ---------- phone ---------- */
+.tabbar {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .shell,
+  .shell.rail-open {
+    display: block;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    padding: var(--s-4) var(--s-4) calc(96px + env(safe-area-inset-bottom));
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    padding: var(--s-2) var(--s-4);
+    padding-top: calc(var(--s-2) + env(safe-area-inset-top));
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .topbar .people {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    flex: 1;
+  }
+
+  .tabbar {
+    position: fixed;
+    z-index: 30;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border);
+  }
+
+  .tabbar a,
+  .tabbar button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 52px;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .tabbar [aria-current='page'] {
+    color: var(--accent-text);
+  }
+
+  .tab-with-badge {
+    position: relative;
+  }
+
+  .tab-with-badge .badge {
+    position: absolute;
+    top: 2px;
+    left: calc(50% + 6px);
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+  }
+
+  .tabbar .tab-add span.plus {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 16px;
+    background: var(--accent);
+    color: var(--on-accent);
+    box-shadow: var(--shadow-md);
+  }
+
+  .page-head h1 {
+    font-size: var(--t-2xl);
+  }
+}
+
+/* ---------- floating Ask bar ---------- */
+.askbar-wrap {
+  position: fixed;
+  z-index: 25;
+  left: var(--sidebar-w);
+  right: 0;
+  bottom: var(--s-5);
+  display: flex;
+  justify-content: center;
+  padding: 0 var(--s-6);
+  pointer-events: none;
+}
+
+.shell.rail-open .askbar-wrap {
+  display: none;
+}
+
+.askbar {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 8px 0 16px;
+  border-radius: var(--r-xl);
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--accent-ring);
+  box-shadow: var(--shadow-lg);
+  color: var(--muted);
+}
+
+.askbar svg.ask-star {
+  color: var(--accent-text);
+}
+
+.askbar input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  outline: none;
+}
+
+.askbar input::placeholder {
+  color: var(--muted);
+}
+
+.askbar .ctx-chip {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.askbar .send {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-md);
+  border: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.askbar .send:disabled {
+  background: var(--border-strong);
+}
+
+@media (max-width: 860px) {
+  .askbar-wrap {
+    display: none;
+  }
+}
+
+/* ---------- Ask rail ---------- */
+.rail {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--border);
+  background: var(--reading);
+  min-width: 0;
+}
+
+.rail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding: var(--s-3) var(--s-3) var(--s-3) var(--s-5);
+  border-bottom: 1px solid var(--divider);
+}
+
+.rail-head h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--t-lg);
+}
+
+.rail-head h2 svg {
+  color: var(--accent-text);
+}
+
+@media (max-width: 860px) {
+  .rail {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    height: 100dvh;
+    border: 0;
+    animation: fade-up var(--dur) var(--ease);
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1180px) {
+  .shell.rail-open {
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  }
+
+  .shell.rail-open .rail {
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 50;
+    width: min(var(--rail-w), 100vw);
+    box-shadow: var(--shadow-dialog);
+  }
+}
+
+/* ---------- drop overlay ---------- */
+.drop-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: var(--s-6);
+  background: var(--scrim);
+  animation: fade-in var(--dur-fast) var(--ease);
+}
+
+.drop-target {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-3);
+  width: min(560px, 100%);
+  padding: var(--s-12) var(--s-8);
+  border: 2px dashed var(--accent);
+  border-radius: var(--r-xl);
+  background: var(--surface);
+  text-align: center;
+  box-shadow: var(--shadow-dialog);
+}
+
+.drop-target svg {
+  color: var(--accent-text);
+}
+
+/* ---------- command bar ---------- */
+dialog.cmdk {
+  width: min(640px, calc(100vw - 24px));
+  margin: 12vh auto auto;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-dialog);
+  overflow: hidden;
+}
+
+dialog.cmdk::backdrop {
+  background: var(--scrim);
+}
+
+.cmdk-input {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: 0 var(--s-4);
+  border-bottom: 1px solid var(--divider);
+  color: var(--muted);
+}
+
+.cmdk-input input {
+  flex: 1;
+  min-height: 56px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--t-lg);
+  outline: none;
+}
+
+.cmdk-list {
+  max-height: min(420px, 60vh);
+  overflow-y: auto;
+  padding: var(--s-2);
+}
+
+.cmdk-group {
+  padding: var(--s-2) var(--s-3) var(--s-1);
+}
+
+.cmdk-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  width: 100%;
+  min-height: 44px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--ink);
+  text-align: left;
+}
+
+.cmdk-item[aria-selected='true'] {
+  background: var(--accent-soft);
+}
+
+.cmdk-item svg {
+  color: var(--muted);
+}
+
+.cmdk-item .hint-right {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: var(--t-sm);
+}
+
+.cmdk-foot {
+  display: flex;
+  gap: var(--s-4);
+  padding: var(--s-2) var(--s-4);
+  border-top: 1px solid var(--divider);
+  color: var(--muted);
+  font-size: var(--t-xs);
+}
+
+/* search trigger in page headers */
+.search-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-width: 220px;
+  min-height: var(--touch);
+  padding: 0 var(--s-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.search-trigger:hover {
+  border-color: var(--faint);
+}
+
+.search-trigger .grow {
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .search-trigger {
+    min-width: 0;
+  }
+
+  .search-trigger .grow,
+  .search-trigger kbd {
+    display: none;
+  }
+}
+
+/* full-screen centred pages (sign-in, setup) */
+.center-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: var(--s-6) var(--s-4);
+  background: var(--bg);
+}
+
+.splash {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.main-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  /* never a horizontal page scroll: wide things scroll inside their own box.
+     position makes this the containing block, so absolutely positioned bits
+     (screen-reader text in scrolled tables) are clipped too */
+  position: relative;
+  overflow-x: clip;
+}
+
+/* quick add (phone ＋) */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-2);
+}
+
+.quick-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: 64px;
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--ink);
+  text-align: left;
+}
+
+.quick-item.is-wide {
+  grid-column: 1 / -1;
+}
+
+.quick-item:hover {
+  border-color: var(--accent-ring);
+  background: var(--accent-soft);
+}
+
+.quick-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  flex: none;
+}
+
+/* the phone "More" page */
+.more-list .list-row svg {
+  color: var(--muted);
+}

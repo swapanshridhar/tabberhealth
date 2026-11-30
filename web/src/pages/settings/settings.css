@@ -1,0 +1,583 @@
+/* Settings, setup and sign-in. Tokens only. */
+
+.ai-found {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  padding: var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.ai-found.is-on {
+  border-color: var(--ok-line);
+  background: var(--ok-bg);
+}
+
+.ai-found-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  flex: none;
+}
+
+.test-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--s-2) var(--s-4);
+  margin: 0;
+}
+
+.test-facts dt {
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+.test-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+code.path {
+  padding: 1px 6px;
+  border-radius: var(--r-xs);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  word-break: break-all;
+}
+
+/* ---------- auth pages (sign-in, setup) ---------- */
+.auth-card {
+  width: min(480px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-8);
+}
+
+.wizard-card {
+  width: min(640px, 100%);
+}
+
+@media (max-width: 600px) {
+  .auth-card {
+    padding: var(--s-5);
+  }
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.auth-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-4);
+  width: 100%;
+}
+
+.auth-foot {
+  font-size: var(--t-xs);
+  color: var(--muted);
+  text-align: center;
+}
+
+.or-line {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  color: var(--muted);
+  font-size: var(--t-sm);
+}
+
+.or-line::before,
+.or-line::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--divider);
+}
+
+.pw-wrap {
+  position: relative;
+  display: flex;
+}
+
+.pw-wrap .input {
+  padding-right: 72px;
+}
+
+.pw-toggle {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  min-height: 36px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--accent-text);
+  font-weight: 600;
+  font-size: var(--t-sm);
+}
+
+.pw-toggle:hover {
+  background: var(--surface-hover);
+}
+
+/* step indicator */
+.steps {
+  display: flex;
+  gap: var(--s-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.steps li::before {
+  content: '';
+  height: 4px;
+  border-radius: var(--r-pill);
+  background: var(--border);
+}
+
+.steps li.is-done::before,
+.steps li.is-current::before {
+  background: var(--accent);
+}
+
+.steps li.is-current {
+  color: var(--ink);
+}
+
+.wizard-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.wizard-head h1 {
+  font-size: var(--t-3xl);
+}
+
+.wizard-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+
+.subhead {
+  padding-top: var(--s-2);
+  border-top: 1px solid var(--divider);
+}
+
+.done-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-3);
+}
+
+.done-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  padding: var(--s-5);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.done-card .icon-tile,
+.icon-tile {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.cmd {
+  display: block;
+  padding: var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  font-size: var(--t-sm);
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+/* ---------- settings page ---------- */
+.settings-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.settings-section > header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.settings-section > header p {
+  color: var(--muted);
+  max-width: 68ch;
+}
+
+.person-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.person-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+
+.access-list {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.access-list .list-row {
+  flex-wrap: wrap;
+  padding: var(--s-2) var(--s-3);
+}
+
+.grant-form {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) minmax(140px, 1fr) auto auto;
+  align-items: end;
+  gap: var(--s-3);
+}
+
+@media (max-width: 760px) {
+  .grant-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.audit-list {
+  max-height: 360px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.audit-list .list-row {
+  align-items: flex-start;
+  min-height: 0;
+  padding: var(--s-2) var(--s-3);
+  font-size: var(--t-sm);
+}
+
+.status-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  min-height: 52px;
+  padding: var(--s-2) 0;
+  border-top: 1px solid var(--divider);
+}
+
+.status-row:first-child {
+  border-top: 0;
+}
+
+.status-row dt {
+  color: var(--muted);
+}
+
+.status-row dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+
+.danger-zone {
+  border-top: 1px solid var(--divider);
+  padding-top: var(--s-3);
+}
+
+.demo-chip {
+  margin-left: var(--s-2);
+  vertical-align: middle;
+}
+
+/* "Without an AI": what skipping it costs. */
+.without-ai {
+  display: grid;
+  gap: var(--s-2);
+  margin: 0;
+  padding-left: var(--s-5);
+}
+
+/* "Check this model" */
+.model-check {
+  padding: var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.check-steps {
+  display: grid;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check-steps > li {
+  display: grid;
+  gap: 2px;
+}
+
+/* Settings → Health: problems with the install */
+.problem-list {
+  display: grid;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.problem {
+  display: flex;
+  gap: var(--s-3);
+  align-items: flex-start;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--warn-line);
+  border-radius: var(--r-md);
+  background: var(--warn-bg);
+}
+
+.problem > svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--warn-fg);
+}
+
+.problem.is-fixed {
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.problem.is-fixed > svg {
+  color: var(--ok-fg);
+}
+
+/* Settings → Health: the last 30 days, as stat tiles (numbers in ink, not colour) */
+.usage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--s-3);
+}
+
+.usage-tile {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+
+.usage-value {
+  font-size: 26px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.usage-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--warn-fg);
+}
+
+.section-switch {
+  gap: var(--s-3);
+}
+
+.section-switch .switch {
+  flex: 1;
+  min-width: 0;
+}
+
+.section-switch-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+/* ---------- connections ---------- */
+.conn-service {
+  padding-block: var(--s-3);
+  border-top: 1px solid var(--border);
+}
+
+.conn-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.conn-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-3);
+}
+
+.conn {
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.conn p {
+  margin: 0;
+}
+
+/* the one Today linked to */
+.conn-here {
+  border-color: var(--accent);
+}
+
+.conn-person {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.conn-files {
+  margin: 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.conn-name {
+  overflow-wrap: anywhere;
+}
+
+.conn-hospitals {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.conn-hospital {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--s-2) var(--s-3);
+  text-align: start;
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+button.conn-hospital {
+  cursor: pointer;
+}
+
+button.conn-hospital[aria-pressed='true'] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.conn-hospital.is-off {
+  background: var(--surface-2, transparent);
+}
+
+.phone-how {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.phone-how > summary {
+  font-weight: 600;
+  min-height: var(--touch);
+  display: list-item;
+  padding-top: var(--s-2);
+  cursor: pointer;
+}
+
+.phone-how[open] > * + * {
+  margin-top: var(--s-3);
+}
+
+.phone-how ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-bottom: 0;
+  padding-left: var(--s-5);
+}
+
+.phone-value {
+  display: block;
+  overflow-wrap: anywhere;
+}

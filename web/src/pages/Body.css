@@ -1,0 +1,88 @@
+.vital-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: var(--s-3);
+}
+
+.vital-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 96px;
+  padding: var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  text-align: left;
+  transition: border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
+}
+
+.vital-card:hover {
+  border-color: var(--border-strong);
+}
+
+.vital-card[aria-pressed='true'] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.vital-value {
+  font-size: var(--t-2xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.reading-row,
+.journal-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) 0;
+  min-height: 52px;
+}
+
+.journal-list {
+  padding: var(--s-2) var(--s-5);
+}
+
+.journal-row {
+  align-items: flex-start;
+  padding: var(--s-3) 0;
+}
+
+.bp-inputs {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  align-items: end;
+  gap: var(--s-2);
+}
+
+.bp-slash {
+  padding-bottom: 8px;
+  font-size: var(--t-2xl);
+  color: var(--muted);
+}
+
+.bp-inputs .unit {
+  padding-bottom: 12px;
+}
+
+.big-num {
+  font-size: var(--t-xl);
+  font-variant-numeric: tabular-nums;
+  min-height: 52px;
+}
+
+@media (max-width: 420px) {
+  .bp-inputs {
+    grid-template-columns: 1fr auto 1fr;
+  }
+
+  .bp-inputs .unit {
+    display: none;
+  }
+}

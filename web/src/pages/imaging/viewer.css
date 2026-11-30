@@ -1,0 +1,213 @@
+/* The scan viewer covers the app, tab bar and all: the images need the room, and look right on dark. */
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  background: var(--viewer-bg);
+  color: var(--viewer-ink);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+.viewer-top {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-4);
+  flex-wrap: wrap;
+}
+
+.viewer-top .btn,
+.viewer-controls .btn {
+  background: var(--viewer-panel);
+  color: var(--viewer-ink);
+  border-color: var(--viewer-line);
+}
+
+.viewer-controls .btn[aria-pressed='true'] {
+  background: var(--viewer-ink);
+  color: var(--viewer-bg);
+}
+
+.viewer-title {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 140px;
+}
+
+.viewer-dim {
+  color: var(--viewer-dim);
+}
+
+.viewer-series {
+  flex: 1 1 200px;
+  max-width: 420px;
+  min-width: 0;
+}
+
+.viewer-series .select,
+.viewer-preset .select {
+  width: 100%;
+  background-color: var(--viewer-panel);
+  color: var(--viewer-ink);
+  border-color: var(--viewer-line);
+}
+
+.viewer-note {
+  margin: 0;
+  padding: var(--s-1) var(--s-4) var(--s-2);
+  color: var(--viewer-dim);
+}
+
+.viewer-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 200px;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  outline: none;
+}
+
+.viewer-stage:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--focus);
+}
+
+.viewer-stage.tool-brightness {
+  cursor: ns-resize;
+}
+
+.viewer-stage.tool-move {
+  cursor: grab;
+}
+
+.viewer-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-4);
+  padding: var(--s-4);
+}
+
+.viewer-picture {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.viewer-picture canvas {
+  display: block;
+}
+
+.viewer-count {
+  position: absolute;
+  left: var(--s-3);
+  bottom: var(--s-2);
+  padding: 2px var(--s-2);
+  border-radius: var(--r-sm);
+  background: var(--viewer-scrim);
+  color: var(--viewer-ink);
+  pointer-events: none;
+}
+
+.viewer-loading {
+  position: absolute;
+  right: var(--s-3);
+  top: var(--s-3);
+}
+
+.viewer-message {
+  position: absolute;
+  inset: auto var(--s-4) 40%;
+  margin: 0 auto;
+  max-width: 420px;
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--viewer-panel);
+  text-align: center;
+}
+
+.viewer-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-4) var(--s-3);
+  border-top: 1px solid var(--viewer-line);
+}
+
+.viewer-paging {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.viewer-slider {
+  flex: 1 1 auto;
+  min-width: 0;
+  accent-color: var(--viewer-ink);
+}
+
+.viewer-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.viewer-tools .seg button {
+  color: var(--viewer-ink);
+}
+
+.viewer-tools .seg {
+  background: var(--viewer-panel);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.viewer-tools .seg button[aria-pressed='true'] {
+  background: var(--viewer-ink);
+  color: var(--viewer-bg);
+}
+
+.viewer-preset {
+  flex: 1 1 160px;
+  max-width: 260px;
+  min-width: 0;
+}
+
+.viewer-hint {
+  margin: 0;
+}
+
+.scan-progress {
+  width: 100%;
+  height: 10px;
+  accent-color: var(--accent);
+}
+
+.scan-held {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+@media (max-width: 600px) {
+  .viewer-top {
+    padding: var(--s-2) var(--s-3);
+  }
+  .viewer-controls {
+    padding: var(--s-2) var(--s-3) var(--s-3);
+  }
+  .viewer-series {
+    max-width: none;
+    flex-basis: 100%;
+  }
+}

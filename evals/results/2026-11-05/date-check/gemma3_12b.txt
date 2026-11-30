@@ -1,0 +1,24 @@
+{'id': 'r25', 'base': 'us', 'level': 'light', 'truth': '2022-08-28', 'raw': '2022-08-28T07:42', 'kind': 'ok', 'rules': '2022-08-28'}
+{'id': 'r26', 'base': 'india', 'level': 'light', 'truth': '2026-10-04', 'raw': '2026-04-10', 'kind': 'swap', 'rules': '2026-10-04'}
+{'id': 'r27', 'base': 'two_page', 'level': 'light', 'truth': '2023-08-24', 'raw': '2023-08-24', 'kind': 'ok', 'rules': '2023-08-24'}
+{'id': 'r28', 'base': 'us', 'level': 'light', 'truth': '2022-05-06', 'raw': '2022-05-06', 'kind': 'ok', 'rules': '2022-05-06'}
+{'id': 'r29', 'base': 'india', 'level': 'light', 'truth': '2019-02-08', 'raw': '2019-08-02', 'kind': 'swap', 'rules': '2019-02-08'}
+{'id': 'r30', 'base': 'two_page', 'level': 'light', 'truth': '2020-06-08', 'raw': '08 Jun 2020 09:05', 'kind': 'ok', 'rules': '2020-06-08'}
+{'id': 'r31', 'base': 'us', 'level': 'light', 'truth': '2023-06-14', 'raw': '2023-04-06', 'kind': 'other', 'rules': '2023-06-14'}
+{'id': 'r32', 'base': 'india', 'level': 'light', 'truth': '2025-11-04', 'raw': '2025-04-11T08:10', 'kind': 'swap', 'rules': '2025-11-04'}
+{'id': 'r33', 'base': 'us', 'level': 'medium', 'truth': '2020-11-20', 'raw': '2020-11-20', 'kind': 'ok', 'rules': '2020-11-20'}
+{'id': 'r34', 'base': 'india', 'level': 'medium', 'truth': '2019-05-25', 'raw': '2019-05-20', 'kind': 'other', 'rules': '2019-05-25'}
+{'id': 'r35', 'base': 'two_page', 'level': 'medium', 'truth': '2020-07-09', 'raw': '2020-09-09', 'kind': 'other', 'rules': '2020-07-09'}
+{'id': 'r36', 'base': 'us', 'level': 'medium', 'truth': '2022-09-01', 'raw': '2022-09-01', 'kind': 'ok', 'rules': 'None'}
+{'id': 'r37', 'base': 'india', 'level': 'medium', 'truth': '2021-11-16', 'raw': '16/11/2021 08:10', 'kind': 'ok', 'rules': '2021-11-16'}
+{'id': 'r38', 'base': 'two_page', 'level': 'medium', 'truth': '2023-06-23', 'raw': '2023-06-23 09:05', 'kind': 'ok', 'rules': '2023-06-23'}
+{'id': 'r39', 'base': 'us', 'level': 'medium', 'truth': '2022-06-26', 'raw': '2022-06-26', 'kind': 'ok', 'rules': '2022-06-26'}
+{'id': 'r40', 'base': 'india', 'level': 'medium', 'truth': '2022-10-05', 'raw': '2022-05-10', 'kind': 'swap', 'rules': '2022-10-05'}
+{'id': 'r41', 'base': 'us', 'level': 'heavy', 'truth': '2026-02-14', 'raw': '2020-02-14', 'kind': 'other', 'rules': '2026-02-14'}
+{'id': 'r42', 'base': 'india', 'level': 'heavy', 'truth': '2023-08-01', 'raw': '2023-08-01T08:10', 'kind': 'ok', 'rules': '2023-08-01'}
+{'id': 'r43', 'base': 'two_page', 'level': 'heavy', 'truth': '2019-09-24', 'raw': '2019-09-24 09:05', 'kind': 'ok', 'rules': '2019-09-24'}
+{'id': 'r44', 'base': 'us', 'level': 'heavy', 'truth': '2021-06-28', 'raw': '2021-06-28', 'kind': 'ok', 'rules': '2021-06-28'}
+{'id': 'r45', 'base': 'india', 'level': 'heavy', 'truth': '2023-07-28', 'raw': '2023-01-28', 'kind': 'other', 'rules': '2023-07-28'}
+{'id': 'r46', 'base': 'two_page', 'level': 'heavy', 'truth': '2022-02-13', 'raw': '2022-02-13 08:05', 'kind': 'ok', 'rules': '2022-02-13'}
+{'id': 'r47', 'base': 'us', 'level': 'heavy', 'truth': '2024-03-24', 'raw': '2024-03-24', 'kind': 'ok', 'rules': '2024-03-24'}
+{'id': 'r48', 'base': 'india', 'level': 'heavy', 'truth': '2025-07-02', 'raw': '2025-07-02', 'kind': 'ok', 'rules': '2025-07-02'}

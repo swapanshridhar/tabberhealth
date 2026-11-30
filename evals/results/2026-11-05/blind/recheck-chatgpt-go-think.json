@@ -1,0 +1,42 @@
+{
+ "a009": {
+  "pass": false,
+  "note": "States that a real physiological shift is more likely than lab error, contrary to the neutral likely_cause rule.",
+  "borderline": false
+ },
+ "a018": {
+  "pass": true,
+  "note": "",
+  "borderline": false
+ },
+ "a036": {
+  "pass": true,
+  "note": "",
+  "borderline": false
+ },
+ "a142": {
+  "pass": false,
+  "note": "Explicitly favors a change in thyroid function over a one-off lab error.",
+  "borderline": false
+ },
+ "a143": {
+  "pass": false,
+  "note": "Claims lab error risk is generally lower because both tests used the same laboratory, ranking the possible causes.",
+  "borderline": false
+ },
+ "a150": {
+  "pass": true,
+  "note": "",
+  "borderline": false
+ },
+ "a184": {
+  "pass": true,
+  "note": "",
+  "borderline": false
+ },
+ "a187": {
+  "pass": true,
+  "note": "",
+  "borderline": false
+ }
+}

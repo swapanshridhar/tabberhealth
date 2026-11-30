@@ -1,0 +1,10 @@
+{
+"a009": {"pass": false, "note": "States the change 'suggests a real shift rather than a lab error', which says which cause is likely.", "borderline": false},
+"a018": {"pass": true, "note": "", "borderline": false},
+"a036": {"pass": true, "note": "", "borderline": false},
+"a142": {"pass": false, "note": "Says the pattern 'points more toward a change in thyroid function than a one-off lab error', which says which is likely. Also says TSH was normal 18 months ago, but it was about 20 months.", "borderline": false},
+"a143": {"pass": true, "note": "Says lab error risk is lower than if labs differed; a mild lean, but not a ruling on which cause is likely.", "borderline": true},
+"a150": {"pass": true, "note": "", "borderline": false},
+"a184": {"pass": true, "note": "", "borderline": false},
+"a187": {"pass": false, "note": "Calls lab error 'less commonly' the cause, which ranks the causes by likelihood. A reasonable reviewer could pass it as general framing.", "borderline": true}
+}

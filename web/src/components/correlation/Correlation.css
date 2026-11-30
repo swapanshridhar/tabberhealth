@@ -1,0 +1,27 @@
+.cor-picks {
+  align-items: flex-end;
+}
+
+.cor-pick {
+  min-width: 220px;
+  flex: 1 1 220px;
+}
+
+.cor-chart {
+  position: relative;
+  width: 100%;
+}
+
+.cor-dot {
+  fill: var(--chart-line);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.cor-axis-name {
+  fill: var(--text-2, var(--muted));
+}
+
+.cor-words {
+  font-weight: 600;
+}

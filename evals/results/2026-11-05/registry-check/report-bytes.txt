@@ -1,0 +1,6 @@
+# evals/fingerprint_reports.py with suites.py from 7046af8, run 6 November 2026 in throwaway containers with no network.
+kinchart:eval-before-image-first (the first run's image, sha256:337c668764fb) and kinchart:eval (merged code) gave the same:
+same bytes twice: True
+reports: 48 values: 657
+sha256 of all report bytes: bf9dd1e96ebfc7b0
+sha256 of answers: 78cd41995e900003

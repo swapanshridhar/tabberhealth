@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Median seconds to read one scanned report" font-family="system-ui,sans-serif">
+<style>
+.bg{fill:#FFFFFF;stroke:#E6E8EE}.t{font:600 15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#0F1115}.s{font:12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#5B6170}
+.l{font:12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#5B6170}.n{font:12px ui-monospace,'SF Mono',Menlo,monospace;fill:#3A4150}.p{font:500 12px ui-monospace,'SF Mono',Menlo,monospace;fill:#4F46E5}
+.v{font:500 12.5px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#0F1115;font-variant-numeric:tabular-nums}.g{stroke:#E6E8EE}.b{stroke:#8A3A12;stroke-dasharray:3 3}.bl{font:12px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#8A3A12}
+.r{stroke:#C9CED8;stroke-width:2;stroke-linecap:round}.f{fill:#4F46E5;stroke:#FFFFFF;stroke-width:2}.h{fill:#FFFFFF;stroke:#5B6170;stroke-width:2}.q{fill:#8D93A1;stroke:#FFFFFF;stroke-width:2}
+.c2{fill:#C2570C;stroke:#FFFFFF;stroke-width:2}.c3{fill:#00928F;stroke:#FFFFFF;stroke-width:2}.band{fill:#F2F3F7}.ok{fill:#E7F6EF}.no{fill:#F7E0D3}.okt{font:500 12.5px system-ui,sans-serif;fill:#0F7A52}.not{font:500 12.5px system-ui,sans-serif;fill:#8A3A12}
+.mo{fill:#EEF0FF;stroke:#4F46E5;stroke-width:1.5}.co{fill:#F2F3F7;stroke:#8D93A1}.pe{fill:#E7F6EF;stroke:#0F7A52}.st{fill:#FFFFFF;stroke:#0F1115;stroke-width:1.5}.in{fill:#FFFFFF;stroke:#C9CED8}.bt{font:600 13px system-ui,-apple-system,sans-serif;fill:#0F1115}.bs{font:11.5px system-ui,-apple-system,sans-serif;fill:#3A4150}.al{font:11.5px system-ui,-apple-system,sans-serif;fill:#5B6170}.ar{fill:none;stroke:#5B6170;stroke-width:1.5}.ah{fill:#5B6170}.key{font:600 12.5px system-ui,-apple-system,sans-serif;fill:#0F1115}.ro{fill:none;stroke:#4F46E5;stroke-width:1.8}.rol{font:600 11.5px system-ui,-apple-system,sans-serif;fill:#4F46E5}
+@media (prefers-color-scheme:dark){.bg{fill:#161920;stroke:#262B35}.t,.v{fill:#ECEEF2}.s,.l{fill:#A0A6B3}.n{fill:#C9CDD6}.p{fill:#ABA6FF}.g{stroke:#262B35}.b{stroke:#F4B08C}.bl{fill:#F4B08C}.r{stroke:#4A5160}
+.f{fill:#7D77F7;stroke:#161920}.h{fill:#161920;stroke:#A0A6B3}.q{fill:#6F7685;stroke:#161920}.c2{fill:#D2752B;stroke:#161920}.c3{fill:#14A5A3;stroke:#161920}.band{fill:#1F2430}.ok{fill:#12342A}.no{fill:#3D2115}.okt{fill:#6FD9AA}.not{fill:#F4B08C}
+.mo{fill:#23234A;stroke:#7D77F7}.co{fill:#1F2430;stroke:#6F7685}.pe{fill:#12342A;stroke:#6FD9AA}.st{fill:#161920;stroke:#ECEEF2}.in{fill:#161920;stroke:#4A5160}.bt,.key{fill:#ECEEF2}.bs{fill:#C9CDD6}.al{fill:#A0A6B3}.ar{stroke:#A0A6B3}.ah{fill:#A0A6B3}.ro{stroke:#ABA6FF}.rol{fill:#ABA6FF}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="319" rx="10"/>
+<text class="t" x="18" y="28">Median seconds to read one scanned report</text>
+<text class="s" x="18" y="47">Hollow: through OCR. Filled: from the page image, for models that can see. One Mac, not otherwise idle.</text>
+<line class="g" x1="196.0" x2="196.0" y1="66" y2="292"/><text class="l" x="196.0" y="308" text-anchor="middle">0 s</text>
+<line class="g" x1="321.5" x2="321.5" y1="66" y2="292"/><text class="l" x="321.5" y="308" text-anchor="middle">30 s</text>
+<line class="g" x1="447.0" x2="447.0" y1="66" y2="292"/><text class="l" x="447.0" y="308" text-anchor="middle">60 s</text>
+<line class="g" x1="572.5" x2="572.5" y1="66" y2="292"/><text class="l" x="572.5" y="308" text-anchor="middle">90 s</text>
+<line class="g" x1="698.0" x2="698.0" y1="66" y2="292"/><text class="l" x="698.0" y="308" text-anchor="middle">120 s</text>
+<g><title>gemma4:26b-a4b-it-qat: 17 s through OCR, 22 s from the page image.</title><text class="p" x="182" y="86" text-anchor="end">gemma4:26b-a4b-it-qat</text><line class="r" x1="267.1" x2="288.0" y1="82" y2="82"/><circle class="h" cx="267.1" cy="82" r="4.5"/><circle class="f" cx="288.0" cy="82" r="6"/><text class="v" x="299.0" y="86">22 s</text></g>
+<g><title>qwen2.5:7b-instruct: 30 s through OCR.</title><text class="n" x="182" y="113" text-anchor="end">qwen2.5:7b-instruct</text><circle class="h" cx="321.5" cy="109" r="4.5"/><text class="v" x="332.5" y="113">30 s</text></g>
+<g><title>qwen3:14b: 40 s through OCR.</title><text class="n" x="182" y="140" text-anchor="end">qwen3:14b</text><circle class="h" cx="363.3" cy="136" r="4.5"/><text class="v" x="374.3" y="140">40 s</text></g>
+<g><title>qwen3.5:9b: 31 s through OCR, 41 s from the page image.</title><text class="n" x="182" y="167" text-anchor="end">qwen3.5:9b</text><line class="r" x1="325.7" x2="367.5" y1="163" y2="163"/><circle class="h" cx="325.7" cy="163" r="4.5"/><circle class="q" cx="367.5" cy="163" r="6"/><text class="v" x="378.5" y="167">41 s</text></g>
+<g><title>gemma3:12b: 40 s through OCR, 42 s from the page image.</title><text class="n" x="182" y="194" text-anchor="end">gemma3:12b</text><line class="r" x1="363.3" x2="371.7" y1="190" y2="190"/><circle class="h" cx="363.3" cy="190" r="4.5"/><circle class="q" cx="371.7" cy="190" r="6"/><text class="v" x="382.7" y="194">42 s</text></g>
+<g><title>gemma4:12b: 40 s through OCR, 44 s from the page image.</title><text class="n" x="182" y="221" text-anchor="end">gemma4:12b</text><line class="r" x1="363.3" x2="380.1" y1="217" y2="217"/><circle class="h" cx="363.3" cy="217" r="4.5"/><circle class="q" cx="380.1" cy="217" r="6"/><text class="v" x="391.1" y="221">44 s</text></g>
+<g><title>medgemma:27b: 82 s through OCR.</title><text class="n" x="182" y="248" text-anchor="end">medgemma:27b</text><circle class="h" cx="539.0" cy="244" r="4.5"/><text class="v" x="550.0" y="248">82 s</text></g>
+<g><title>qwen3.5:27b: 82 s through OCR, 117 s from the page image.</title><text class="n" x="182" y="275" text-anchor="end">qwen3.5:27b</text><line class="r" x1="539.0" x2="685.5" y1="271" y2="271"/><circle class="h" cx="539.0" cy="271" r="4.5"/><circle class="q" cx="685.5" cy="271" r="6"/><text class="v" x="696.5" y="275">117 s</text></g>
+</svg>

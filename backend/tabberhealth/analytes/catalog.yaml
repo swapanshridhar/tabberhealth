@@ -1,0 +1,948 @@
+# TabberHealth analyte catalog.
+#
+# One entry per marker. Values are stored in `unit` (the standard unit);
+# `convert` maps other units to it by multiplication. `range` is a typical
+# adult reference range used ONLY when the report prints none: the lab's own
+# printed range always wins, and for anyone under 18 `range` and `border` are
+# not used at all. `border` widens "in range" into "borderline"
+# (e.g. LDL 100-159). `critical` are conservative urgent limits; a lab's
+# printed critical flag also triggers. Explainers are short, plain and
+# reviewed; the AI never writes them.
+#
+# Sources for ranges and conversions: standard US clinical laboratory
+# references (MedlinePlus lab test pages, ADA, NLA, KDIGO). Ranges vary by
+# lab, age and sex; that is why the printed range wins. Tests with no `range`
+# have none of their own here on purpose: only a range sent with the result
+# judges them.
+#
+# LOINC codes checked against the National Library of Medicine's LOINC lookup
+# (clinicaltables.nlm.nih.gov). This material contains content from LOINC
+# (loinc.org), copyright Regenstrief Institute, Inc. and the LOINC Committee,
+# available at no cost under the license at loinc.org/license.
+
+systems:
+  heart: Heart and lipids
+  sugar: Blood sugar
+  kidney: Kidney
+  liver: Liver
+  thyroid: Thyroid
+  blood: Blood count
+  vitamins: Vitamins and minerals
+  electrolytes: Electrolytes
+  hormones: Hormones
+  inflammation: Inflammation
+  urine: Urine
+  other: Other
+
+analytes:
+  # ------------------------------------------------------------ heart and lipids
+  - slug: chol_total
+    name: Total cholesterol
+    system: heart
+    loinc: ["2093-3"]
+    aliases: [cholesterol, total cholesterol, cholesterol total, serum cholesterol, s. cholesterol, chol]
+    unit: mg/dL
+    convert: {mmol/L: 38.67}
+    range: {high: 200}
+    border: {high: 239}
+    about: Total cholesterol is all the cholesterol in the blood, carried by LDL, HDL and other particles. It is most useful read together with LDL and HDL.
+  - slug: ldl
+    name: LDL cholesterol
+    common: "“bad” cholesterol"
+    system: heart
+    loinc: ["13457-7", "18262-6", "2089-1"]
+    aliases: [ldl, ldl cholesterol, ldl-c, ldl chol, ldl cholesterol direct, ldl cholesterol calculated, low density lipoprotein, ldl-cholesterol]
+    unit: mg/dL
+    convert: {mmol/L: 38.67}
+    range: {high: 100}
+    border: {high: 159}
+    about: LDL carries cholesterol through the blood and can leave it in artery walls, so lower is generally better. Diet, weight, genes, thyroid function and medicines such as statins all move it. Doctors often set a personal target below the lab's range, depending on other risks.
+    related: [chol_total, hdl, triglycerides, non_hdl, apob]
+  - slug: hdl
+    name: HDL cholesterol
+    common: "“good” cholesterol"
+    system: heart
+    loinc: ["2085-9"]
+    aliases: [hdl, hdl cholesterol, hdl-c, hdl chol, high density lipoprotein, hdl-cholesterol]
+    unit: mg/dL
+    convert: {mmol/L: 38.67}
+    range: {low: 40}
+    range_female: {low: 50}
+    about: HDL carries cholesterol away from the arteries to the liver. Higher levels are usually better; activity and not smoking tend to raise it.
+  - slug: triglycerides
+    name: Triglycerides
+    common: blood fats
+    system: heart
+    loinc: ["2571-8"]
+    aliases: [triglycerides, triglyceride, tg, trigs, serum triglycerides, s. triglycerides]
+    unit: mg/dL
+    convert: {mmol/L: 88.57}
+    range: {high: 150}
+    border: {high: 199}
+    about: Triglycerides are fats from food and from the liver. They rise after meals, with alcohol, sugar and weight, which is why the test is usually done fasting.
+  - slug: chol_hdl_ratio
+    name: Cholesterol/HDL ratio
+    system: heart
+    loinc: ["9830-1"]
+    aliases: [tc/hdl ratio, chol/hdl ratio, total cholesterol/hdl ratio, cholesterol/hdl ratio, tc/hdl, chol/hdl, total cholesterol hdl ratio, cholesterol/hdl cholesterol, total cholesterol/hdl cholesterol, cholesterol/hdl, cholesterol/hdl-c]
+    unit: ""
+    about: Compares total cholesterol with HDL cholesterol.
+  - slug: ldl_hdl_ratio
+    name: LDL/HDL ratio
+    system: heart
+    loinc: ["11054-4"]
+    aliases: [ldl/hdl ratio, ldl hdl ratio, ldl/hdl]
+    unit: ""
+    about: Compares LDL cholesterol with HDL cholesterol.
+  - slug: non_hdl
+    name: Non-HDL cholesterol
+    system: heart
+    loinc: ["43396-1"]
+    aliases: [non hdl, non-hdl cholesterol, non hdl cholesterol, non-hdl]
+    unit: mg/dL
+    convert: {mmol/L: 38.67}
+    range: {high: 130}
+    border: {high: 159}
+    about: Non-HDL cholesterol is total cholesterol minus HDL, so it counts every particle that can build up in arteries.
+  - slug: vldl
+    name: VLDL cholesterol
+    system: heart
+    loinc: ["13458-5"]
+    aliases: [vldl, vldl cholesterol, vldl-c]
+    unit: mg/dL
+    convert: {mmol/L: 38.67}
+    range: {low: 2, high: 30}
+    about: VLDL carries mostly triglycerides. Many labs calculate it from triglycerides rather than measure it.
+  - slug: apob
+    name: Apolipoprotein B
+    common: ApoB
+    system: heart
+    loinc: ["1884-6"]
+    aliases: [apob, apo b, apolipoprotein b, apolipoprotein b-100]
+    unit: mg/dL
+    convert: {g/L: 100}
+    range: {high: 90}
+    about: ApoB counts the particles that can enter artery walls. Some doctors use it alongside or instead of LDL.
+  - slug: lpa
+    name: Lipoprotein(a)
+    system: heart
+    loinc: ["10835-7", "43583-4"]
+    aliases: ["lp(a)", lipoprotein a, "lipoprotein (a)", lpa]
+    unit: mg/dL
+    convert: {}
+    about: Lipoprotein(a) is mostly set by genes and changes little over life. Labs report it in mg/dL or nmol/L, which cannot be converted reliably, so TabberHealth keeps the lab's unit.
+
+  # ------------------------------------------------------------ blood sugar
+  - slug: glucose_fasting
+    name: Glucose, fasting
+    system: sugar
+    loinc: ["1558-6", "76629-5"]
+    aliases: [fasting glucose, glucose fasting, fasting blood sugar, fbs, glucose, fasting plasma glucose, fpg, blood sugar fasting, glucose (fasting), plasma glucose fasting]
+    unit: mg/dL
+    convert: {mmol/L: 18.0}
+    range: {low: 70, high: 99}
+    border: {high: 125}
+    critical: {low: 40, high: 500}
+    about: Fasting glucose is the sugar level in the blood after at least eight hours without food. It reflects how the body handles sugar overnight.
+  - slug: glucose_random
+    name: Glucose (not fasting)
+    common: random blood sugar
+    system: sugar
+    loinc: ["2345-7", "2339-0"]
+    aliases: [random blood sugar, rbs, random glucose, glucose random, blood sugar random, random plasma glucose, rbg, plasma glucose random]
+    unit: mg/dL
+    convert: {mmol/L: 18.0}
+    critical: {low: 40, high: 500}
+    about: Blood sugar taken with no fasting asked for, so what someone last ate affects it. It is judged only by the range sent with the result.
+  - slug: glucose_pp
+    name: Glucose, after a meal
+    system: sugar
+    loinc: ["1521-4"]
+    aliases: [post prandial glucose, ppbs, glucose pp, postprandial blood sugar, glucose post prandial, pp blood sugar, glucose 2 hr pp, post prandial blood sugar, pp glucose, ppbg, plasma glucose pp, postprandial glucose]
+    unit: mg/dL
+    convert: {mmol/L: 18.0}
+    range: {high: 140}
+    border: {high: 199}
+    about: After-meal glucose, usually two hours after eating, shows how quickly blood sugar comes back down.
+  - slug: hba1c
+    name: HbA1c
+    common: 3-month blood sugar average
+    system: sugar
+    loinc: ["4548-4", "17856-6"]
+    aliases: [hba1c, hb a1c, a1c, glycated haemoglobin, glycated hemoglobin, glycosylated hemoglobin, hemoglobin a1c, haemoglobin a1c, "hba1c (glycosylated hemoglobin)", glycosylated haemoglobin, hemoglobin a1c/total hemoglobin, hba1c/total hemoglobin, haemoglobin a1c/total haemoglobin]
+    unit: "%"
+    convert: {mmol/mol: formula_hba1c}
+    range: {low: 4.0, high: 5.6}
+    border: {high: 6.4}
+    about: HbA1c shows the average blood sugar over the last two to three months. It moves slowly, so small changes between tests are common.
+    related: [glucose_fasting, insulin_fasting]
+  - slug: eag
+    name: Estimated average glucose
+    system: sugar
+    loinc: ["27353-2", "53553-4"]
+    aliases: [estimated average glucose, eag, estimated mean glucose, mean blood glucose, average glucose]
+    unit: mg/dL
+    convert: {mmol/L: 18.0}
+    about: A figure worked out from HbA1c, showing it as an average blood sugar over the last few months.
+  - slug: insulin_fasting
+    name: Insulin, fasting
+    system: sugar
+    loinc: ["20448-7"]
+    aliases: [insulin, fasting insulin, insulin fasting, serum insulin]
+    unit: µIU/mL
+    convert: {pmol/L: 0.1667, mIU/L: 1, uIU/mL: 1, μIU/mL: 1}
+    range: {low: 2.6, high: 24.9}
+    about: Fasting insulin shows how much insulin the body needs to keep glucose normal. With glucose it can estimate insulin resistance (HOMA-IR).
+
+  # ------------------------------------------------------------ kidney
+  - slug: creatinine
+    name: Creatinine
+    system: kidney
+    loinc: ["2160-0", "38483-4"]
+    aliases: [creatinine, serum creatinine, s. creatinine, creatinine serum]
+    unit: mg/dL
+    convert: {µmol/L: 0.01131, umol/L: 0.01131, μmol/L: 0.01131}
+    range: {low: 0.74, high: 1.35}
+    range_female: {low: 0.59, high: 1.04}
+    about: Creatinine is a waste product from muscles that the kidneys filter out. TabberHealth uses it, with age and sex, to calculate eGFR.
+  - slug: egfr
+    name: eGFR
+    common: kidney filtering rate
+    system: kidney
+    loinc: ["33914-3", "48642-3", "48643-1", "62238-1", "98979-8"]
+    aliases: [egfr, estimated gfr, gfr, egfr ckd-epi, estimated glomerular filtration rate, glomerular filtration rate, glomerular filtration rate (egfr), gfr estimate]
+    unit: mL/min/1.73m²
+    convert: {mL/min/1.73m2: 1, ml/min/1.73 m2: 1, mL/min: 1}
+    range: {low: 90}
+    border: {low: 60}
+    about: eGFR estimates how much blood the kidneys filter each minute. It falls slowly with age; a sustained drop is worth discussing with a doctor.
+  - slug: bun
+    name: Blood urea nitrogen
+    common: BUN
+    system: kidney
+    loinc: ["3094-0"]
+    aliases: [bun, blood urea nitrogen, urea nitrogen]
+    unit: mg/dL
+    convert: {mmol/L: 2.8}
+    range: {low: 7, high: 20}
+    about: BUN is a waste product of protein that the kidneys clear. It also changes with hydration and diet.
+  - slug: urea
+    name: Urea
+    system: kidney
+    loinc: ["3091-6"]
+    aliases: [urea, blood urea, serum urea, s. urea]
+    unit: mg/dL
+    convert: {mmol/L: 6.006}
+    range: {low: 15, high: 45}
+    about: Urea is the same waste product as BUN measured differently (urea is about 2.14 times BUN). Labs in India and Europe often report urea.
+  - slug: uric_acid
+    name: Uric acid
+    system: kidney
+    loinc: ["3084-1"]
+    aliases: [uric acid, serum uric acid, s. uric acid, urate]
+    unit: mg/dL
+    convert: {µmol/L: 0.01681, umol/L: 0.01681, μmol/L: 0.01681}
+    range: {low: 3.4, high: 7.0}
+    range_female: {low: 2.4, high: 6.0}
+    about: Uric acid comes from breaking down purines in food and cells. High levels can lead to gout or kidney stones.
+  - slug: uacr
+    name: Urine albumin/creatinine ratio
+    common: UACR
+    system: kidney
+    loinc: ["9318-7", "14959-1"]
+    aliases: [uacr, albumin creatinine ratio, urine acr, microalbumin creatinine ratio, urine albumin creatinine ratio, acr, microalbumin/creatinine ratio, urine microalbumin/creatinine ratio]
+    unit: mg/g
+    convert: {mg/mmol: 8.84}
+    range: {high: 30}
+    about: UACR looks for small amounts of protein in urine, an early sign of kidney stress, often checked in diabetes and high blood pressure.
+
+  - slug: bun_creatinine_ratio
+    name: BUN/creatinine ratio
+    system: kidney
+    loinc: ["3097-3", "44734-2"]
+    aliases: [bun/creatinine ratio, bun creatinine ratio, bun/creat ratio, urea nitrogen/creatinine ratio, bun/creatinine]
+    unit: ""
+    about: Compares two kidney-related results, which can help show why a kidney result has changed.
+  # ------------------------------------------------------------ liver
+  - slug: alt
+    name: ALT
+    common: liver enzyme
+    system: liver
+    loinc: ["1742-6", "1743-4"]
+    aliases: [alt, sgpt, alanine aminotransferase, alt (sgpt), sgpt (alt), alanine transaminase]
+    unit: U/L
+    convert: {IU/L: 1}
+    range: {low: 7, high: 40}
+    about: ALT is an enzyme mostly found in the liver. It rises when liver cells are irritated, for example by fat in the liver, alcohol, infections or some medicines.
+  - slug: ast
+    name: AST
+    common: liver enzyme
+    system: liver
+    loinc: ["1920-8"]
+    aliases: [ast, sgot, aspartate aminotransferase, ast (sgot), sgot (ast), aspartate transaminase]
+    unit: U/L
+    convert: {IU/L: 1}
+    range: {low: 8, high: 40}
+    about: AST is an enzyme found in the liver and in muscles. Heavy exercise can raise it as well as liver irritation.
+  - slug: ast_alt_ratio
+    name: AST/ALT ratio
+    system: liver
+    loinc: ["1916-6"]
+    aliases: [ast/alt ratio, sgot/sgpt ratio, ast alt ratio, de ritis ratio, sgot sgpt ratio]
+    unit: ""
+    about: Compares two liver enzymes.
+  - slug: alp
+    name: Alkaline phosphatase
+    common: ALP
+    system: liver
+    loinc: ["6768-6"]
+    aliases: [alp, alkaline phosphatase, alk phos, s. alkaline phosphatase]
+    unit: U/L
+    convert: {IU/L: 1}
+    range: {low: 44, high: 147}
+    about: ALP comes from the liver and bones. It is higher in growing children and can rise with bile flow problems.
+  - slug: ggt
+    name: GGT
+    system: liver
+    loinc: ["2324-2"]
+    aliases: [ggt, gamma gt, gamma glutamyl transferase, ggtp, gamma-glutamyl transferase]
+    unit: U/L
+    convert: {IU/L: 1}
+    range: {low: 9, high: 48}
+    about: GGT is a liver enzyme that rises with alcohol, some medicines and bile flow problems.
+  - slug: bilirubin_total
+    name: Bilirubin, total
+    system: liver
+    loinc: ["1975-2"]
+    aliases: [total bilirubin, bilirubin total, bilirubin, s. bilirubin total, t. bilirubin]
+    unit: mg/dL
+    convert: {µmol/L: 0.05848, umol/L: 0.05848, μmol/L: 0.05848}
+    range: {low: 0.1, high: 1.2}
+    about: Bilirubin is a yellow pigment from old red blood cells that the liver clears. A mild, harmless rise (Gilbert's syndrome) is common.
+  - slug: bilirubin_direct
+    name: Direct bilirubin
+    common: conjugated
+    system: liver
+    loinc: ["1968-7", "15152-2"]
+    aliases: [direct bilirubin, bilirubin direct, conjugated bilirubin, bilirubin conjugated, d. bilirubin, s. bilirubin direct]
+    unit: mg/dL
+    convert: {µmol/L: 0.05848}
+    about: The part of bilirubin the liver has already processed.
+  - slug: bilirubin_indirect
+    name: Indirect bilirubin
+    common: unconjugated
+    system: liver
+    loinc: ["1971-1"]
+    aliases: [indirect bilirubin, bilirubin indirect, unconjugated bilirubin, bilirubin unconjugated, i. bilirubin, s. bilirubin indirect]
+    unit: mg/dL
+    convert: {µmol/L: 0.05848}
+    about: The part of bilirubin the liver has not yet processed.
+  - slug: albumin
+    name: Albumin
+    system: liver
+    loinc: ["1751-7"]
+    aliases: [albumin, serum albumin, s. albumin]
+    unit: g/dL
+    convert: {g/L: 0.1}
+    range: {low: 3.5, high: 5.0}
+    about: Albumin is the main protein the liver makes. It reflects nutrition and liver function.
+  - slug: protein_total
+    name: Total protein
+    system: liver
+    loinc: ["2885-2"]
+    aliases: [total protein, protein total, serum protein, s. total protein, total proteins]
+    unit: g/dL
+    convert: {g/L: 0.1}
+    range: {low: 6.0, high: 8.3}
+    about: Total protein is albumin plus other proteins (globulins) in the blood.
+
+  - slug: globulin
+    name: Globulin
+    system: liver
+    loinc: ["10834-0", "2336-6"]
+    aliases: [globulin, globulin total, total globulin, globulin calculated]
+    unit: g/dL
+    convert: {g/L: 0.1}
+    about: A group of blood proteins that includes antibodies. It is usually worked out by subtracting albumin from total protein.
+  - slug: ag_ratio
+    name: Albumin/globulin ratio
+    system: liver
+    loinc: ["1759-0"]
+    aliases: [a/g ratio, ag ratio, albumin/globulin ratio, albumin globulin ratio, a:g ratio, albumin/globulin]
+    unit: ""
+    about: Compares the two main groups of protein in the blood.
+  # ------------------------------------------------------------ thyroid
+  - slug: tsh
+    name: TSH
+    common: thyroid signal
+    system: thyroid
+    loinc: ["3016-3", "11580-8"]
+    aliases: [tsh, thyroid stimulating hormone, tsh ultrasensitive, tsh 3rd gen, "tsh (3rd gen)", tsh 3rd generation, s. tsh, thyrotropin]
+    unit: mIU/L
+    convert: {µIU/mL: 1, uIU/mL: 1, μIU/mL: 1, mU/L: 1}
+    range: {low: 0.4, high: 4.0}
+    about: TSH is the brain's signal to the thyroid. It goes up when the thyroid is underactive and down when it is overactive, so it moves the opposite way to thyroid hormone.
+    related: [free_t4, free_t3]
+  - slug: free_t4
+    name: Free T4
+    system: thyroid
+    loinc: ["3024-7"]
+    aliases: [free t4, ft4, free thyroxine, t4 free]
+    unit: ng/dL
+    convert: {pmol/L: 0.0777}
+    range: {low: 0.8, high: 1.8}
+    about: Free T4 is the main thyroid hormone circulating in the blood, not bound to proteins.
+  - slug: free_t3
+    name: Free T3
+    system: thyroid
+    loinc: ["3051-0"]
+    aliases: [free t3, ft3, free triiodothyronine, t3 free]
+    unit: pg/mL
+    convert: {pmol/L: 0.651}
+    range: {low: 2.3, high: 4.2}
+    about: Free T3 is the active thyroid hormone, made mostly from T4.
+  - slug: t4_total
+    name: T4, total
+    system: thyroid
+    loinc: ["3026-2"]
+    aliases: [t4, total t4, thyroxine, t4 total, total thyroxine]
+    unit: µg/dL
+    convert: {nmol/L: 0.0777, ug/dL: 1, μg/dL: 1}
+    range: {low: 5.0, high: 12.0}
+    about: Total T4 includes thyroid hormone bound to proteins, so pregnancy and some medicines change it.
+  - slug: t3_total
+    name: T3, total
+    system: thyroid
+    loinc: ["3053-6"]
+    aliases: [t3, total t3, triiodothyronine, t3 total]
+    unit: ng/dL
+    convert: {nmol/L: 65.1}
+    range: {low: 80, high: 200}
+    about: Total T3 includes T3 bound to proteins.
+
+  # ------------------------------------------------------------ blood count
+  - slug: hemoglobin
+    name: Haemoglobin
+    system: blood
+    loinc: ["718-7"]
+    aliases: [hemoglobin, haemoglobin, hb, hgb, hb%, "haemoglobin (hb)", "hemoglobin (hb)"]
+    unit: g/dL
+    convert: {g/L: 0.1, mmol/L: 1.611}
+    range: {low: 13.5, high: 17.5}
+    range_female: {low: 12.0, high: 15.5}
+    critical: {low: 7.0, high: 20.0}
+    about: Haemoglobin carries oxygen in red blood cells. Low levels (anaemia) can come from low iron, B12 or folate, blood loss or other causes.
+    related: [hematocrit, ferritin, mcv]
+  - slug: hematocrit
+    name: Haematocrit
+    system: blood
+    loinc: ["4544-3", "20570-8"]
+    aliases: [hematocrit, haematocrit, hct, pcv, packed cell volume]
+    unit: "%"
+    convert: {L/L: 100}
+    range: {low: 41, high: 53}
+    range_female: {low: 36, high: 46}
+    about: Haematocrit is the share of the blood made up of red cells.
+  - slug: rbc
+    name: Red blood cells
+    system: blood
+    loinc: ["789-8"]
+    aliases: [rbc, rbc count, red blood cell count, red blood cells, total rbc count, erythrocytes]
+    unit: million/µL
+    convert: {10^12/L: 1, x10^12/L: 1, mill/cumm: 1, million/cumm: 1, 10^6/µL: 1, x10^6/uL: 1}
+    range: {low: 4.5, high: 5.9}
+    range_female: {low: 4.1, high: 5.1}
+    about: The red blood cell count is the number of oxygen-carrying cells in a drop of blood.
+  - slug: mcv
+    name: MCV
+    common: red cell size
+    system: blood
+    loinc: ["787-2"]
+    aliases: [mcv, mean corpuscular volume, mean cell volume]
+    unit: fL
+    convert: {fl: 1}
+    range: {low: 80, high: 100}
+    about: MCV is the average size of red blood cells. Small cells point towards low iron; large cells towards low B12 or folate, among other causes.
+  - slug: mch
+    name: MCH
+    system: blood
+    loinc: ["785-6"]
+    aliases: [mch, mean corpuscular hemoglobin, mean cell haemoglobin]
+    unit: pg
+    convert: {}
+    range: {low: 27, high: 33}
+    about: MCH is the average amount of haemoglobin in each red cell.
+  - slug: mchc
+    name: MCHC
+    system: blood
+    loinc: ["786-4"]
+    aliases: [mchc, mean corpuscular hemoglobin concentration]
+    unit: g/dL
+    convert: {g/L: 0.1, "%": 1}
+    range: {low: 32, high: 36}
+    about: MCHC is the concentration of haemoglobin inside red cells.
+  - slug: rdw
+    name: RDW
+    system: blood
+    loinc: ["788-0"]
+    aliases: [rdw, rdw-cv, red cell distribution width, rdw cv]
+    unit: "%"
+    convert: {}
+    range: {low: 11.5, high: 14.5}
+    about: RDW shows how much red cells vary in size.
+  - slug: wbc
+    name: White blood cells
+    system: blood
+    loinc: ["6690-2", "26464-8"]
+    aliases: [wbc, wbc count, white blood cell count, total leucocyte count, tlc, total wbc count, leukocytes, total leukocyte count]
+    unit: thousand/µL
+    convert: {10^9/L: 1, x10^9/L: 1, 10^3/µL: 1, x10^3/uL: 1, K/uL: 1, /cumm: 0.001, cells/cumm: 0.001, cells/µL: 0.001, /µL: 0.001, /uL: 0.001}
+    range: {low: 4.0, high: 11.0}
+    critical: {low: 2.0, high: 30.0}
+    about: White blood cells fight infection. Counts rise with infections and inflammation and can fall with some viruses and medicines.
+  - slug: platelets
+    name: Platelets
+    system: blood
+    loinc: ["777-3", "26515-7"]
+    aliases: [platelets, platelet count, plt, platelet]
+    unit: thousand/µL
+    convert: {10^9/L: 1, x10^9/L: 1, 10^3/µL: 1, x10^3/uL: 1, K/uL: 1, lakhs/cumm: 100, lakh/cumm: 100, /cumm: 0.001, cells/cumm: 0.001, /µL: 0.001, /uL: 0.001}
+    range: {low: 150, high: 400}
+    critical: {low: 20, high: 1000}
+    about: Platelets help blood clot. Indian labs often report them in lakhs per cumm (2.5 lakhs is 250 thousand per µL).
+  - slug: pdw
+    name: PDW
+    common: platelet size spread
+    system: blood
+    loinc: ["32207-3"]
+    aliases: [pdw, platelet distribution width]
+    unit: fL
+    about: How much the platelets vary in size.
+  - slug: plateletcrit
+    name: Plateletcrit
+    system: blood
+    loinc: ["51637-7"]
+    aliases: [plateletcrit, pct]
+    unit: "%"
+    about: The share of the blood's volume taken up by platelets.
+  - slug: p_lcr
+    name: P-LCR
+    common: share of large platelets
+    system: blood
+    loinc: ["48386-7"]
+    aliases: [p-lcr, plcr, platelet large cell ratio]
+    unit: "%"
+    about: The share of platelets that are larger than usual.
+  - slug: rdw_sd
+    name: RDW-SD
+    common: red cell size spread
+    system: blood
+    loinc: ["21000-5"]
+    aliases: [rdw-sd, rdw sd]
+    unit: fL
+    about: How much the red blood cells vary in size, given in fL rather than as a percentage.
+  - slug: neutrophils_pct
+    name: Neutrophils %
+    system: blood
+    loinc: ["770-8", "26511-6"]
+    aliases: ["neutrophil %", "neutrophils %", "neutrophil%", "neutrophils%", "% neutrophils", "% neutrophil", "%neutrophils", "neutrophil percent", "neutrophils percent", "neutrophil percentage", "neutrophils percentage", "neutrophil pct", "neutrophils pct", "neut %", "neutro %", "neut%", "neutro%", "% neut", "% neutro", polymorphs, "polymorphs %", "polymorphs%", polymorphonuclear cells, segmented neutrophils, neutrophils segmented, "segmented neutrophils %", segs, "segs %"]
+    unit: "%"
+    about: The share of white blood cells that are neutrophils, the most common white blood cells, which fight bacterial infection. Read it together with the absolute count.
+  - slug: neutrophils_abs
+    name: Neutrophils (count)
+    system: blood
+    loinc: ["751-8", "26499-4", "753-4"]
+    aliases: ["absolute neutrophils", "absolute neutrophil", "neutrophils absolute", "neutrophil absolute", "abs neutrophils", "abs neutrophil", "neutrophils abs", "neutrophil abs", "neutrophil #", "neutrophils #", "# neutrophils", "absolute neutrophil count", "neutrophil absolute count", "neutrophils absolute count", "abs neutrophil count", "neut #", "neutro #", "neut abs", "neutro abs", "neut absolute", "neutro absolute", "abs neut", "abs neutro", "absolute neut", "absolute neutro", "anc", absolute polymorphs, absolute polymorph count, total neutrophil count]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many neutrophils are in a set amount of blood. They are the most common white blood cells, which fight bacterial infection.
+  - slug: lymphocytes_pct
+    name: Lymphocytes %
+    system: blood
+    loinc: ["736-9", "26478-8"]
+    aliases: ["lymphocyte %", "lymphocytes %", "lymphocyte%", "lymphocytes%", "% lymphocytes", "% lymphocyte", "%lymphocytes", "lymphocyte percent", "lymphocytes percent", "lymphocyte percentage", "lymphocytes percentage", "lymphocyte pct", "lymphocytes pct", "lymph %", "lym %", "lymph%", "lym%", "% lymph", "% lym"]
+    unit: "%"
+    about: The share of white blood cells that are lymphocytes, white blood cells that fight viruses and make antibodies. Read it together with the absolute count.
+  - slug: lymphocytes_abs
+    name: Lymphocytes (count)
+    system: blood
+    loinc: ["731-0", "26474-7", "732-8"]
+    aliases: ["absolute lymphocytes", "absolute lymphocyte", "lymphocytes absolute", "lymphocyte absolute", "abs lymphocytes", "abs lymphocyte", "lymphocytes abs", "lymphocyte abs", "lymphocyte #", "lymphocytes #", "# lymphocytes", "absolute lymphocyte count", "lymphocyte absolute count", "lymphocytes absolute count", "abs lymphocyte count", "lymph #", "lym #", "lymph abs", "lym abs", "lymph absolute", "lym absolute", "abs lymph", "abs lym", "absolute lymph", "absolute lym", "alc"]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many lymphocytes are in a set amount of blood. They are white blood cells that fight viruses and make antibodies.
+  - slug: monocytes_pct
+    name: Monocytes %
+    system: blood
+    loinc: ["5905-5", "26485-3"]
+    aliases: ["monocyte %", "monocytes %", "monocyte%", "monocytes%", "% monocytes", "% monocyte", "%monocytes", "monocyte percent", "monocytes percent", "monocyte percentage", "monocytes percentage", "monocyte pct", "monocytes pct", "mono %", "mono%", "% mono"]
+    unit: "%"
+    about: The share of white blood cells that are monocytes, white blood cells that clear away germs and damaged cells. Read it together with the absolute count.
+  - slug: monocytes_abs
+    name: Monocytes (count)
+    system: blood
+    loinc: ["742-7", "26484-6", "743-5"]
+    aliases: ["absolute monocytes", "absolute monocyte", "monocytes absolute", "monocyte absolute", "abs monocytes", "abs monocyte", "monocytes abs", "monocyte abs", "monocyte #", "monocytes #", "# monocytes", "absolute monocyte count", "monocyte absolute count", "monocytes absolute count", "abs monocyte count", "mono #", "mono abs", "mono absolute", "abs mono", "absolute mono"]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many monocytes are in a set amount of blood. They are white blood cells that clear away germs and damaged cells.
+  - slug: eosinophils_pct
+    name: Eosinophils %
+    system: blood
+    loinc: ["713-8", "26450-7"]
+    aliases: ["eosinophil %", "eosinophils %", "eosinophil%", "eosinophils%", "% eosinophils", "% eosinophil", "%eosinophils", "eosinophil percent", "eosinophils percent", "eosinophil percentage", "eosinophils percentage", "eosinophil pct", "eosinophils pct", "eos %", "eo %", "eos%", "eo%", "% eos", "% eo"]
+    unit: "%"
+    about: The share of white blood cells that are eosinophils, white blood cells involved in allergies and fighting parasites. Read it together with the absolute count.
+  - slug: eosinophils_abs
+    name: Eosinophils (count)
+    system: blood
+    loinc: ["711-2", "26449-9", "712-0"]
+    aliases: ["absolute eosinophils", "absolute eosinophil", "eosinophils absolute", "eosinophil absolute", "abs eosinophils", "abs eosinophil", "eosinophils abs", "eosinophil abs", "eosinophil #", "eosinophils #", "# eosinophils", "absolute eosinophil count", "eosinophil absolute count", "eosinophils absolute count", "abs eosinophil count", "eos #", "eo #", "eos abs", "eo abs", "eos absolute", "eo absolute", "abs eos", "abs eo", "absolute eos", "absolute eo", "aec"]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many eosinophils are in a set amount of blood. They are white blood cells involved in allergies and fighting parasites.
+  - slug: basophils_pct
+    name: Basophils %
+    system: blood
+    loinc: ["706-2", "30180-4"]
+    aliases: ["basophil %", "basophils %", "basophil%", "basophils%", "% basophils", "% basophil", "%basophils", "basophil percent", "basophils percent", "basophil percentage", "basophils percentage", "basophil pct", "basophils pct", "baso %", "baso%", "% baso"]
+    unit: "%"
+    about: The share of white blood cells that are basophils, the least common white blood cells, involved in allergic reactions. Read it together with the absolute count.
+  - slug: basophils_abs
+    name: Basophils (count)
+    system: blood
+    loinc: ["704-7", "26444-0"]
+    aliases: ["absolute basophils", "absolute basophil", "basophils absolute", "basophil absolute", "abs basophils", "abs basophil", "basophils abs", "basophil abs", "basophil #", "basophils #", "# basophils", "absolute basophil count", "basophil absolute count", "basophils absolute count", "abs basophil count", "baso #", "baso abs", "baso absolute", "abs baso", "absolute baso"]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many basophils are in a set amount of blood. They are the least common white blood cells, involved in allergic reactions.
+  - slug: mpv
+    name: MPV
+    common: platelet size
+    system: blood
+    loinc: ["32623-1", "28542-9"]
+    aliases: [mpv, mean platelet volume, platelet mean volume, mean platelet vol]
+    unit: fL
+    about: The average size of the platelets, the cells that help blood clot.
+  - slug: immature_granulocytes_pct
+    name: Immature granulocytes %
+    system: blood
+    loinc: ["71695-1", "38518-7"]
+    aliases: [immature granulocytes %, immature granulocyte %, immature grans %, imm gran %, ig %, "immature granulocytes percent", "% immature granulocytes"]
+    unit: "%"
+    about: The share of white blood cells that are young cells released early from the bone marrow.
+  - slug: immature_granulocytes_abs
+    name: Immature granulocytes (count)
+    system: blood
+    loinc: ["53115-2", "51584-1"]
+    aliases: [absolute immature granulocytes, immature granulocytes absolute, immature granulocytes abs, immature grans abs, immature grans absolute, imm gran abs, "immature granulocytes #", "ig #", abs immature granulocytes]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many young white blood cells, released early from the bone marrow, are in a set amount of blood.
+  - slug: nrbc_ratio
+    name: Nucleated red blood cells
+    common: per 100 white cells
+    system: blood
+    loinc: ["58413-6"]
+    aliases: [nrbc %, nucleated rbc %, nucleated red blood cells %, nrbc per 100 wbc, nucleated rbc per 100 wbc, nrbc/100 wbc]
+    unit: /100 WBC
+    convert: {"%": 1}
+    about: Immature red blood cells seen in the blood, counted against 100 white blood cells.
+  - slug: nrbc_abs
+    name: Nucleated red blood cells (count)
+    system: blood
+    loinc: ["771-6", "30392-5"]
+    aliases: ["nrbc #", nrbc absolute, nrbc abs, absolute nrbc, "nucleated rbc #", nucleated rbc absolute, "nucleated red blood cells #", nucleated red blood cells absolute, absolute nucleated rbc, absolute nucleated red blood cells]
+    unit: 10^3/µL
+    convert: {/µL: 0.001, /cumm: 0.001}
+    about: How many immature red blood cells are in a set amount of blood.
+  - slug: esr
+    name: ESR
+    system: inflammation
+    loinc: ["4537-7", "30341-2"]
+    aliases: [esr, erythrocyte sedimentation rate, sed rate, sedimentation rate]
+    unit: mm/hr
+    convert: {mm/h: 1, "mm/1st hr": 1, mm/1hr: 1}
+    range: {high: 20}
+    about: ESR is a general, non-specific sign of inflammation. It rises with age.
+
+  # ------------------------------------------------------------ vitamins and minerals
+  - slug: vitd
+    name: Vitamin D (25-OH)
+    system: vitamins
+    loinc: ["1989-3", "62292-8", "14635-7"]
+    aliases: [vitamin d, "25-oh vitamin d", 25 hydroxy vitamin d, vitamin d total, "25(oh)d", vit d, "vitamin d 25-hydroxy", "25-hydroxyvitamin d", vitamin d3]
+    unit: ng/mL
+    convert: {nmol/L: 0.4006}
+    range: {low: 30, high: 100}
+    border: {low: 20}
+    about: 25-OH vitamin D is the stored form of vitamin D. Levels depend on sunlight, diet and supplements, and change slowly over weeks.
+  - slug: b12
+    name: Vitamin B12
+    system: vitamins
+    loinc: ["2132-9"]
+    aliases: [vitamin b12, b12, cobalamin, vit b12, cyanocobalamin, serum b12]
+    unit: pg/mL
+    convert: {pmol/L: 1.355}
+    range: {low: 200, high: 900}
+    border: {low: 300}
+    about: Vitamin B12 is needed for nerves and red blood cells. Vegetarian diets and metformin can lower it.
+  - slug: folate
+    name: Folate
+    system: vitamins
+    loinc: ["2284-8"]
+    aliases: [folate, folic acid, serum folate, vitamin b9]
+    unit: ng/mL
+    convert: {nmol/L: 0.441}
+    range: {low: 4.0}
+    about: Folate is a B vitamin needed to make red blood cells.
+  - slug: transferrin
+    name: Transferrin
+    system: vitamins
+    loinc: ["3034-6"]
+    aliases: [transferrin, serum transferrin]
+    unit: mg/dL
+    convert: {g/L: 100}
+    about: The protein that carries iron around in the blood.
+  - slug: tibc
+    name: TIBC
+    common: total iron binding capacity
+    system: vitamins
+    loinc: ["2500-7"]
+    aliases: [tibc, total iron binding capacity, iron binding capacity]
+    unit: µg/dL
+    convert: {µmol/L: 5.585}
+    about: How much iron the blood's carrier protein could hold.
+  - slug: uibc
+    name: UIBC
+    common: unsaturated iron binding capacity
+    system: vitamins
+    loinc: ["2501-5"]
+    aliases: [uibc, unsaturated iron binding capacity]
+    unit: µg/dL
+    convert: {µmol/L: 5.585}
+    about: How much more iron the blood's carrier protein has room for.
+  - slug: transferrin_saturation
+    name: Transferrin saturation
+    system: vitamins
+    loinc: ["2502-3"]
+    aliases: [transferrin saturation, iron saturation, tsat, transferrin sat, "% saturation", "% transferrin saturation"]
+    unit: "%"
+    about: How full the blood's iron-carrying protein is.
+  - slug: ferritin
+    name: Ferritin
+    common: iron stores
+    system: vitamins
+    loinc: ["2276-4"]
+    aliases: [ferritin, serum ferritin, ferritin serum]
+    unit: ng/mL
+    convert: {µg/L: 1, ug/L: 1, μg/L: 1}
+    range: {low: 30, high: 400}
+    range_female: {low: 15, high: 150}
+    about: Ferritin reflects the body's iron stores. It falls before haemoglobin does, and it can rise with inflammation.
+  - slug: iron
+    name: Iron
+    system: vitamins
+    loinc: ["2498-4"]
+    aliases: [iron, serum iron, s. iron]
+    unit: µg/dL
+    convert: {µmol/L: 5.585, umol/L: 5.585, μmol/L: 5.585, ug/dL: 1, μg/dL: 1}
+    range: {low: 60, high: 170}
+    about: Serum iron changes during the day and with meals, so ferritin is usually a better guide to stores.
+  - slug: calcium
+    name: Calcium
+    system: electrolytes
+    loinc: ["17861-6"]
+    aliases: [calcium, serum calcium, s. calcium, calcium total, ca]
+    unit: mg/dL
+    convert: {mmol/L: 4.008}
+    range: {low: 8.6, high: 10.3}
+    critical: {low: 6.5, high: 13.0}
+    about: Calcium in the blood is kept in a narrow range by hormones, vitamin D and the kidneys.
+  - slug: calcium_ionized
+    name: Ionised calcium
+    system: vitamins
+    loinc: ["1994-3"]
+    aliases: [ionised calcium, ionized calcium, calcium ionized, calcium ionised, i-calcium, ica]
+    unit: mmol/L
+    convert: {mg/dL: 0.2495}
+    about: The active part of the calcium in the blood.
+  - slug: magnesium
+    name: Magnesium
+    system: electrolytes
+    loinc: ["19123-9"]
+    aliases: [magnesium, serum magnesium, mg]
+    unit: mg/dL
+    convert: {mmol/L: 2.431}
+    range: {low: 1.7, high: 2.2}
+    about: Magnesium is needed for muscles and nerves; some medicines lower it.
+  - slug: phosphorus
+    name: Phosphorus
+    system: electrolytes
+    loinc: ["2777-1"]
+    aliases: [phosphorus, phosphate, inorganic phosphorus, serum phosphorus]
+    unit: mg/dL
+    convert: {mmol/L: 3.097}
+    range: {low: 2.5, high: 4.5}
+    about: Phosphorus works with calcium in bones and is cleared by the kidneys.
+
+  # ------------------------------------------------------------ electrolytes
+  - slug: sodium
+    name: Sodium
+    system: electrolytes
+    loinc: ["2951-2"]
+    aliases: [sodium, na, serum sodium, s. sodium, "sodium (na+)"]
+    unit: mmol/L
+    convert: {mEq/L: 1}
+    range: {low: 135, high: 145}
+    critical: {low: 120, high: 160}
+    about: Sodium controls the body's water balance. Some medicines, heavy sweating and drinking very large amounts of water can change it.
+  - slug: potassium
+    name: Potassium
+    system: electrolytes
+    loinc: ["2823-3"]
+    aliases: [potassium, k, serum potassium, s. potassium, "potassium (k+)"]
+    unit: mmol/L
+    convert: {mEq/L: 1}
+    range: {low: 3.5, high: 5.1}
+    critical: {low: 2.8, high: 6.0}
+    about: Potassium matters for heart rhythm and muscles. Blood pressure medicines and the kidneys affect it; a delayed sample can read falsely high.
+  - slug: chloride
+    name: Chloride
+    system: electrolytes
+    loinc: ["2075-0"]
+    aliases: [chloride, cl, serum chloride, "chloride (cl-)"]
+    unit: mmol/L
+    convert: {mEq/L: 1}
+    range: {low: 98, high: 107}
+    about: Chloride moves with sodium and helps keep the blood's acid balance.
+  - slug: bicarbonate
+    name: Bicarbonate
+    system: electrolytes
+    loinc: ["1963-8", "2028-9"]
+    aliases: [bicarbonate, co2, total co2, hco3, carbon dioxide, carbon dioxide total, co2 total]
+    unit: mmol/L
+    convert: {mEq/L: 1}
+    range: {low: 22, high: 29}
+    about: Bicarbonate reflects the blood's acid balance, regulated by the lungs and kidneys.
+
+  - slug: anion_gap
+    name: Anion gap
+    system: electrolytes
+    loinc: ["33037-3", "10466-1", "41276-7", "1863-0"]
+    aliases: [anion gap, aniongap, anion gap calculated]
+    unit: mmol/L
+    about: A calculation from the sodium, chloride and bicarbonate results that helps show whether the body's acid balance is off.
+  # ------------------------------------------------------------ inflammation
+  - slug: crp
+    name: C-reactive protein
+    common: CRP
+    system: inflammation
+    loinc: ["1988-5"]
+    aliases: [crp, c-reactive protein, c reactive protein, crp quantitative]
+    unit: mg/L
+    convert: {mg/dL: 10}
+    range: {high: 10}
+    about: CRP rises quickly with infection or inflammation and falls as it settles.
+  - slug: hscrp
+    name: hs-CRP
+    system: inflammation
+    loinc: ["30522-7"]
+    aliases: [hs-crp, hscrp, high sensitivity crp, hs crp, "c-reactive protein, high sensitivity"]
+    unit: mg/L
+    convert: {mg/dL: 10}
+    range: {high: 1.0}
+    border: {high: 3.0}
+    about: High-sensitivity CRP measures low levels of inflammation and is sometimes used in heart risk discussions.
+  - slug: homocysteine
+    name: Homocysteine
+    system: inflammation
+    loinc: ["13965-9"]
+    aliases: [homocysteine, serum homocysteine]
+    unit: µmol/L
+    convert: {umol/L: 1, μmol/L: 1}
+    range: {low: 5, high: 15}
+    about: Homocysteine can rise when B12 or folate is low.
+
+  # ------------------------------------------------------------ hormones and other
+  - slug: psa
+    name: PSA
+    system: hormones
+    loinc: ["2857-1"]
+    aliases: [psa, prostate specific antigen, total psa, psa total]
+    unit: ng/mL
+    convert: {µg/L: 1, ug/L: 1}
+    range: {high: 4.0}
+    about: PSA is a protein made by the prostate. It can rise for many reasons besides cancer, so trends and context matter.
+  - slug: testosterone
+    name: Testosterone, total
+    system: hormones
+    loinc: ["2986-8"]
+    aliases: [testosterone, total testosterone, serum testosterone, testosterone total]
+    unit: ng/dL
+    convert: {nmol/L: 28.84}
+    range: {low: 264, high: 916}
+    range_female: {low: 15, high: 70}
+    about: Total testosterone varies through the day and is usually measured in the morning.
+  - slug: cortisol
+    name: Cortisol
+    system: hormones
+    loinc: ["2143-6"]
+    aliases: [cortisol, serum cortisol, morning cortisol, cortisol am]
+    unit: µg/dL
+    convert: {nmol/L: 0.03625}
+    range: {low: 6.2, high: 19.4}
+    about: Cortisol follows a daily rhythm and is highest in the morning; the time of the test matters.
+  # ------------------------------------------------------------ urine
+  - slug: urine_sg
+    name: Urine specific gravity
+    system: urine
+    loinc: ["5811-5", "2965-2"]
+    aliases: [urine specific gravity, specific gravity urine, specific gravity, sp gravity, sp gr, spec grav, urine sp gr, specific gravity ua]
+    unit: ""
+    about: How concentrated the urine is, which depends a lot on how much someone has been drinking.
+  - slug: urine_ph
+    name: Urine pH
+    system: urine
+    loinc: ["5803-2", "2756-5"]
+    aliases: [urine ph, ph urine, ph ua, ua ph, ph of urine]
+    unit: ""
+    about: How acidic or alkaline the urine is.
+  - slug: urine_rbc
+    name: Red blood cells in urine
+    system: urine
+    loinc: ["13945-1"]
+    aliases: [urine rbc, rbc urine, rbc ua, ua rbc, red blood cells urine, urine red blood cells, rbc/hpf, red cells urine, rbc urine microscopic]
+    unit: /HPF
+    about: The number of red blood cells seen under the microscope in a urine sample.
+  - slug: urine_wbc
+    name: White blood cells in urine
+    system: urine
+    loinc: ["5821-4"]
+    aliases: [urine wbc, wbc urine, wbc ua, ua wbc, white blood cells urine, urine white blood cells, wbc/hpf, white cells urine, wbc urine microscopic, pus cells, urine pus cells, pus cells urine]
+    unit: /HPF
+    about: The number of white blood cells seen under the microscope in a urine sample.
+  - slug: urine_albumin
+    name: Urine albumin
+    common: microalbumin
+    system: urine
+    loinc: ["14957-5", "1754-1"]
+    aliases: [microalbumin, urine microalbumin, micro albumin, urine albumin, albumin urine]
+    unit: mg/L
+    convert: {mg/dL: 10, µg/mL: 1}
+    about: The amount of albumin, a blood protein, passing into the urine.
+  - slug: urine_creatinine
+    name: Urine creatinine
+    system: urine
+    loinc: ["2161-8"]
+    aliases: [urine creatinine, creatinine urine, creatinine random urine, spot urine creatinine]
+    unit: mg/dL
+    convert: {mmol/L: 11.312}
+    about: Used alongside other urine results to allow for how concentrated the urine is.
+  - slug: h_pylori_igg
+    name: H. pylori antibody (IgG)
+    system: other
+    loinc: ["109970-4", "7902-0", "5176-3"]
+    aliases: [helicobacter pylori igg ab, helicobacter pylori igg, helicobacter pylori igg antibody, h pylori igg, h. pylori igg, h. pylori igg ab, h pylori igg ab]
+    unit: ""
+    about: A blood test for antibodies to H. pylori, a stomach bacterium. Antibodies can stay after an infection has gone.

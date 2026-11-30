@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TabberHealth · Today on a phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Inter:wght@400..700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#4F46E5}a:hover{color:#4338CA}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: {{ground}}; color: #0F1115; font-family: Geist, Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.45; display: flex; flex-direction: column; overflow: hidden">
+
+<div style="flex: 1; overflow-y: auto; padding: 20px 16px 16px; display: flex; flex-direction: column; gap: 16px">
+<header style="display: flex; justify-content: space-between; align-items: center">
+<div style="display: flex; gap: 6px">
+<button type="button" aria-pressed="true" style="display: flex; align-items: center; gap: 6px; padding: 4px 12px 4px 4px; min-height: 44px; border-radius: 999px; border: 2px solid #4F46E5; background: #FFFFFF; font: inherit; font-weight: 600"><span style="width: 32px; height: 32px; border-radius: 50%; background: #4F46E5; color: #fff; display: grid; place-items: center; font-size: 13px">R</span>Alex</button>
+<button type="button" aria-label="Switch to Jamie" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #6E4A86; color: #fff; font: inherit; font-weight: 600">M</button>
+<button type="button" aria-label="Switch to Pat" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #8A5D0E; color: #fff; font: inherit; font-weight: 600">A</button>
+</div>
+<button type="button" aria-label="Search" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #DADDE5; background: #FFFFFF; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="#0F1115" stroke-width="1.6"></circle><path d="M11 11 L14 14" stroke="#0F1115" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+</header>
+
+<h1 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 32px; line-height: 1.1">Good evening, Alex</h1>
+
+<a href="Review.dc.html" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #0F1115; color: #FFFFFF; border-radius: 16px; padding: 14px 16px; text-decoration: none">
+<span><strong style="display: block">2 reports to review</strong><span style="font-size: 14px; color: #C9CDD6">34 values · Apollo, 28 Oct</span></span>
+<span style="font-weight: 600">Review →</span>
+</a>
+
+<section style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 22px">What changed</h2>
+<a href="Marker.dc.html" style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 14px; text-decoration: none; color: #0F1115; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between"><strong>LDL cholesterol</strong><span style="font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #E7F6EF; color: #0F7A52">● In range</span></div>
+<div style="font-variant-numeric: tabular-nums"><span style="font-size: 26px; font-weight: 600">88</span> <span style="color: #5B6170; font-size: 14px">mg/dL · was 101</span></div>
+<svg viewBox="0 0 320 40" width="100%" height="40" aria-hidden="true"><rect x="0" y="20" width="320" height="20" fill="#E7F6EF"></rect><path d="M4 12 L40 10 L76 4 L112 7 L148 25 L184 30 L220 33 L276 31 L316 36" fill="none" stroke="#3A4150" stroke-width="1.5"></path><circle cx="316" cy="36" r="3.5" fill="#0F7A52"></circle></svg>
+<span style="font-size: 14px; color: #3A4150">In the lab range for the first time since 2021.</span>
+</a>
+<a href="Labs.dc.html" style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 14px; text-decoration: none; color: #0F1115; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between"><strong>HbA1c</strong><span style="font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #F6EAD2; color: #7A4E00">◆ Borderline</span></div>
+<div style="font-variant-numeric: tabular-nums"><span style="font-size: 26px; font-weight: 600">5.9</span> <span style="color: #5B6170; font-size: 14px">% · was 5.7</span></div>
+<span style="font-size: 14px; color: #3A4150">Third rise in a row. On your list for Dr Demo.</span>
+</a>
+</section>
+
+<a href="VisitPrep.dc.html" style="display: flex; justify-content: space-between; align-items: center; background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 14px 16px; text-decoration: none; color: #0F1115">
+<span><strong style="display: block">Dr Demo · Thursday 10:30</strong><span style="font-size: 14px; color: #5B6170">3 questions ready</span></span>
+<span style="font-weight: 600; color: #4F46E5">Prepare</span>
+</a>
+</div>
+
+<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center; background: #FFFFFF; border-top: 1px solid #E6E8EE; padding: 6px 6px 18px">
+<a href="PhoneToday.dc.html" aria-current="page" style="display: grid; place-items: center; min-height: 48px; font-size: 12px; font-weight: 600; color: #4F46E5; text-decoration: none">Today</a>
+<a href="Labs.dc.html" style="display: grid; place-items: center; min-height: 48px; font-size: 12px; color: #3A4150; text-decoration: none">Labs</a>
+<a href="PhoneShare.dc.html" aria-label="Add" style="justify-self: center; width: 56px; height: 56px; border-radius: 18px; background: #4F46E5; color: #fff; display: grid; place-items: center; font-size: 28px; text-decoration: none; margin-top: -18px; box-shadow: 0 4px 12px rgba(79,70,229,0.35)">＋</a>
+<a href="Ask.dc.html" style="display: grid; place-items: center; min-height: 48px; font-size: 12px; color: #3A4150; text-decoration: none">Ask</a>
+<a href="PhoneSimple.dc.html" style="display: grid; place-items: center; min-height: 48px; font-size: 12px; color: #3A4150; text-decoration: none">More</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ground":{"editor":"color","default":"#F7F8FA","options":["#F7F8FA","#FFFFFF","#F3F5FA","#F5F5F4"],"section":"Look"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return { ground: this.props.ground ?? '#F7F8FA' }; }
+}
+</script>
+</body>
+</html>

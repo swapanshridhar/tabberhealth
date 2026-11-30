@@ -1,0 +1,13 @@
+2026-11-05 20:16:55 == gemma4:12b (photos: 1)
+  reports: 1070 s
+2026-11-05 20:34:56 == gemma4:26b-a4b-it-qat (photos: 1)
+  reports: 569 s
+    2026-11-05 21:05:23 == qwen3.5:9b (photos: 1)
+  reports: 1006 s
+ 2026-11-05 21:29:36 == gemma3:12b (photos: 1)
+  reports: 1039 s
+2026-11-05 21:47:04 == qwen3.5:27b (photos: 1)
+  reports: 2822 s
+     2026-11-05 23:02:46 done
+AI settings restored
+2026-11-05 23:02:47 models on this Mac are as before

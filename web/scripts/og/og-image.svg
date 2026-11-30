@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- The link preview (web/public/og-image.png): rsvg-convert -w 1200 -h 630 og-image.svg -o ../../public/og-image.png -->
+  <rect width="1200" height="630" fill="#F7F5FC"/>
+  <rect x="0" y="590" width="1200" height="40" fill="#6D3FC4"/>
+  <g transform="translate(110 175) scale(10)">
+    <rect width="28" height="28" rx="7" fill="#6D3FC4"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 6h7M9.5 6v9M16 6v9M23 6v9M16 10.5h7" stroke-width="2.1"/>
+      <path d="M4.5 20.5h6.2l1.6-2.6 2.2 4.6 1.6-2h7.4" stroke-width="1.9"/>
+    </g>
+  </g>
+  <text x="460" y="300" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#1F1640">TabberHealth</text>
+  <text x="462" y="372" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" fill="#4A4166">Your family’s health record,</text>
+  <text x="462" y="422" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" fill="#4A4166">on your own server.</text>
+</svg>

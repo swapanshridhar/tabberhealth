@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TabberHealth · Visit prep</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Inter:wght@400..700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#4F46E5}a:hover{color:#4338CA}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: {{ground}}; color: #0F1115; font-family: Geist, Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.5; display: flex; flex-wrap: wrap">
+
+<nav aria-label="Main" style="flex: 1 1 220px; max-width: 100%; box-sizing: border-box; padding: 24px 18px; border-right: 1px solid #E6E8EE; background: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#4F46E5"></rect><path d="M7 17 L11 17 L13 11 L16 21 L18 15 L21 15" fill="none" stroke="#F7F8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-family: Geist, Inter, system-ui, sans-serif; font-size: 24px; font-weight: 600">TabberHealth</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Main.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Today</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Timeline</a>
+<a href="Labs.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Labs</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Medicines</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Body</a>
+<a href="VisitPrep.dc.html" aria-current="page" style="padding: 10px 12px; border-radius: 10px; background: #FFFFFF; color: #0F1115; font-weight: 600; text-decoration: none; box-shadow: inset 0 0 0 1px #E0E3FF">Visits</a>
+<a href="Review.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Records</a>
+<a href="Ask.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Ask</a>
+</div>
+</nav>
+
+<main id="main" style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 24px clamp(16px, 3vw, 36px) 120px; display: flex; flex-direction: column; gap: 16px; align-items: center">
+
+<div style="width: 100%; max-width: 860px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center">
+<div>
+<a href="Main.dc.html" style="font-size: 14px; text-decoration: none">← Today</a>
+<p style="margin: 2px 0 0; color: #5B6170; font-size: 14px">Built from everything since your last visit with Dr Demo. Edit anything; it prints on one page.</p>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #DADDE5; background: #FFFFFF; font: inherit; font-weight: 600; cursor: pointer">Save PDF</button>
+<button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 12px; border: 0; background: #4F46E5; color: #fff; font: inherit; font-weight: 600; cursor: pointer">Print</button>
+</div>
+</div>
+
+<article aria-label="Visit preparation sheet" style="width: 100%; max-width: 860px; box-sizing: border-box; background: #FFFFFF; border-radius: 6px; box-shadow: 0 1px 2px rgba(31,35,40,0.10), 0 8px 24px rgba(31,35,40,0.06); padding: clamp(20px, 4vw, 48px); display: flex; flex-direction: column; gap: 22px">
+
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-bottom: 2px solid #0F1115; padding-bottom: 14px">
+<div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #5B6170">Visit preparation</div>
+<h1 style="margin: 2px 0 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 32px; line-height: 1.15">Alex Example</h1>
+<div style="color: #3A4150">Born 14 Feb 1981 · blood group B+</div>
+</div>
+<div style="text-align: right">
+<div style="font-weight: 600">Dr Morgan Demo · Cardiology</div>
+<div style="color: #3A4150">Thursday 6 November 2026, 10:30</div>
+<div style="color: #5B6170; font-size: 14px">Last visit 8 April 2026</div>
+</div>
+</header>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 20px">Questions</h2>
+<sc-for list="{{questions}}" as="q" hint-placeholder-count="3">
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid #EEF0F4">
+<input type="checkbox" checked="{{q.done}}" onChange="{{q.toggle}}" style="width: 18px; height: 18px; margin-top: 3px; accent-color: #4F46E5">
+<span><span style="font-weight: 600; text-decoration: {{q.strike}}">{{q.text}}</span><span style="display: block; font-size: 13px; color: #5B6170">{{q.from}}</span></span>
+</label>
+</sc-for>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<label for="newq" style="position: absolute; left: -9999px">New question</label>
+<input id="newq" type="text" value="{{draft}}" onChange="{{typeDraft}}" placeholder="Add a question…" style="flex: 1 1 260px; min-height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid #DADDE5; font: inherit">
+<button type="button" onClick="{{addDraft}}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #4F46E5; background: #FFFFFF; color: #4F46E5; font: inherit; font-weight: 600; cursor: pointer">Add</button>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 20px">Results since the last visit</h2>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 520px">
+<thead><tr style="text-align: left; font-size: 13px; color: #5B6170"><th style="padding: 6px 8px 6px 0; font-weight: 600">Test</th><th style="padding: 6px 8px; font-weight: 600">8 Apr</th><th style="padding: 6px 8px; font-weight: 600">28 Oct</th><th style="padding: 6px 8px; font-weight: 600">Range</th><th style="padding: 6px 0 6px 8px; font-weight: 600">Trend</th></tr></thead>
+<tbody>
+<sc-for list="{{results}}" as="r" hint-placeholder-count="5">
+<tr style="border-top: 1px solid #EEF0F4"><td style="padding: 8px 8px 8px 0; font-weight: 600">{{r.name}}</td><td style="padding: 8px">{{r.a}}</td><td style="padding: 8px; font-weight: 600">{{r.b}}</td><td style="padding: 8px; color: #5B6170">{{r.range}}</td><td style="padding: 8px 0 8px 8px">{{r.trend}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px">
+<section style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 20px">Current medicines</h2>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Atorvastatin 10 mg</strong> · night · since Oct 2023</div>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Vitamin D3 2000 IU</strong> · morning · <span style="background: #F6EAD2; padding: 0 6px; border-radius: 4px">new, Mar 2026</span></div>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Omega-3 1 g</strong> · with dinner · since Jan 2025</div>
+<div style="font-size: 13px; color: #5B6170">Reminders show every dose taken since April except 3 missed atorvastatin doses.</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 20px">From the journal</h2>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Night leg cramps</strong> · 4 times, 14 Sep – 20 Oct</div>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Weight</strong> 81.4 → 83.0 kg since April</div>
+<div style="border-bottom: 1px solid #EEF0F4; padding: 6px 0"><strong>Home BP</strong> average 128/82 · 21 readings</div>
+</section>
+</div>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; background: #F5F6F9; border-radius: 8px; padding: 12px 14px; font-size: 14px">
+<div><strong>Allergies</strong><div>Penicillin (rash, 2009)</div></div>
+<div><strong>Conditions</strong><div>High cholesterol (2021)</div></div>
+<div><strong>Family history</strong><div>Father: heart attack at 58 · type 2 diabetes</div></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 20px">Notes from the visit</h2>
+<div style="height: 26px; border-bottom: 1px solid #DADDE5"></div>
+<div style="height: 26px; border-bottom: 1px solid #DADDE5"></div>
+<div style="height: 26px; border-bottom: 1px solid #DADDE5"></div>
+<div style="font-size: 13px; color: #5B6170">After the visit: add follow-ups (retests, new prescriptions) and they become reminders.</div>
+</section>
+
+<footer style="font-size: 12px; color: #5B6170; border-top: 1px solid #EEF0F4; padding-top: 10px">Prepared by Alex with TabberHealth on 3 Nov 2026 from confirmed results. For discussion with your doctor; not a diagnosis.</footer>
+</article>
+</main>
+<div style="position: fixed; left: 0; right: 0; bottom: 20px; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; z-index: 5">
+<a href="Ask.dc.html" style="pointer-events: auto; width: 100%; max-width: 680px; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 8px 0 16px; border-radius: 18px; background: rgba(255,255,255,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid #E0E3FF; box-shadow: 0 10px 30px rgba(16,24,40,0.12), 0 0 0 4px rgba(79,70,229,0.06); color: #5B6170; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C12.8 7.5 16.5 11.2 22 12 C16.5 12.8 12.8 16.5 12 22 C11.2 16.5 7.5 12.8 2 12 C7.5 11.2 11.2 7.5 12 2 Z" fill="#4F46E5"></path></svg>
+<span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #EEF0FF; color: #4338CA; white-space: nowrap">Visit with Dr Demo</span>
+<span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Ask, e.g. “what else should I raise?”</span>
+<kbd style="font-family: Geist, Inter, sans-serif; font-size: 12px; border: 1px solid #DADDE5; border-radius: 6px; padding: 1px 6px; color: #5B6170; background: #FFFFFF">⌘J</kbd>
+<span style="display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #4F46E5; color: #FFFFFF; font-weight: 700">↑</span>
+</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ground":{"editor":"color","default":"#F7F8FA","options":["#F7F8FA","#FFFFFF","#F3F5FA","#F5F5F4"],"section":"Look"},"$preview":{"width":1440,"height":1260}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      done: {},
+      draft: '',
+      extra: [],
+      base: [
+        { text: 'HbA1c has risen three times in a row (now 5.9%). Recheck, or test something else?', from: 'From Ask, 3 Nov · HbA1c 5.4 → 5.9 since 2022' },
+        { text: 'Night leg cramps since mid-September: could they be from atorvastatin?', from: 'From the journal · 4 entries' },
+        { text: 'LDL is 88. Is your target still under 70, and does that mean a dose change?', from: 'From LDL · you set the target on 8 Apr' }
+      ]
+    };
+  }
+  renderVals() {
+    var self = this, s = this.state;
+    var all = s.base.concat(s.extra);
+    var questions = all.map(function (q, i) {
+      var d = !!s.done[i];
+      return Object.assign({}, q, { done: d, strike: d ? 'line-through' : 'none', toggle: function () { var n = Object.assign({}, self.state.done); n[i] = !d; self.setState({ done: n }); } });
+    });
+    return { ground: this.props.ground ?? '#F7F8FA', 
+      questions: questions,
+      draft: s.draft,
+      typeDraft: function (e) { self.setState({ draft: e && e.target ? e.target.value : '' }); },
+      addDraft: function () { var t = (self.state.draft || '').trim(); if (!t) return; self.setState({ extra: self.state.extra.concat([{ text: t, from: 'Added just now' }]), draft: '' }); },
+      results: [
+        { name: 'LDL cholesterol', a: '101', b: '88 mg/dL', range: 'under 100', trend: '↓ now in range' },
+        { name: 'HbA1c', a: '5.7', b: '5.9 %', range: '4.0 – 5.6', trend: '↑ third rise in a row' },
+        { name: 'Glucose, fasting', a: '99', b: '101 mg/dL', range: '70 – 99', trend: '↑ slightly above' },
+        { name: 'Vitamin D (25-OH)', a: '27', b: '34 ng/mL', range: '30 – 100', trend: '↑ in range since D3' },
+        { name: 'Triglycerides', a: '151', b: '142 mg/dL', range: 'under 150', trend: '↓ in range' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TabberHealth · Ask</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Inter:wght@400..700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#4F46E5}a:hover{color:#4338CA}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: {{ground}}; color: #0F1115; font-family: Geist, Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.55; display: flex; flex-wrap: wrap">
+
+<nav aria-label="Main" style="flex: 1 1 220px; max-width: 100%; box-sizing: border-box; padding: 24px 18px; border-right: 1px solid #E6E8EE; background: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="#4F46E5"></rect><path d="M7 17 L11 17 L13 11 L16 21 L18 15 L21 15" fill="none" stroke="#F7F8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-family: Geist, Inter, system-ui, sans-serif; font-size: 24px; font-weight: 600">TabberHealth</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Main.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Today</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Timeline</a>
+<a href="Labs.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Labs</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Medicines</a>
+<a href="#main" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Body</a>
+<a href="VisitPrep.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Visits</a>
+<a href="Review.dc.html" style="padding: 10px 12px; border-radius: 10px; color: #3A4150; text-decoration: none">Records</a>
+<a href="Ask.dc.html" aria-current="page" style="padding: 10px 12px; border-radius: 10px; background: #FFFFFF; color: #0F1115; font-weight: 600; text-decoration: none; box-shadow: inset 0 0 0 1px #E0E3FF">Ask</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5B6170; padding: 0 12px">Recent</span>
+<a href="#main" style="padding: 8px 12px; border-radius: 10px; background: #ECEEF3; color: #0F1115; text-decoration: none; font-size: 14px">LDL since the statin</a>
+<a href="#main" style="padding: 8px 12px; border-radius: 10px; color: #3A4150; text-decoration: none; font-size: 14px">Vitamin D dose</a>
+<a href="#main" style="padding: 8px 12px; border-radius: 10px; color: #3A4150; text-decoration: none; font-size: 14px">Mom's thyroid, 2 years</a>
+</div>
+</nav>
+
+<main id="main" style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 24px clamp(16px, 3vw, 36px) 32px; display: flex; flex-direction: column; gap: 18px; align-items: center">
+<div style="width: 100%; max-width: 820px; display: flex; flex-direction: column; gap: 20px">
+
+<header style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h1 style="margin: 0; font-family: Geist, Inter, system-ui, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 32px">LDL since the statin</h1>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; padding: 4px 12px 4px 4px; border-radius: 999px; background: #EEF0FF; color: #4338CA"><span style="width: 24px; height: 24px; border-radius: 50%; background: #4F46E5; color: #fff; display: grid; place-items: center; font-size: 12px">R</span>Asking about Alex</span>
+</header>
+
+<div style="align-self: flex-end; max-width: 80%; background: #0F1115; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 12px 16px">How has my LDL moved since I started atorvastatin?</div>
+
+<article style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 18px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0">Your LDL has come down a lot since atorvastatin 10 mg started on 15 October 2023. The four results before averaged <strong>164 mg/dL</strong>; the five since average <strong>101 mg/dL</strong>, about <strong>38% lower</strong>. The latest is <strong>88 mg/dL</strong>, the first result inside the lab's range (under 100) since you started testing in 2021.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<a href="Marker.dc.html" style="display: inline-flex; gap: 6px; align-items: center; font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid #BFE6D4; background: #EEF9F3; color: #0F7A52; text-decoration: none; font-variant-numeric: tabular-nums">LDL 166 · 2 Apr 2023 · Apollo</a>
+<a href="Marker.dc.html" style="display: inline-flex; gap: 6px; align-items: center; font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid #BFE6D4; background: #EEF9F3; color: #0F7A52; text-decoration: none; font-variant-numeric: tabular-nums">LDL 118 · 18 Jan 2024 · Apollo</a>
+<a href="Review.dc.html" style="display: inline-flex; gap: 6px; align-items: center; font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid #BFE6D4; background: #EEF9F3; color: #0F7A52; text-decoration: none; font-variant-numeric: tabular-nums">LDL 88 · 28 Oct 2026 · Apollo</a>
+<a href="#main" style="display: inline-flex; gap: 6px; align-items: center; font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid #DADDE5; background: #F5F6F9; color: #3A4150; text-decoration: none">Atorvastatin 10 mg · since 15 Oct 2023</a>
+</div>
+<figure style="margin: 0; border: 1px solid #EEF0F4; border-radius: 12px; padding: 10px 12px">
+<svg viewBox="0 0 640 150" width="100%" role="img" aria-label="LDL results, high before October 2023 and lower after">
+<rect x="40" y="10" width="{{pinX0}}" height="116" fill="#F2F3F7"></rect>
+<rect x="40" y="{{bandY}}" width="590" height="{{bandH}}" fill="#E7F6EF"></rect>
+<line x1="{{pinX}}" x2="{{pinX}}" y1="10" y2="126" stroke="#6E4A86" stroke-width="1.5"></line>
+<text x="{{pinTx}}" y="22" font-size="11" fill="#6E4A86" font-family="Geist, Inter, sans-serif" font-weight="600">statin</text>
+<path d="{{path}}" fill="none" stroke="#0F1115" stroke-width="1.5"></path>
+<sc-for list="{{pts}}" as="p" hint-placeholder-count="9"><circle cx="{{p.x}}" cy="{{p.y}}" r="4" fill="{{p.fill}}" stroke="{{p.stroke}}" stroke-width="1.8"></circle></sc-for>
+<line x1="40" x2="{{pinX}}" y1="{{avgBefore}}" y2="{{avgBefore}}" stroke="#8A3A12" stroke-dasharray="4 4"></line>
+<line x1="{{pinX}}" x2="630" y1="{{avgAfter}}" y2="{{avgAfter}}" stroke="#0F7A52" stroke-dasharray="4 4"></line>
+<text x="44" y="144" font-size="11" fill="#5B6170" font-family="Geist, Inter, sans-serif">2021</text>
+<text x="600" y="144" font-size="11" fill="#5B6170" font-family="Geist, Inter, sans-serif">2026</text>
+</svg>
+<figcaption style="font-size: 12px; color: #5B6170">Drawn by TabberHealth from your confirmed results; dashed lines are the before and after averages.</figcaption>
+</figure>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between">
+<button type="button" onClick="{{toggleHow}}" aria-expanded="{{howExpanded}}" style="min-height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid #DADDE5; background: #FFFFFF; font: inherit; font-size: 13px; cursor: pointer">{{howLabel}}</button>
+<span style="font-size: 13px; color: #0F7A52; font-weight: 600">✓ All 6 numbers match your records</span>
+</div>
+<sc-if value="{{how}}" hint-placeholder-val="{{ false }}">
+<ol style="margin: 0; padding-left: 20px; font-size: 14px; color: #3A4150; display: flex; flex-direction: column; gap: 4px">
+<li>Looked up medicines for Alex active on any date: <code>medications_active</code> → atorvastatin from 2023-10-15</li>
+<li>Looked up LDL, 2021–2026: <code>lab_series(ldl)</code> → 9 confirmed results</li>
+<li>Compared the averages before and after 2023-10-15: <code>calculate(compare_periods)</code></li>
+<li>Checked every number in the answer against those results</li>
+</ol>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{pin}}" style="min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #DADDE5; background: #FFFFFF; font: inherit; font-size: 14px; cursor: pointer">{{pinLabel}}</button>
+<button type="button" style="min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #DADDE5; background: #FFFFFF; font: inherit; font-size: 14px; cursor: pointer">Save to journal</button>
+<button type="button" style="min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #DADDE5; background: #FFFFFF; font: inherit; font-size: 14px; cursor: pointer">Copy</button>
+</div>
+</article>
+
+<div style="align-self: flex-end; max-width: 80%; background: #0F1115; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 12px 16px">And my HbA1c? Should I be worried?</div>
+
+<article style="background: #FFFFFF; border: 1px solid #E6E8EE; border-radius: 18px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">It has risen slowly: <strong>5.4%</strong> in August 2022, <strong>5.7%</strong> in April, <strong>5.9%</strong> now. That is above the lab's range (4.0–5.6) but below <strong>6.5%</strong><sup style="font-size: 11px; color: #5B6170"> ⓘ guideline</sup>, the level commonly used to diagnose diabetes. Your fasting glucose has crept up the same way (92 → 101 mg/dL).</p>
+<p style="margin: 0"><strong>Things your doctor may consider</strong>, each with what would settle it:</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px">
+<li>Early insulin resistance, often linked to weight and activity: a repeat HbA1c in 3 months, or a fasting insulin test.</li>
+<li>A known side effect of statins, which can nudge blood sugar up slightly: worth asking whether it matters at your dose.</li>
+<li>Normal variation between tests and labs: the next result will show whether the trend holds.</li>
+</ul>
+<p style="margin: 0; font-size: 14px; color: #3A4150">I can't tell you whether this needs treatment; Dr Demo can, and you see her on Thursday.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{addQ}}" style="min-height: 40px; padding: 0 14px; border-radius: 10px; border: 0; background: {{qBg}}; color: {{qFg}}; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">{{qLabel}}</button>
+<a href="Labs.dc.html" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #DADDE5; text-decoration: none; color: #0F1115; font-size: 14px">See HbA1c and glucose together</a>
+</div>
+<span style="font-size: 12px; color: #5B6170">ⓘ guideline = general medical knowledge, not from your records · ✓ 5 numbers match your records</span>
+</article>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #DADDE5; background: #F5F6F9; font: inherit; font-size: 14px; cursor: pointer">What should I ask Dr Demo on Thursday?</button>
+<button type="button" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #DADDE5; background: #F5F6F9; font: inherit; font-size: 14px; cursor: pointer">Has my weight changed with HbA1c?</button>
+</div>
+
+<form style="display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #DADDE5; border-radius: 18px; padding: 12px 14px">
+<label for="q" style="position: absolute; left: -9999px">Ask about Alex's records</label>
+<textarea id="q" rows="2" placeholder="Ask about Alex's records…" style="border: 0; font: inherit; resize: none; outline: none; background: transparent"></textarea>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap">
+<span style="font-size: 12px; color: #5B6170">qwen2.5:7b · runs on your server · chats are kept for Alex only</span>
+<div style="display: flex; gap: 8px">
+<button type="button" aria-label="Speak your question" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #DADDE5; background: #FFFFFF; cursor: pointer; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="6" y="2" width="6" height="9" rx="3" fill="none" stroke="#0F1115" stroke-width="1.6"></rect><path d="M3.5 9 A5.5 5.5 0 0 0 14.5 9 M9 14.5 L9 16.5" fill="none" stroke="#0F1115" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+<button type="button" style="height: 44px; padding: 0 18px; border-radius: 12px; border: 0; background: #4F46E5; color: #fff; font: inherit; font-weight: 600; cursor: pointer">Ask</button>
+</div>
+</div>
+</form>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ground":{"editor":"color","default":"#FFFFFF","options":["#F7F8FA","#FFFFFF","#F3F5FA","#F5F5F4"],"section":"Look"},"$preview":{"width":1440,"height":1160}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { how: false, q: false, pinned: false };
+  }
+  renderVals() {
+    var self = this, s = this.state;
+    var data = [['2021-03-10', 158], ['2021-11-20', 162], ['2022-08-14', 171], ['2023-04-02', 166], ['2024-01-18', 118], ['2024-07-22', 104], ['2025-03-30', 96], ['2026-04-08', 101], ['2026-10-28', 88]];
+    var t0 = Date.parse('2021-01-01'), t1 = Date.parse('2026-12-31');
+    var X = function (t) { return 40 + (t - t0) / (t1 - t0) * 590; };
+    var Y = function (v) { return 126 - (v - 60) / (190 - 60) * 112; };
+    var pts = data.map(function (d) { var hi = d[1] >= 100; return { x: X(Date.parse(d[0])).toFixed(1), y: Y(d[1]).toFixed(1), fill: hi ? '#B4441A' : '#FFFFFF', stroke: hi ? '#B4441A' : '#0F7A52' }; });
+    var pin = X(Date.parse('2023-10-15'));
+    return { ground: this.props.ground ?? '#FFFFFF', 
+      pts: pts,
+      path: data.map(function (d, i) { return (i ? 'L' : 'M') + X(Date.parse(d[0])).toFixed(1) + ' ' + Y(d[1]).toFixed(1); }).join(' '),
+      pinX: pin.toFixed(1), pinX0: (pin - 40).toFixed(1), pinTx: (pin + 5).toFixed(1),
+      bandY: Y(100).toFixed(1), bandH: (126 - Y(100)).toFixed(1),
+      avgBefore: Y(164.25).toFixed(1), avgAfter: Y(101.4).toFixed(1),
+      how: s.how, howExpanded: s.how ? 'true' : 'false', howLabel: s.how ? 'Hide how I got this' : 'How I got this (3 lookups)',
+      toggleHow: function () { self.setState({ how: !self.state.how }); },
+      addQ: function () { self.setState({ q: true }); },
+      qLabel: s.q ? '✓ Added to questions for Dr Demo' : 'Add to visit questions',
+      qBg: s.q ? '#E7F6EF' : '#4F46E5', qFg: s.q ? '#0F7A52' : '#FFFFFF',
+      pin: function () { self.setState({ pinned: true }); },
+      pinLabel: s.pinned ? '✓ Pinned to Today' : 'Pin to Today'
+    };
+  }
+}
+</script>
+</body>
+</html>

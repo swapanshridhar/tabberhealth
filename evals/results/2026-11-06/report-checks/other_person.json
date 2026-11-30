@@ -1,0 +1,637 @@
+{
+"other-1": {
+"seconds": 16.9,
+"method": "text",
+"status": "review",
+"report_date": "2025-11-26",
+"date_other": null,
+"printed_name": "PRETEND, JAMIE",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "Cholesterol, Total",
+"value": 168.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Triglycerides",
+"value": 209.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 158.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Glucose, Fasting",
+"value": 122.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Creatinine",
+"value": 0.96,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Sodium",
+"value": 138.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Potassium",
+"value": 4.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "AST (SGOT)",
+"value": 23.0,
+"unit": "IU/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "WBC",
+"value": 9.9,
+"unit": "x10E3/uL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Platelets",
+"value": 235.0,
+"unit": "x10E3/uL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH",
+"value": 2.56,
+"unit": "uIU/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Ferritin",
+"value": 241.0,
+"unit": "ng/mL",
+"status": "pending",
+"flags": []
+}
+]
+},
+"other-2": {
+"seconds": 16.2,
+"method": "text",
+"status": "review",
+"report_date": "2023-07-13",
+"date_other": null,
+"printed_name": "Mrs. SAM EXAMPLE",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "Haemoglobin (Hb)",
+"value": 14.5,
+"unit": "g/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Total Leucocyte Count",
+"value": 4910.0,
+"unit": "/cumm",
+"status": "pending",
+"flags": [
+"converted",
+"not_in_text"
+]
+},
+{
+"test": "Platelet Count",
+"value": 2.27,
+"unit": "lakhs/cumm",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Fasting Blood Sugar",
+"value": 6.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Total Cholesterol",
+"value": 164.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Triglycerides",
+"value": 93.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 116.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "S. Creatinine",
+"value": 0.96,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "SGOT (AST)",
+"value": 29.0,
+"unit": "U/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH (3rd Gen)",
+"value": 2.34,
+"unit": "\u00b5IU/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin D 25-Hydroxy",
+"value": 10.3,
+"unit": "ng/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin B12",
+"value": 726.0,
+"unit": "pg/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "S. Ferritin",
+"value": 182.8,
+"unit": "ng/mL",
+"status": "pending",
+"flags": [
+"new_name"
+]
+}
+]
+},
+"other-3": {
+"seconds": 18.7,
+"method": "text",
+"status": "review",
+"report_date": "2026-05-08",
+"date_other": null,
+"printed_name": "Taylor PRETEND",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "LDL Cholesterol",
+"value": 4.87,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "HDL Cholesterol",
+"value": 1.8,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Triglycerides",
+"value": 2.19,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Fasting Glucose",
+"value": 5.7,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "HbA1c",
+"value": 40.0,
+"unit": "mmol/mol",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Creatinine",
+"value": 120.0,
+"unit": "umol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Sodium",
+"value": 142.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "ALT",
+"value": 39.0,
+"unit": "U/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Haemoglobin",
+"value": 144.0,
+"unit": "g/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "WBC",
+"value": 10.8,
+"unit": "x10^9/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Platelets",
+"value": 266.0,
+"unit": "x10^9/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH",
+"value": 4.09,
+"unit": "mU/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Ferritin",
+"value": 227.0,
+"unit": "ug/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin B12",
+"value": 261.0,
+"unit": "pmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+}
+]
+},
+"other-4": {
+"seconds": 13.3,
+"method": "text",
+"status": "review",
+"report_date": "2022-05-12",
+"date_other": null,
+"printed_name": "PLACEHOLDER, ROBIN",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "Cholesterol, Total",
+"value": 164.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "HDL Cholesterol",
+"value": 58.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Sodium",
+"value": 137.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "ALT (SGPT)",
+"value": 35.0,
+"unit": "IU/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Hemoglobin A1c",
+"value": 6.1,
+"unit": "%",
+"status": "pending",
+"flags": []
+},
+{
+"test": "WBC",
+"value": 5.8,
+"unit": "x10E3/uL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH",
+"value": 0.88,
+"unit": "uIU/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin D, 25-Hydroxy",
+"value": 14.2,
+"unit": "ng/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Ferritin",
+"value": 289.0,
+"unit": "ng/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin B12",
+"value": 808.0,
+"unit": "pg/mL",
+"status": "pending",
+"flags": []
+}
+]
+},
+"other-5": {
+"seconds": 12.4,
+"method": "text",
+"status": "review",
+"report_date": "2021-02-20",
+"date_other": null,
+"printed_name": "Mrs. SAM FICTION",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "Haemoglobin (Hb)",
+"value": 11.5,
+"unit": "g/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Fasting Blood Sugar",
+"value": 5.8,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Total Cholesterol",
+"value": 177.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Triglycerides",
+"value": 106.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "LDL Cholesterol",
+"value": 110.0,
+"unit": "mg/dL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "SGPT (ALT)",
+"value": 18.0,
+"unit": "U/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH (3rd Gen)",
+"value": 1.65,
+"unit": "\u00b5IU/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin B12",
+"value": 285.0,
+"unit": "pg/mL",
+"status": "pending",
+"flags": []
+},
+{
+"test": "S. Ferritin",
+"value": 51.7,
+"unit": "ng/mL",
+"status": "pending",
+"flags": [
+"new_name"
+]
+}
+]
+},
+"other-6": {
+"seconds": 18.6,
+"method": "text",
+"status": "review",
+"report_date": "2021-03-15",
+"date_other": null,
+"printed_name": "Morgan IMAGINARY",
+"person_check": "mismatch",
+"person_hint": {
+"reason": "name_differs",
+"suggest": []
+},
+"rows": [
+{
+"test": "Total Cholesterol",
+"value": 4.4,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "LDL Cholesterol",
+"value": 2.6,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Fasting Glucose",
+"value": 7.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "HbA1c",
+"value": 30.0,
+"unit": "mmol/mol",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "Sodium",
+"value": 138.0,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Potassium",
+"value": 4.2,
+"unit": "mmol/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "ALT",
+"value": 28.0,
+"unit": "U/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "AST",
+"value": 39.0,
+"unit": "U/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Haemoglobin",
+"value": 145.0,
+"unit": "g/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+},
+{
+"test": "WBC",
+"value": 8.6,
+"unit": "x10^9/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Platelets",
+"value": 193.0,
+"unit": "x10^9/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "TSH",
+"value": 1.95,
+"unit": "mU/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Ferritin",
+"value": 273.0,
+"unit": "ug/L",
+"status": "pending",
+"flags": []
+},
+{
+"test": "Vitamin B12",
+"value": 371.0,
+"unit": "pmol/L",
+"status": "pending",
+"flags": [
+"converted"
+]
+}
+]
+}
+}

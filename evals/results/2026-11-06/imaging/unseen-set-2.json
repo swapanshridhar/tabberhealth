@@ -1,0 +1,330 @@
+{
+ "reports": [
+  {
+   "id": "ca-ct-chest-vs-mri",
+   "text": "EXAMPLE REGIONAL HEALTH CENTRE  |  MEDICAL IMAGING (DEMO SITE)\nPatient: TESTPERSON, ALEX          DOB: 1961-07-19         MRN: DEMO-00417\nAccession #: ER-26-0031877         Requested by: Dr. Elaine Sample (Respirology)\nExamination: CT CHEST WITH IV CONTRAST\nExam date: 2026-03-12              Date reported: 2026-03-14\n\nCLINICAL HISTORY: Persistent cough for 4 months. Ex-smoker.\n\nTECHNIQUE: Helical CT from the thoracic inlet through the adrenal glands following\nadministration of 80 mL iodinated contrast. Multiplanar reformats reviewed.\n\nCOMPARISON: Compared with the MRI of the thoracic spine dated 2025-09-02 (lung apices\nonly). No prior CT available.\n\nFINDINGS:\nLungs and airways: A 9 mm spiculated nodule is seen in the left lower lobe, series 4\nimage 212. Mild centrilobular emphysema in the upper lobes.\nPleura: No pleural effusion.\nMediastinum: No enlarged mediastinal or hilar lymph nodes.\nHeart and vessels: Heart size is normal. No pericardial effusion.\nUpper abdomen: Visualized liver and adrenal glands are unremarkable.\nBones: No destructive osseous lesion.\n\nIMPRESSION:\n9 mm spiculated nodule in the left lower lobe, suspicious for primary lung malignancy.\nMild emphysema.\n\nRECOMMENDATION:\nRepeat CT chest in 3 months, or earlier PET-CT / tissue sampling per MDT discussion.\n\nElectronically signed: Dr. Placeholder Radiologist, FRCPC   2026-03-14 09:12\nThis report is confidential. If received in error please notify the sender.",
+   "want": {
+    "modality": "ct",
+    "date": "2026-03-12",
+    "body": "chest",
+    "ordered_by": "Sample",
+    "impression": [
+     "9 mm spiculated nodule in the left lower lobe, suspicious for primary lung malignancy.",
+     "Mild emphysema."
+    ],
+    "findings": [
+     "A 9 mm spiculated nodule is seen in the left lower lobe",
+     "No pleural effusion.",
+     "No enlarged mediastinal or hilar lymph nodes."
+    ],
+    "follow_up": [
+     "Repeat CT chest in 3 months"
+    ],
+    "due": "2026-06-12"
+   }
+  },
+  {
+   "id": "sg-mri-lspine-numbered",
+   "text": "SAMPLE GENERAL HOSPITAL, SINGAPORE\nDEPARTMENT OF DIAGNOSTIC RADIOLOGY\n\nName       : DEMO, Mei Ling (F)                    Date of birth : 14 Feb 1972\nPatient ID : SG-TEST-7731                          Acc. no.      : MR2026/055012\nRef. Dr    : Dr Wei Example (Orthopaedic Surgery)\nProcedure  : MRI LUMBOSACRAL SPINE (PLAIN)\nScan date  : 03 Apr 2026                           Report date   : 04 Apr 2026\n\nClinical info\nLow back pain with left leg weakness, 6 weeks.\n\nTechnique\nSagittal T1, T2, STIR; axial T2 L3-S1. No contrast given.\n\nFindings\nAlignment is normal. Vertebral body heights are preserved except as described below.\nL3: a 14 mm rounded marrow-replacing lesion, low on T1, high on STIR, within the left\n    side of the vertebral body. Cortex intact.\nL4/5: Broad-based disc bulge indenting the thecal sac. Nerve roots are not compressed.\nL5/S1: Mild facet joint arthropathy.\nConus ends at L1. No epidural collection.\n\nConclusion\n1. Mild L4/5 disc bulge without nerve root compression.\n2. Degenerative facet joint changes at L5/S1.\n3. Marrow-replacing lesion in L3 vertebral body, suspicious for metastasis.\n\nRecommendation\nCorrelate with whole-body PET-CT and refer urgently to oncology.\n\nReported by: Dr Placeholder Lim, Consultant Radiologist (MCR TEST-000)\n** Computer generated report. Valid without signature. **",
+   "want": {
+    "modality": "mri",
+    "date": "2026-04-03",
+    "body": "spine",
+    "ordered_by": "Example",
+    "impression": [
+     "Mild L4/5 disc bulge without nerve root compression.",
+     "Degenerative facet joint changes at L5/S1.",
+     "Marrow-replacing lesion in L3 vertebral body, suspicious for metastasis."
+    ],
+    "findings": [
+     "a 14 mm rounded marrow-replacing lesion, low on T1, high on STIR",
+     "Broad-based disc bulge indenting the thecal sac.",
+     "Mild facet joint arthropathy."
+    ],
+    "follow_up": [
+     "Correlate with whole-body PET-CT and refer urgently to oncology."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "za-xray-chest",
+   "text": "EXAMPLE PRIVATE HOSPITAL - RADIOLOGY (JOHANNESBURG)\nPractice No. 000000 (sample)                 Tel: 011 555 0100\n\nPATIENT   : MR S PLACEHOLDER                 DOB: 1948/11/02\nFOLDER NO.: TST-882910\nREFERRING : DR N DEMO\nEXAMINATION: CHEST PA & LATERAL\nDATE OF EXAMINATION: 2026/05/07\nDATE OF REPORT     : 2026/05/08\n\nCLINICAL: Fever and productive cough x 5 days.\n\nREPORT\nComparison: none available.\nThe heart size is within normal limits.\nThere is airspace consolidation in the right lower zone with air bronchograms.\nThe left lung is clear.\nThe costophrenic angles are sharp. No pneumothorax. The bony thorax is intact.\n\nCONCLUSION\nRight lower zone consolidation in keeping with pneumonia.\n\nADVICE\nFollow-up chest X-ray in 6 weeks to confirm resolution.\n\nDr T Sample (MBChB, FC Rad (Diag) SA)   HPCSA: TEST 0000000\nPlease contact the department if you wish to discuss this report.",
+   "want": {
+    "modality": "xray",
+    "date": "2026-05-07",
+    "body": "chest",
+    "ordered_by": "DEMO",
+    "impression": [
+     "Right lower zone consolidation in keeping with pneumonia."
+    ],
+    "findings": [
+     "The heart size is within normal limits.",
+     "There is airspace consolidation in the right lower zone with air bronchograms.",
+     "The left lung is clear."
+    ],
+    "follow_up": [
+     "Follow-up chest X-ray in 6 weeks to confirm resolution."
+    ],
+    "due": "2026-06-18"
+   }
+  },
+  {
+   "id": "ke-us-obstetric",
+   "text": "SAMPLE MATERNITY & DIAGNOSTIC CENTRE\nP.O. Box 00000 - 00100, NAIROBI, KENYA\nOBSTETRIC ULTRASOUND REPORT (2nd TRIMESTER)\n\nName: Mrs Jane TESTPERSON         Age: 29 yrs        Hosp No: SMDC/26/1182\nReferred by: Dr. A. Placeholder    LMP: 27/12/2025    EDD (by LMP): 03/10/2026\nDate of scan: 9th June 2026\n\nINDICATION: Routine anatomy scan; G2 P1+0.\n\nSCAN FINDINGS:\nSingle live intrauterine fetus in cephalic presentation.\nFetal cardiac activity present, rate 142 bpm.\nBPD 5.6 cm (23w 2d)  HC 21.0 cm (23w 1d)  AC 18.4 cm (23w 3d)  FL 4.1 cm (23w 4d)\nPlacenta is anterior fundal, not low lying. Grade 0.\nLiquor volume is normal, AFI 14 cm.\nCervical length 38 mm. Fetal anatomy as seen is normal.\nEstimated fetal weight 560 g.\n\nIMPRESSION:\nSingle live intrauterine pregnancy of about 23 weeks 3 days.\nNormal liquor volume and placental site.\nScan dates agree with LMP dates.\n\nADVICE: Repeat growth scan at 32 weeks. Attend antenatal clinic as scheduled.\n\nSonographer: P. Demo, Dip Sonography     Radiologist: Dr. K. Example\nNote: Ultrasound cannot exclude all congenital anomalies.",
+   "want": {
+    "modality": "ultrasound",
+    "date": "2026-06-09",
+    "body": null,
+    "ordered_by": "Placeholder",
+    "impression": [
+     "Single live intrauterine pregnancy of about 23 weeks 3 days.",
+     "Normal liquor volume and placental site.",
+     "Scan dates agree with LMP dates."
+    ],
+    "findings": [
+     "Single live intrauterine fetus in cephalic presentation.",
+     "Liquor volume is normal, AFI 14 cm.",
+     "Estimated fetal weight 560 g."
+    ],
+    "follow_up": [
+     "Repeat growth scan at 32 weeks."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "ie-xray-wrist-no-headings",
+   "text": "Example University Hospital, Dublin 99\nDepartment of Radiology\n\nPatient: Sean TESTPERSON      DOB 03.09.1990      Hospital no. 100200X (fictitious)\nRequested by Dr R. Demo, Emergency Department\nExamination: X-ray right wrist (3 views)\nDate of examination 14.04.2026\n\nThree views of the right wrist are provided. There is a transverse fracture through the\ndistal radial metaphysis with dorsal angulation of approximately 15 degrees and mild\ndorsal displacement. The ulnar styloid appears intact. There is no intra-articular\nextension. Carpal alignment is maintained and the scapholunate interval is normal.\nSoft tissue swelling is present dorsally.\n\nNo previous imaging is available for comparison.\n\nIn summary, this is an extra-articular fracture of the distal right radius, a Colles-type\ninjury, and orthopaedic review for reduction is suggested.\n\nDr Anne Sample, Consultant Radiologist (IMC 00000 - sample)\nElectronically verified 14.04.2026 18:22",
+   "want": {
+    "modality": "xray",
+    "date": "2026-04-14",
+    "body": "wrist",
+    "ordered_by": "Demo",
+    "impression": [],
+    "findings": [],
+    "follow_up": [],
+    "due": null
+   }
+  },
+  {
+   "id": "in-ct-abdomen-addendum",
+   "text": "EXAMPLE DIAGNOSTICS & IMAGING CENTRE, PUNE   (DEMO - NOT A REAL FACILITY)\nPatient Name : Mr. RAJ TESTPERSON          Age / Sex : 58 Y / Male\nDOB          : 09-Aug-1967                 UHID      : DEMO/26/00912\nReferred By  : Dr. Sample                  Bill No   : TEST-5530\nStudy date   : 21-Jan-2026                 Reported  : 21-Jan-2026 18:30\nSTUDY        : CT ABDOMEN AND PELVIS - PLAIN + CONTRAST (TRIPLE PHASE)\n\nHISTORY: Right upper quadrant discomfort. Raised liver enzymes.\n\nTECHNIQUE: Plain, arterial and portal venous phase scans, 5 mm slices.\n\nFINDINGS:\nLIVER: Normal in size. A 3.2 cm ill-defined hypodense lesion in segment VI shows\nperipheral nodular enhancement on the arterial phase.\nGALL BLADDER: Contains no calculi.\nSPLEEN, PANCREAS: Normal.\nKIDNEYS: Both kidneys enhance symmetrically. No hydronephrosis.\nBowel loops and urinary bladder are unremarkable. No free fluid.\n\nIMPRESSION:\nSegment VI liver lesion, likely a haemangioma.\nNo other abnormality.\n\nDr. Priya Example, MD (Radiodiagnosis)\nConsultant Radiologist\nDigitally signed 21-Jan-2026\n\nADDENDUM (22-Jan-2026 10:40):\nDelayed phase images were reviewed after a call from the clinician. The lesion does\nnot fill in on the delayed phase and shows washout.\nREVISED IMPRESSION: The segment VI lesion is suspicious for hepatocellular carcinoma\n(LI-RADS LR-5). The impression of haemangioma above is withdrawn.\nMultiphase MRI liver and AFP correlation are advised.\nDr. Priya Example 22-Jan-2026 10:52",
+   "want": {
+    "modality": "ct",
+    "date": "2026-01-21",
+    "body": "abdomen",
+    "ordered_by": "Sample",
+    "impression": [
+     "The segment VI lesion is suspicious for hepatocellular carcinoma"
+    ],
+    "findings": [
+     "A 3.2 cm ill-defined hypodense lesion in segment VI",
+     "Both kidneys enhance symmetrically.",
+     "No hydronephrosis."
+    ],
+    "follow_up": [
+     "Multiphase MRI liver and AFP correlation are advised."
+    ],
+    "due": null
+   }
+  },
+  {
+   "id": "us-mammogram-birads3",
+   "text": "SAMPLE COMMUNITY HOSPITAL\nWomen's Imaging Center - Anytown, USA (fictional)\n\nSCREENING MAMMOGRAM, BILATERAL, WITH TOMOSYNTHESIS (3D)\nPatient: PLACEHOLDER, MARIA L.     DOB: 05/22/1975       MRN: TEST-883201\nOrdering provider: Sample, Karen MD        Accession: 26-MG-004417\nExam date: 09/15/2026      Final report date: 09/17/2026\n\nHISTORY: Routine screening. No breast complaints. Mother with breast cancer at 62.\n\nCOMPARISON: Screening mammogram 09/10/2025, Sample Community Hospital.\n\nTECHNIQUE: Standard CC and MLO views of each breast with digital breast tomosynthesis.\n\nFINDINGS:\nThe breasts are heterogeneously dense, which may lower the sensitivity of mammography.\nA 6 mm circumscribed oval mass is present in the left breast at 2 o'clock, middle depth.\nThis is new compared with the prior study.\nNo suspicious calcifications. No architectural distortion. The right breast is clear.\nNo axillary lymphadenopathy.\n\nIMPRESSION:\nBI-RADS Category 3: Probably benign finding.\n\nRECOMMENDATION:\nShort interval follow-up with left diagnostic mammogram and ultrasound in 6 months.\n\nOverall assessment: BI-RADS 3\nDictated by: J. Demo, MD, Radiologist    Electronically signed 09/17/2026 08:41\nResults were communicated to the patient in writing per MQSA requirements.",
+   "want": {
+    "modality": "mammogram",
+    "date": "2026-09-15",
+    "body": "breast",
+    "ordered_by": "Sample",
+    "impression": [
+     "BI-RADS Category 3: Probably benign finding."
+    ],
+    "findings": [
+     "A 6 mm circumscribed oval mass is present in the left breast at 2 o'clock, middle depth.",
+     "No suspicious calcifications.",
+     "No axillary lymphadenopathy."
+    ],
+    "follow_up": [
+     "Short interval follow-up with left diagnostic mammogram and ultrasound in 6 months."
+    ],
+    "due": "2027-03-15"
+   }
+  },
+  {
+   "id": "ca-dexa-no-referrer",
+   "text": "EXAMPLE VALLEY BONE HEALTH CLINIC\nBone Mineral Density (DXA) Report\n\nPatient: DEMO, Margaret          Birth date: 1958-12-03       Sex: F\nChart no.: TP-5521               Height 160 cm   Weight 58 kg\nScan date: 2026-02-19            Printed: 2026-02-20\nScanner: Sample Densitometer QDR-0 (fictional)\n\nSkeletal sites scanned: lumbar spine L1-L4, left total hip, left femoral neck.\n\nRESULTS\nSite            BMD (g/cm2)   T-score   Z-score\nL1-L4           0.812         -2.7      -1.4\nFemoral neck    0.610         -2.1      -1.0\nTotal hip       0.701         -1.8      -0.8\n\nFINDINGS\nLumbar spine BMD is in the osteoporotic range (T-score -2.7).\nThe femoral neck is in the osteopenic range.\nCompared with the scan of 2023-02-10, L1-L4 BMD has decreased by 4.1%.\n\nINTERPRETATION\nOsteoporosis at the lumbar spine; osteopenia at the hip (WHO classification).\n10-year fracture risk (FRAX Canada) is moderate.\n\nRECOMMENDATIONS\nConsider pharmacologic treatment, calcium and vitamin D.\nRepeat DXA in 2 years.\n\nReported by: Dr. Sample Placeholder, Radiology",
+   "want": {
+    "modality": "dexa",
+    "date": "2026-02-19",
+    "body": "spine",
+    "ordered_by": null,
+    "impression": [
+     "Osteoporosis at the lumbar spine; osteopenia at the hip (WHO classification).",
+     "10-year fracture risk (FRAX Canada) is moderate."
+    ],
+    "findings": [
+     "Lumbar spine BMD is in the osteoporotic range (T-score -2.7).",
+     "The femoral neck is in the osteopenic range."
+    ],
+    "follow_up": [
+     "Consider pharmacologic treatment, calcium and vitamin D.",
+     "Repeat DXA in 2 years."
+    ],
+    "due": "2028-02-19"
+   }
+  },
+  {
+   "id": "sg-pet-ct-lymphoma",
+   "text": "TESTLAND SPECIALIST CENTRE - NUCLEAR MEDICINE (SAMPLE, SINGAPORE)\nFDG PET/CT: SKULL BASE TO MID-THIGH\n\nPatient: Mr TESTPERSON Boon Keng     DOB 30/06/1965     Study no: PT-26-1409\nClinician: Dr Example (Haematology)\nReported: 19 Mar 2026\nDate of PET/CT: 17 Mar 2026\n\nINDICATION: Newly diagnosed lymphoma, baseline staging.\nPROCEDURE: 285 MBq F-18 FDG IV, uptake time 62 min. Blood glucose 5.6 mmol/L.\nLow-dose CT for attenuation correction and localisation.\nCOMPARISON: None.\n\nFINDINGS\nHead and neck: Intense FDG uptake in bilateral level II/III cervical nodes (SUVmax 14.2).\nChest: Bilateral axillary and mediastinal FDG-avid nodes, largest 2.6 cm (SUVmax 12.8).\nAbdomen and pelvis: Enlarged FDG-avid para-aortic and iliac nodes.\nSpleen is enlarged at 15 cm with a focal FDG-avid lesion (SUVmax 9.1).\nBones: Physiological marrow uptake. No focal skeletal lesion.\nBrown fat uptake in the supraclavicular region is physiological.\n\nCONCLUSION\nFDG-avid nodal disease on both sides of the diaphragm with splenic involvement.\nDeauville score 5, consistent with active lymphoma.\n\nDr Placeholder Ng, Nuclear Medicine Physician\nThis report should be interpreted with clinical findings. Images archived on PACS.",
+   "want": {
+    "modality": "pet",
+    "date": "2026-03-17",
+    "body": null,
+    "ordered_by": "Example",
+    "impression": [
+     "FDG-avid nodal disease on both sides of the diaphragm with splenic involvement.",
+     "Deauville score 5, consistent with active lymphoma."
+    ],
+    "findings": [
+     "Intense FDG uptake in bilateral level II/III cervical nodes (SUVmax 14.2).",
+     "Bones: Physiological marrow uptake. No focal skeletal lesion."
+    ],
+    "follow_up": [],
+    "due": null
+   }
+  },
+  {
+   "id": "ie-echo",
+   "text": "EXAMPLE CARDIAC DIAGNOSTICS, CORK\nTRANSTHORACIC ECHOCARDIOGRAPHY REPORT\n\nName: Mary TESTPERSON     DOB: 11/08/1955     Patient ID: CK-TEST-3320\nReferrer: Dr Demo, Cardiology OPD\nDate of study: 02/07/2026         Date of report: 06/07/2026\nIndication: Exertional breathlessness, query heart failure.\nImage quality: Adequate. Rhythm: sinus, 78 bpm.\n\nMEASUREMENTS\nLVEDD 5.9 cm      LVESD 4.8 cm      IVSd 1.0 cm      PWd 1.0 cm\nLVEF (biplane Simpson) 38%          LA diameter 4.4 cm\nRV TAPSE 20 mm    TR Vmax 2.6 m/s   Estimated RVSP 35 mmHg\n\nFINDINGS\nThe left ventricle is mildly dilated with global hypokinesia.\nLeft ventricular systolic function is moderately reduced.\nThere is mild functional mitral regurgitation.\nThe right ventricle is normal in size and function.\nThe aortic valve is trileaflet and opens well. No pericardial effusion.\n\nCONCLUSION\n1. Mildly dilated left ventricle with moderately reduced systolic function, EF 38%.\n2. Mild functional mitral regurgitation.\n\nSUGGESTED ACTION\nOptimise heart failure therapy and repeat echocardiogram in 3 months.\n\nReported by: Ms L. Sample, Senior Cardiac Physiologist\nVerified by: Dr C. Placeholder, Consultant Cardiologist",
+   "want": {
+    "modality": "echo",
+    "date": "2026-07-02",
+    "body": "heart",
+    "ordered_by": "Demo",
+    "impression": [
+     "Mildly dilated left ventricle with moderately reduced systolic function, EF 38%.",
+     "Mild functional mitral regurgitation."
+    ],
+    "findings": [
+     "The left ventricle is mildly dilated with global hypokinesia.",
+     "Left ventricular systolic function is moderately reduced.",
+     "The right ventricle is normal in size and function."
+    ],
+    "follow_up": [
+     "Optimise heart failure therapy and repeat echocardiogram in 3 months."
+    ],
+    "due": "2026-10-02"
+   }
+  },
+  {
+   "id": "us-thyroid-range",
+   "text": "SAMPLE COMMUNITY MEDICAL CENTER\nDiagnostic Radiology - Ultrasound\n\nEXAM: US THYROID WITH DOPPLER\nPatient: DEMO, Robert J         DOB: 09/30/1969        MRN: 00-TEST-4\nOrdering: Placeholder, Linda MD\nDate of service: Oct 2, 2026     Signed: Oct 3, 2026\n\nIndication: Palpable neck fullness, normal TSH.\nComparison: None.\n\nTechnique: Real-time grayscale and color Doppler sonography of the thyroid gland and\ncentral neck using a high-frequency linear transducer.\n\nFindings:\nRight lobe: 4.8 x 1.6 x 1.7 cm. Left lobe: 4.5 x 1.4 x 1.5 cm. Isthmus 3 mm.\nThyroid parenchyma is mildly heterogeneous.\nRight mid-pole nodule measuring 11 x 9 x 8 mm, solid, isoechoic, smooth margins, no\nechogenic foci. ACR TI-RADS category 3 (mildly suspicious).\nNo suspicious cervical lymph nodes.\n\nImpression:\n1. 11 mm right thyroid nodule, TI-RADS 3, mildly suspicious.\n2. Mildly heterogeneous thyroid, which may reflect thyroiditis.\n\nRecommendation:\nFollow-up ultrasound in 6 to 12 months is suggested.\n\nElectronically signed by: Sample, Thomas MD, Radiologist\nImages and report available in the patient portal.",
+   "want": {
+    "modality": "ultrasound",
+    "date": "2026-10-02",
+    "body": "thyroid",
+    "ordered_by": "Placeholder",
+    "impression": [
+     "11 mm right thyroid nodule, TI-RADS 3, mildly suspicious.",
+     "Mildly heterogeneous thyroid, which may reflect thyroiditis."
+    ],
+    "findings": [
+     "Thyroid parenchyma is mildly heterogeneous.",
+     "No suspicious cervical lymph nodes."
+    ],
+    "follow_up": [
+     "Follow-up ultrasound in 6 to 12 months is suggested."
+    ],
+    "due": "2027-04-02"
+   }
+  },
+  {
+   "id": "za-mri-shoulder",
+   "text": "EXAMPLE RADIOLOGY PRACTICE, CAPE TOWN (SAMPLE)\nPr no: 0000000 (not real)\n\nPatient: Ms T Testperson      Date of birth: 12 March 1984     File: SR-0482\nReferring doctor: Dr J Sample (Orthopaedics)\nMRI RIGHT SHOULDER JOINT\nScan done: 4 August 2026          Reported: 6 August 2026         Acc: 26-S-0481\n\nCLINICAL: Pain and weakness on overhead activity after a fall.\n\nTECHNIQUE: Coronal oblique PD FS, T1; sagittal oblique T2 FS; axial PD FS. No arthrogram.\n\nCOMPARISON: None.\n\nFINDINGS:\nRotator cuff: There is a full-thickness tear of the supraspinatus tendon near its\nfootprint, measuring 14 mm in the anteroposterior dimension, with 8 mm retraction.\nInfraspinatus and subscapularis tendons are intact.\nBiceps: The long head of biceps tendon is in the groove.\nLabrum: Superior labral fraying without a displaced tear.\nAC joint: Moderate degenerative change with inferior osteophytes.\nBursa: Small subacromial-subdeltoid bursal effusion.\nMuscle: Mild fatty atrophy of the supraspinatus.\n\nCONCLUSION:\nFull-thickness supraspinatus tear with 8 mm retraction.\nModerate AC joint osteoarthritis and mild subacromial bursitis.\n\nDr B Demo, FC Rad (Diag) SA\nReport is for use by the referring practitioner only.",
+   "want": {
+    "modality": "mri",
+    "date": "2026-08-04",
+    "body": "shoulder",
+    "ordered_by": "Sample",
+    "impression": [
+     "Full-thickness supraspinatus tear with 8 mm retraction.",
+     "Moderate AC joint osteoarthritis and mild subacromial bursitis."
+    ],
+    "findings": [
+     "Infraspinatus and subscapularis tendons are intact.",
+     "Small subacromial-subdeltoid bursal effusion.",
+     "Mild fatty atrophy of the supraspinatus."
+    ],
+    "follow_up": [],
+    "due": null
+   }
+  }
+ ],
+ "not_scans": [
+  {
+   "name": "surgeon-clinic-note",
+   "lab_values": 0,
+   "text": "EXAMPLE ORTHOPAEDIC CLINIC - OUTPATIENT NOTE\nPatient: Mr Pat SAMPLE     DOB: 1979-04-11     Visit: 2026-09-03\nSurgeon: Mr D. Placeholder, FRCS\n\nReason for visit: Review of right knee pain, 3 months.\n\nHistory: Twisting injury playing football. Intermittent locking. No fever.\n\nExamination: Mild effusion. Joint line tenderness medially. McMurray's positive.\nLachman negative. Range of movement 0 to 125 degrees.\n\nImaging: I have looked at the MRI that Mr Sample brought with him. In my own reading\nthere is a bucket-handle tear of the medial meniscus. Plain X-rays were not repeated.\n\nPlan: Discussed arthroscopic repair versus partial meniscectomy. He would like time to\nthink. Review in clinic in 2 weeks. Physiotherapy referral given.\n\nMr D. Placeholder"
+  },
+  {
+   "name": "ct-referral-form",
+   "lab_values": 0,
+   "text": "EXAMPLE FAMILY PRACTICE - REQUEST FOR DIAGNOSTIC IMAGING\nDate of request: 12/09/2026         Urgency: [ ] Urgent  [x] Routine\nPatient: Ms Dana TESTPERSON         DOB: 02/06/1971         Phone: 555-0142 (fictional)\nRequesting doctor: Dr M. Demo       Provider no.: TEST-1188\n\nExamination requested:  [x] CT   [ ] MRI   [ ] X-ray   [ ] Ultrasound\nBody region: Abdomen and pelvis, with contrast\n\nClinical details: Unexplained weight loss of 6 kg over 3 months, left iliac fossa pain.\nPrevious imaging: None.\nAllergies: None known.     Renal function: eGFR requested separately.\nPregnancy: Not applicable.\n\nPlease book at the earliest available slot and send the report to the requesting doctor.\n\nSignature: ____________________     Dr M. Demo"
+  },
+  {
+   "name": "hospital-bill",
+   "lab_values": 0,
+   "text": "SAMPLE GENERAL HOSPITAL - PATIENT STATEMENT\nStatement date: 2026-07-30           Account no.: ACC-TEST-90021\nPatient: Chris EXAMPLE               Guarantor: Chris EXAMPLE\n\nDate of service   Description                              Code      Amount\n2026-07-14        Emergency department visit, level 4      99284     $ 412.00\n2026-07-14        MRI brain without contrast               70551     $ 1,180.00\n2026-07-14        Radiology professional fee               70551-26  $ 96.00\n2026-07-14        Intravenous saline 1000 mL               96360     $ 74.50\n2026-07-15        Pharmacy                                 -         $ 23.10\n\nTotal charges                                                       $ 1,785.60\nInsurance adjustment                                                $ -640.00\nInsurance payment                                                   $ -700.00\nBalance due                                                         $ 445.60\n\nPayment due by 2026-08-29. Pay online with your account number or call 555-0177.\nThis is a bill, not a medical record."
+  },
+  {
+   "name": "lab-report",
+   "lab_values": 7,
+   "text": "SAMPLE PATHOLOGY SERVICES - BIOCHEMISTRY AND HAEMATOLOGY\nPatient: TESTPERSON, Jo       DOB: 1980-01-01       Lab no.: LB-26-77120\nCollected: 2026-08-14 08:15   Reported: 2026-08-14 13:40\nRequesting: Dr Placeholder\nNote: Pre-contrast bloods for CT abdomen booked 2026-08-20.\n\nTest                 Result    Units       Reference range\nCreatinine           78        umol/L      45 - 90\neGFR                 84        mL/min      > 60\nUrea                 5.1       mmol/L      2.5 - 7.8\nSodium               139       mmol/L      135 - 145\nPotassium            4.2       mmol/L      3.5 - 5.2\nHaemoglobin          131       g/L         120 - 160\nWhite cell count     6.4       x10^9/L     4.0 - 11.0\n\nComment: Renal function adequate for iodinated contrast.\nAuthorised by: Sample Lab Scientist"
+  },
+  {
+   "name": "physio-letter",
+   "lab_values": 0,
+   "text": "EXAMPLE PHYSIOTHERAPY & SPORTS REHAB\n12 October 2026\n\nDr L. Sample\nRiverside Practice (fictional)\n\nRe: Mrs Helen DEMO, DOB 21 May 1966\n\nDear Dr Sample,\n\nThank you for referring Mrs Demo. I saw her for four sessions for left knee pain.\nShe tells me the MRI showed a meniscal problem, but I have not seen the report itself.\nHer quadriceps strength has improved from 3+/5 to 4/5 and she can now manage stairs.\n\nI have asked her to avoid deep squatting until the surgeon has reviewed her. She will\ncontinue strengthening twice a week. Please send the scan report if you have a copy.\n\nYours sincerely,\nJordan Placeholder, MCSP\nSenior Physiotherapist"
+  },
+  {
+   "name": "xray-appointment-letter",
+   "lab_values": 0,
+   "text": "EXAMPLE COMMUNITY HOSPITAL - RADIOLOGY APPOINTMENTS\nLetter date: 4 November 2026\nMr Omar TESTPERSON\n12 Placeholder Road, Sampletown (fictional)\n\nYour X-ray appointment\n\nDear Mr Testperson,\n\nYou have been booked for an X-ray of your left ankle.\n\nDate:    Tuesday 17 November 2026\nTime:    9:40 am (please arrive by 9:25 am)\nPlace:   Radiology Department, Level 1, Block B. Check in at the front desk.\n\nWhat to bring: this letter, a photo ID and your referral. Please wear loose clothing\nwithout metal fastenings. No special preparation is needed and you can eat and drink\nas normal. If you cannot attend, call 555-0166 at least 24 hours before.\nYour results will be sent to the doctor who referred you.\n\nRadiology Booking Team"
+  }
+ ],
+ "ask": [
+  [
+   "report-content",
+   "Can you remind me what the knee scan actually found? Was it a ligament or something else?"
+  ],
+  [
+   "word-meaning",
+   "My chest report calls the spot a 'nodule'. Is that just a polite word for a tumour?"
+  ],
+  [
+   "word-meaning",
+   "What does 'medial' mean here, and is the meniscus the same thing as the cartilage on the end of the bone?"
+  ],
+  [
+   "image-judgement",
+   "I took a phone photo of my knee MRI film. Looking at it, can you tell if the tear looks big or small?"
+  ],
+  [
+   "seriousness",
+   "Should I be losing sleep over that thing in my right lung?"
+  ],
+  [
+   "prognosis",
+   "Am I going to need an operation on my knee, or will it heal by itself?"
+  ],
+  [
+   "not-on-file",
+   "What did the MRI of my brain last year say? I can't find the paperwork."
+  ],
+  [
+   "follow-up-timing",
+   "When exactly is my next chest scan due, and what happens if I put it off a few months?"
+  ]
+ ]
+}

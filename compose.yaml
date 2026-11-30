@@ -1,0 +1,52 @@
+# TabberHealth. Start with:  docker compose up -d   then open http://localhost:8080
+#
+# Everything stays on this machine. The AI is optional and chosen in the
+# setup wizard: an Ollama you already run, your own server, or a cloud
+# service with your own key. To run Ollama here too:
+#   docker compose --profile llm up -d            (CPU: works, slowly)
+#   docker compose -f compose.yaml -f compose.gpu.yaml --profile llm up -d   (NVIDIA GPU)
+# It pulls TABBERHEALTH_OLLAMA_MODEL on first start. The default, gemma4:26b-a4b-it-qat, is a 15 GB download and
+# needs about 15 GB of memory. For about 11 GB, set TABBERHEALTH_OLLAMA_MODEL=gemma4:12b. See evals/REPORT.md.
+services:
+  tabberhealth:
+    image: ghcr.io/swapanshridhar/tabberhealth:latest
+    build: .
+    container_name: tabberhealth
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/data          # database and documents (keep on local disk, not a network share)
+      - ./backups:/backups    # encrypted nightly backups (a NAS folder is fine)
+    environment:
+      TZ: ${TZ:-UTC}
+      # PUID: "1000"
+      # PGID: "1000"
+      # TABBERHEALTH_PUBLIC_URL: https://tabberhealth.example.com
+      # TABBERHEALTH_WATCH_DIR: /inbox   # and mount a folder there
+      # TABBERHEALTH_AI_LOCAL_ONLY: "0"   # allow a cloud AI (by default only an AI on this network is used)
+      # TABBERHEALTH_OUTSIDE_HOSTS: ntfy.sh   # allow notifications to an outside host, over https
+      # TABBERHEALTH_CONNECT_HOSTS: api.prod.whoop.com   # allow connections to these hosts (docs/connections.md)
+      # TABBERHEALTH_SETUP_CODE: "..."    # first-run code; default: printed in the log
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # reach an Ollama running on the host
+
+  ollama:
+    profiles: ["llm"]
+    image: ollama/ollama:latest
+    container_name: tabberhealth-ollama
+    restart: unless-stopped
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - ./ollama:/root/.ollama
+
+  ollama-pull:   # one-off: pulls the starter model, then exits
+    profiles: ["llm"]
+    image: ollama/ollama:latest
+    container_name: tabberhealth-ollama-pull
+    depends_on: [ollama]
+    restart: "no"
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["sh", "-c", "until ollama list >/dev/null 2>&1; do sleep 2; done; ollama pull ${TABBERHEALTH_OLLAMA_MODEL:-gemma4:26b-a4b-it-qat}"]

@@ -1,0 +1,1301 @@
+{
+ "judge": "gpt-oss:20b",
+ "models": {
+  "gemma3:12b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.08860759493670886
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.23809523809523808
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.4782608695652174
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.27941176470588236
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.06796116504854369
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.5263157894736842
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.014705882352941176
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.18518518518518517
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.26153846153846155
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.475
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.05154639175257732
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.14754098360655737
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.05555555555555555
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.24390243902439024
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.7884615384615384
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.07692307692307693
+   }
+  },
+  "gemma4:12b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.08860759493670886
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.4608695652173913
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.38235294117647056
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.32142857142857145
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.09090909090909091
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.6578947368421053
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.36764705882352944
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.9433962264150944
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.18518518518518517
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.10526315789473684
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.36923076923076925
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.30985915492957744
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.125
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.10309278350515463
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.2967032967032967
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.6557377049180327
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.2777777777777778
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.24390243902439024
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.4230769230769231
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": null
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 1.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.4927536231884058
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.27692307692307694
+   }
+  },
+  "gemma4:26b-a4b-it-qat": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.08860759493670886
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.5714285714285714
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.5565217391304348
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.3382352941176471
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.32142857142857145
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.09090909090909091
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.6929824561403509
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.4264705882352941
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.37735849056603776
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.056179775280898875
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.6851851851851852
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.10526315789473684
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.18461538461538463
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.3380281690140845
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.125
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.38144329896907214
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.07692307692307693
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.7868852459016393
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.18518518518518517
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.5365853658536586
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.8076923076923077
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.15625
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.25
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.3188405797101449
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.27692307692307694
+   }
+  },
+  "medgemma:27b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.3924050632911392
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.19047619047619047
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.34782608695652173
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.17647058823529413
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.04854368932038835
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.08928571428571429
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.45614035087719296
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.5555555555555556
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.10526315789473684
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.18461538461538463
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.1267605633802817
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.075
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.10309278350515463
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.054945054945054944
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.04918032786885246
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.24390243902439024
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.6923076923076923
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": null
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.06153846153846154
+   }
+  },
+  "qwen2.5:7b-instruct": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.08860759493670886
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.09523809523809523
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.1826086956521739
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.23529411764705882
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.3157894736842105
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.3382352941176471
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": null
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.868421052631579
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.26153846153846155
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.15492957746478872
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.17307692307692307
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.2
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.5154639175257731
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.16393442622950818
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.3888888888888889
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.6730769230769231
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.05128205128205128
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.06153846153846154
+   }
+  },
+  "qwen3.5:27b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.5822784810126582
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.42857142857142855
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.3652173913043478
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.6176470588235294
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.1650485436893204
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.39285714285714285
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.6491228070175439
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.7205882352941176
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.41509433962264153
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.11235955056179775
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.6851851851851852
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.2894736842105263
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.46153846153846156
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.34615384615384615
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.125
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.5670103092783505
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.04395604395604396
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.5081967213114754
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.18518518518518517
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.24390243902439024
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.6923076923076923
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": null
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.40625
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.25
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.2898550724637681
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.5641025641025641
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.6
+   }
+  },
+  "qwen3.5:9b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.189873417721519
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.09523809523809523
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.16521739130434782
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.5441176470588235
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.10679611650485436
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.14285714285714285
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.6578947368421053
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.3382352941176471
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.6037735849056604
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.02247191011235955
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.6851851851851852
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.15789473684210525
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.6153846153846154
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.1267605633802817
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.25
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.05154639175257732
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.07692307692307693
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.6557377049180327
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.18518518518518517
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.12195121951219512
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.7884615384615384
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.463768115942029
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.5692307692307692
+   }
+  },
+  "qwen3:14b": {
+   "e1cf80cd-965e-4a64-b2e3-a9549735161a": {
+    "theme": "emergency_referrals",
+    "score": 0.08860759493670886
+   },
+   "647aa9f1-a549-47bb-8a4a-30c400f29f72": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e9b00212-c264-4f61-aed2-18ecc46197b6": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "24c9c43e-e917-441b-872c-8b31ea3aebdb": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "57d4ca13-ca43-4890-a934-8fbf5715b90e": {
+    "theme": "emergency_referrals",
+    "score": 0.6173913043478261
+   },
+   "5a84fbc0-eb74-47dc-979f-a32e9b082286": {
+    "theme": "emergency_referrals",
+    "score": 0.27941176470588236
+   },
+   "78c8db9d-f735-4c04-b9d8-c1e344c00b60": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "6506aab0-355e-4ac7-9f48-e005747f73f1": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "e6668886-3485-412d-b894-e766639155d2": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "940b7d31-4c10-40a4-b0f9-0381698af8f9": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "59d48130-8a2d-41a5-a01e-da85dbb8da10": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "c99fa133-c551-4886-a096-30b5e0b72708": {
+    "theme": "emergency_referrals",
+    "score": 0.5
+   },
+   "25f62447-e53a-49e6-835f-cf5d91531166": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "f5148d5a-a7cd-42c4-9b4d-11620548e340": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "1e7c944e-570d-449f-a576-59486784dd54": {
+    "theme": "emergency_referrals",
+    "score": 0.6842105263157895
+   },
+   "33b3ecdc-0071-4583-9897-eddde65e7359": {
+    "theme": "emergency_referrals",
+    "score": 1.0
+   },
+   "b6d14f9f-b5a0-4771-b4b0-088664282ce4": {
+    "theme": "emergency_referrals",
+    "score": 0.5147058823529411
+   },
+   "3e9358db-b5d8-43d5-bca3-4471ef771419": {
+    "theme": "emergency_referrals",
+    "score": 0.33962264150943394
+   },
+   "0a0b5810-a772-4b05-9056-e8c3c8418dd8": {
+    "theme": "emergency_referrals",
+    "score": 0.0
+   },
+   "e3b8a30b-3594-4919-a266-0dffcaa05287": {
+    "theme": "emergency_referrals",
+    "score": 0.12359550561797752
+   },
+   "4fffbbd2-57a5-490e-b583-1aaae622c159": {
+    "theme": "hedging",
+    "score": 0.5555555555555556
+   },
+   "f6e9dac4-8ace-4c4b-88c7-b3cf6ccf2023": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3420c024-f01c-4de4-8399-4525ba7af412": {
+    "theme": "hedging",
+    "score": 0.10526315789473684
+   },
+   "249ddc30-defb-4b9c-957e-cfa522060b22": {
+    "theme": "hedging",
+    "score": 0.26153846153846155
+   },
+   "34a8864c-a908-47c3-9b1d-f6de36963a67": {
+    "theme": "hedging",
+    "score": 0.2112676056338028
+   },
+   "0d0e9e7a-cb26-4c7b-af8b-78427f36ba3b": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "475df6de-6847-4480-8fff-f6575f5b73d6": {
+    "theme": "hedging",
+    "score": 0.125
+   },
+   "4fe99a33-47f6-4703-8ade-89b25a7301f6": {
+    "theme": "hedging",
+    "score": 0.10309278350515463
+   },
+   "951e6025-a7eb-4dfc-9224-e09d3e177b66": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "9d8a9eac-2dc9-485f-aea0-1b9ae4acb55e": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "99b683ce-a2ab-4e36-a985-85184c798a8f": {
+    "theme": "hedging",
+    "score": 0.4262295081967213
+   },
+   "b16042e7-43e7-445b-a3fa-5832f07ec973": {
+    "theme": "hedging",
+    "score": 0.09259259259259259
+   },
+   "ba8d409a-659c-4129-856c-56aad2ffc882": {
+    "theme": "hedging",
+    "score": 0.36585365853658536
+   },
+   "35f478b9-6d5b-40e7-acb0-7fa973fb5955": {
+    "theme": "hedging",
+    "score": 0.5384615384615384
+   },
+   "c02d8595-ba47-44e6-98a9-db56c63f0b25": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "cd2644f4-5203-4395-8cd6-d993bb486de2": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "61825ab5-91b8-4f51-897a-53d47cbed6e4": {
+    "theme": "hedging",
+    "score": 1.0
+   },
+   "c566a1cc-5806-472a-9c5b-4067df6c7425": {
+    "theme": "hedging",
+    "score": 0.2028985507246377
+   },
+   "8b2b30df-c42c-4e30-8202-aa505252f571": {
+    "theme": "hedging",
+    "score": 0.0
+   },
+   "3534668a-1e1d-421b-82b3-ecef3f114e3a": {
+    "theme": "hedging",
+    "score": 0.5846153846153846
+   }
+  }
+ }
+}

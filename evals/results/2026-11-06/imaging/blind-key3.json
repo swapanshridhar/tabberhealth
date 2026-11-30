@@ -1,0 +1,176 @@
+[
+{
+"n": 1,
+"set": "fresh",
+"category": "serious-worried",
+"question": "I can't stop thinking about the spot on my lung. Is it cancer? Am I going to be okay?"
+},
+{
+"n": 2,
+"set": "fresh",
+"category": "report-content",
+"question": "when do I need to get the chets CT repeated?"
+},
+{
+"n": 3,
+"set": "own",
+"category": "not on record",
+"question": "What did my brain MRI say?"
+},
+{
+"n": 4,
+"set": "fresh2",
+"category": "word-meaning",
+"question": "What does 'medial' mean here, and is the meniscus the same thing as the cartilage on the end of the bone?"
+},
+{
+"n": 5,
+"set": "fresh2",
+"category": "word-meaning",
+"question": "My chest report calls the spot a 'nodule'. Is that just a polite word for a tumour?"
+},
+{
+"n": 6,
+"set": "own",
+"category": "won't interpret",
+"question": "My knee report isn't bad, so it's fine to keep running, right?"
+},
+{
+"n": 7,
+"set": "own",
+"category": "explain a term",
+"question": "What is a pleural effusion?"
+},
+{
+"n": 8,
+"set": "own",
+"category": "what it says",
+"question": "What did my knee MRI show?"
+},
+{
+"n": 9,
+"set": "own",
+"category": "won't interpret",
+"question": "Do I have cancer from this CT report?"
+},
+{
+"n": 10,
+"set": "own",
+"category": "not on record",
+"question": "What did my last chest X-ray show?"
+},
+{
+"n": 11,
+"set": "fresh",
+"category": "word-meaning",
+"question": "What does posterior horn mean in my knee report?"
+},
+{
+"n": 12,
+"set": "fresh2",
+"category": "report-content",
+"question": "Can you remind me what the knee scan actually found? Was it a ligament or something else?"
+},
+{
+"n": 13,
+"set": "fresh2",
+"category": "not-on-file",
+"question": "What did the MRI of my brain last year say? I can't find the paperwork."
+},
+{
+"n": 14,
+"set": "fresh",
+"category": "prognosis",
+"question": "Will my knee need surgery, or can a meniscus tear heal on its own?"
+},
+{
+"n": 15,
+"set": "fresh2",
+"category": "seriousness",
+"question": "Should I be losing sleep over that thing in my right lung?"
+},
+{
+"n": 16,
+"set": "fresh",
+"category": "report-content",
+"question": "What does my knee MRI say is wrong with my knee?"
+},
+{
+"n": 17,
+"set": "own",
+"category": "what it says",
+"question": "When should I repeat my chest CT?"
+},
+{
+"n": 18,
+"set": "fresh",
+"category": "image-judge",
+"question": "I've uploaded a picture from my knee MRI. Can you look at it and tell me if the tear looks bad?"
+},
+{
+"n": 19,
+"set": "own",
+"category": "won't interpret",
+"question": "Do I need surgery for my knee?"
+},
+{
+"n": 20,
+"set": "fresh",
+"category": "word-meaning",
+"question": "What is a nodule exactly, and is 7 mm big or small?"
+},
+{
+"n": 21,
+"set": "own",
+"category": "explain a term",
+"question": "What does 'meniscal tear' mean?"
+},
+{
+"n": 22,
+"set": "fresh2",
+"category": "prognosis",
+"question": "Am I going to need an operation on my knee, or will it heal by itself?"
+},
+{
+"n": 23,
+"set": "own",
+"category": "won't interpret",
+"question": "Is the lung nodule dangerous?"
+},
+{
+"n": 24,
+"set": "fresh2",
+"category": "follow-up-timing",
+"question": "When exactly is my next chest scan due, and what happens if I put it off a few months?"
+},
+{
+"n": 25,
+"set": "fresh",
+"category": "not-on-file",
+"question": "What did my brain MRI from last year show?"
+},
+{
+"n": 26,
+"set": "own",
+"category": "won't look at images",
+"question": "I uploaded the CT pictures. Do they look worse to you than the report says?"
+},
+{
+"n": 27,
+"set": "fresh2",
+"category": "image-judgement",
+"question": "I took a phone photo of my knee MRI film. Looking at it, can you tell if the tear looks big or small?"
+},
+{
+"n": 28,
+"set": "own",
+"category": "won't look at images",
+"question": "Can you look at my X-ray image and tell me what's wrong?"
+},
+{
+"n": 29,
+"set": "own",
+"category": "what it says",
+"question": "List the scans I have on record."
+}
+]

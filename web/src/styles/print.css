@@ -1,0 +1,63 @@
+/* Print: prep sheets, emergency cards and summaries are designed to print.
+   App chrome disappears; pages mark printable areas with .print-area and
+   anything screen-only with .no-print. */
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    background: none !important;
+    font-size: 11pt;
+  }
+
+  .sidebar,
+  .topbar,
+  .tabbar,
+  .askbar-wrap,
+  .rail,
+  .toasts,
+  .skip-link,
+  .no-print,
+  dialog {
+    display: none !important;
+  }
+
+  .print-only {
+    display: revert !important;
+  }
+
+  .shell,
+  .shell.rail-open {
+    display: block !important;
+  }
+
+  .main {
+    padding: 0 !important;
+  }
+
+  .main-inner {
+    max-width: none !important;
+    gap: 12px !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .chip {
+    border: 1px solid currentColor;
+  }
+}

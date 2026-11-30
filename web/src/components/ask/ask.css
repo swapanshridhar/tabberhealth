@@ -1,0 +1,261 @@
+.convo {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.convo-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-5);
+}
+
+.convo-compact .convo-scroll {
+  padding: var(--s-4);
+}
+
+.scope-chip {
+  gap: 6px;
+  padding-left: 3px;
+}
+
+.convo-empty {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.suggest {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.suggest-btn {
+  min-height: var(--touch);
+  padding: var(--s-2) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--ink);
+  text-align: left;
+  font-weight: 500;
+}
+
+.suggest-btn:hover {
+  border-color: var(--accent-ring);
+  background: var(--accent-soft);
+}
+
+.msg {
+  max-width: 100%;
+}
+
+.msg-user {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-lg) var(--r-lg) var(--r-xs) var(--r-lg);
+  background: var(--accent-soft);
+  color: var(--ink);
+  white-space: pre-wrap;
+}
+
+.msg-bot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.msg-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  line-height: 1.6;
+  max-width: 68ch;
+}
+
+.msg-text ul,
+.msg-text ol {
+  margin: 0;
+  padding-left: 1.3em;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.msg-text strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.thinking {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--muted);
+}
+
+.num-unverified {
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  border-bottom: 2px dotted var(--warn-dot);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.num-yours {
+  border-bottom: 1px dotted var(--muted);
+}
+
+.num-guideline sup {
+  color: var(--muted);
+  font-size: 0.7em;
+}
+
+.cites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.cite {
+  font-size: var(--t-xs);
+}
+
+.ask-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.msg-meta {
+  gap: var(--s-2);
+}
+
+.how > summary {
+  font-size: var(--t-sm);
+  min-height: 32px;
+}
+
+.how-list {
+  margin: var(--s-1) 0 0;
+  padding-left: 1.4em;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  font-size: var(--t-sm);
+  color: var(--ink-2);
+}
+
+.how-list code {
+  color: var(--muted);
+  font-size: var(--t-xs);
+}
+
+.msg-actions {
+  gap: var(--s-2);
+}
+
+.composer {
+  padding: var(--s-3) var(--s-5) var(--s-5);
+  border-top: 1px solid var(--divider);
+  background: var(--reading);
+}
+
+.convo-compact .composer {
+  padding: var(--s-3) var(--s-4) var(--s-4);
+}
+
+.composer-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.composer-box:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.composer-box textarea {
+  width: 100%;
+  border: 0;
+  resize: none;
+  background: transparent;
+  color: var(--ink);
+  outline: none;
+  line-height: var(--lh);
+}
+
+.composer-foot {
+  flex-wrap: nowrap;
+}
+
+/* Private mode: which AI answers, what goes out, what was sent */
+.composer-ai {
+  margin-bottom: var(--s-2);
+}
+
+.send-preview .sent-box {
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  display: grid;
+  gap: var(--s-1);
+}
+
+.send-preview .sent-box p {
+  margin: 0;
+}
+
+.stays-list {
+  margin: 0;
+  padding-left: var(--s-5);
+  display: grid;
+  gap: 2px;
+}
+
+.sent-to > summary {
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--muted);
+  min-height: auto;
+}
+
+.sent-list {
+  margin: var(--s-2) 0 0;
+  padding-left: var(--s-5);
+  display: grid;
+  gap: var(--s-3);
+}
+
+.sent-list .label {
+  display: block;
+}
+
+.sent-text {
+  margin: 2px 0 0;
+  padding: var(--s-2) var(--s-3);
+  max-height: 220px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: var(--t-xs);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+}

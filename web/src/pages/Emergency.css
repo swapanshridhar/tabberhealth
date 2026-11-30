@@ -1,0 +1,412 @@
+.emg-private {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.emg-print {
+  display: flex;
+  justify-content: center;
+}
+
+/* ---------- wallet card (85.6 × 54 mm, front and back) ---------- */
+.wallet-pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-4);
+}
+
+.wallet {
+  width: 342px;
+  height: 216px; /* 85.6 × 54 at 4px/mm */
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+@media (max-width: 380px) {
+  .wallet {
+    width: 100%;
+    height: auto;
+    min-height: 200px;
+  }
+}
+
+.wallet-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wallet-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: var(--out-bg);
+  color: var(--out-fg);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.wallet-blood {
+  padding: 2px 10px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-sm);
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.wallet-name {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+.wallet-sub {
+  color: var(--muted);
+}
+
+.wallet-field {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.wallet-field > span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.wallet-field > strong {
+  font-weight: 600;
+}
+
+.wallet-allergy > strong {
+  color: var(--out-fg);
+}
+
+.wallet-contact {
+  display: block;
+}
+
+.wallet-foot {
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+/* ---------- full page ---------- */
+.a4 {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-8);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 600px) {
+  .a4 {
+    padding: var(--s-5) var(--s-4);
+  }
+}
+
+.a4-head {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  padding-bottom: var(--s-4);
+  border-bottom: 3px solid var(--ink);
+}
+
+.a4-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--out-fg);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.a4-name {
+  font-size: var(--t-4xl);
+  margin: 4px 0;
+}
+
+.a4-sub {
+  color: var(--ink-2);
+  font-size: var(--t-lg);
+}
+
+.a4-blood {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: var(--s-3);
+  border: 3px solid var(--ink);
+  border-radius: var(--r-md);
+}
+
+.a4-blood span {
+  font-size: var(--t-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.a4-blood strong {
+  font-size: var(--t-3xl);
+}
+
+.a4-sec h3 {
+  margin-bottom: var(--s-2);
+  font-size: var(--t-sm);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.a4-sec ul {
+  margin: 0;
+  padding-left: 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--t-lg);
+}
+
+.a4-sec p {
+  font-size: var(--t-lg);
+}
+
+.a4-allergy {
+  padding: var(--s-4);
+  border: 2px solid var(--out-line);
+  border-radius: var(--r-md);
+  background: var(--out-bg);
+  color: var(--out-fg);
+}
+
+.a4-allergy h3 {
+  color: var(--out-fg);
+}
+
+.a4-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-5);
+}
+
+.a4-foot {
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+/* ---------- print ---------- */
+@media print {
+  .emg-page {
+    gap: 0 !important;
+  }
+
+  .emg-print {
+    justify-content: flex-start;
+  }
+
+  .wallet-pair {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0;
+  }
+
+  .wallet {
+    width: 85.6mm;
+    height: 54mm;
+    padding: 3mm 3.5mm;
+    border: 0.3mm solid black;
+    border-radius: 3mm;
+    box-shadow: none;
+    background: white;
+    color: black;
+    font-size: 7pt;
+    gap: 1.2mm;
+  }
+
+  .wallet-front {
+    border-right-style: dashed;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .wallet-back {
+    border-left: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+
+  .wallet-name {
+    font-size: 11pt;
+  }
+
+  .wallet-field > span,
+  .wallet-sub,
+  .wallet-foot {
+    color: black;
+    font-size: 5.5pt;
+  }
+
+  .wallet-blood {
+    font-size: 10pt;
+    border-color: black;
+  }
+
+  .wallet-tag,
+  .wallet-allergy > strong {
+    background: none;
+    color: black;
+  }
+
+  .wallet-tag {
+    padding: 0;
+    font-size: 6pt;
+  }
+
+  .wallet-allergy > strong {
+    text-decoration: underline;
+  }
+
+  .a4 {
+    max-width: none;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: white;
+    color: black;
+  }
+
+  .a4-eyebrow,
+  .a4-sub,
+  .a4-sec h3,
+  .a4-foot,
+  .a4-allergy,
+  .a4-allergy h3 {
+    color: black;
+  }
+
+  .a4-head,
+  .a4-blood {
+    border-color: black;
+  }
+
+  .a4-allergy {
+    background: none;
+    border: 2pt solid black;
+  }
+}
+
+/* ---------- insurance ---------- */
+.a4-ins-pics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+}
+
+.a4-ins-pics img {
+  width: min(100%, 320px);
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+}
+
+@media print {
+  .a4 .ins-details dt {
+    color: black;
+  }
+
+  .a4-ins {
+    break-inside: avoid;
+  }
+
+  .a4-ins-pics img {
+    width: 60mm; /* a card is 85.6 mm: smaller, so front and back fit beside each other and the page stays one */
+  }
+}
+
+/* ---------- kept on this device, and opened with no connection ---------- */
+.emg-keep .switch {
+  align-items: flex-start;
+}
+
+.offline {
+  min-height: 100dvh;
+  background: var(--bg);
+}
+
+.offline-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: var(--s-4) clamp(16px, 3vw, 40px) 0;
+}
+
+.offline-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: var(--touch);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.offline-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offline-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: var(--touch);
+  color: var(--ink);
+  text-decoration: none;
+  border-left: 4px solid var(--person, var(--accent));
+}
+
+.offline-item:hover {
+  background: var(--surface-hover);
+}

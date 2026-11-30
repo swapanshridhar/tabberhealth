@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Web
+web/node_modules/
+web/dist/
+backend/tabberhealth/web/
+
+# Local data: never commit health data, backups or secrets
+data/
+backups/
+ollama/
+inbox/
+*.age
+.env
+.env.*
+secret.key
+
+.DS_Store

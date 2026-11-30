@@ -1,0 +1,226 @@
+/* How you feel: the check-in, the graph, pattern notes, support. Tokens only. */
+.faces {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--s-2);
+}
+
+.face {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: var(--s-2) var(--s-1);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.face .face-label {
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+.face.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.checkin-done {
+  display: flex;
+  gap: var(--s-3);
+  align-items: center;
+}
+
+.checkin-face {
+  font-size: 30px;
+}
+
+/* Two by two, so each scale has room for its buttons and the words at each end. */
+.checkin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5) var(--s-8);
+}
+
+.checkin .checkin-quick-save {
+  display: none;
+}
+@media (max-width: 600px) {
+  .checkin-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-4);
+  }
+  .checkin .checkin-quick-save {
+    display: inline-flex;
+  }
+}
+
+.scale-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  font-size: var(--t-xs);
+  color: var(--muted);
+}
+
+.scale {
+  display: flex;
+  gap: 4px;
+}
+
+.scale button {
+  flex: 1;
+  min-height: 40px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+.scale button.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+.chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+}
+
+.sym {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font: inherit;
+  font-size: var(--t-sm);
+  cursor: pointer;
+}
+
+.sym.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.sym-sev {
+  color: var(--muted);
+}
+
+.sym-add {
+  width: 160px;
+}
+
+.checkin-simple .faces {
+  gap: var(--s-3);
+}
+
+.checkin-simple .face {
+  font-size: 40px;
+  padding: var(--s-3) var(--s-1);
+}
+
+.checkin-simple .face-label {
+  font-size: var(--t-base);
+}
+
+/* the graph */
+.wb-chart .wb-label {
+  font-size: var(--t-xs);
+  font-weight: 600;
+  fill: var(--ink-2);
+}
+
+.wb-chart .wb-lab {
+  fill: var(--chart-axis);
+}
+
+.wb-chart .wb-sym {
+  fill: var(--chart-faint);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.wb-chart .wb-wear {
+  fill: var(--chart-faint);
+}
+
+.wb-chart .wb-cross {
+  stroke: var(--chart-axis);
+  stroke-dasharray: 3 3;
+}
+
+.wb-legend {
+  gap: var(--s-2);
+}
+
+.wb-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font: inherit;
+  font-size: var(--t-sm);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.wb-key.is-on {
+  color: var(--ink);
+  border-color: var(--ink-2);
+}
+
+.wb-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.wb-key:not(.is-on) .wb-swatch {
+  opacity: 0.35;
+}
+
+.pattern-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.pattern-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-3);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+
+.support-note {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.support-list {
+  margin: 0;
+  padding-left: var(--s-5);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.wb-chart .wb-day {
+  opacity: 0.35;
+}

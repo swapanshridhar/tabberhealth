@@ -1,0 +1,40 @@
+// The browser part of the deploy video: the setup wizard, as Sam Example, with a local Ollama.
+import { start } from './lib.mjs';
+const OUT = process.env.OUT ?? 'out';
+const URL = process.env.TABBERHEALTH_URL ?? 'http://localhost:8080';
+const r = await start(OUT, { zoom: 1.3 });
+const { page } = r;
+try {
+await page.goto(`${URL}/?setup=${process.env.SETUP_CODE}`);
+await r.caption('Open the link from the log. The setup code is already filled in.');
+await page.waitForTimeout(2200);
+await r.type(page.getByLabel('Your name'), 'Sam');
+await r.type(page.getByLabel('Email'), 'sam@example.com');
+await r.type(page.locator('input[type=password]').first(), 'a long made-up password', 25);
+await r.caption('Your own record: the name as labs print it, and your birth date.');
+await r.type(page.getByLabel('Full name as printed on reports'), 'Sam Example');
+await r.click(page.getByLabel('Birth date'), 200); await page.getByLabel('Birth date').fill('2001-09-14');
+await page.waitForTimeout(800);
+await r.click(page.getByRole('button', { name: 'Create my account' }), 1500);
+await r.caption('Connect an AI. TabberHealth finds the Ollama already running on this network.');
+await page.waitForTimeout(2500);
+await page.locator('select').nth(1).selectOption('qwen2.5:7b-instruct');
+await page.waitForTimeout(900);
+await r.caption('Test it: speed, tool calling, and answers in the right shape.');
+await r.click(page.getByRole('button', { name: 'Test', exact: true }), 300);
+await r.fast(() => page.getByText('Connected, and it answered').waitFor({ timeout: 120000 }));
+await page.waitForTimeout(1500);
+await r.caption('Then TabberHealth checks the model on made-up reports, so you know it reads them right.');
+await page.locator('.model-check').scrollIntoViewIfNeeded();
+await r.fast(() => page.locator('.model-check .banner').waitFor({ timeout: 300000 }), 10);
+await page.locator('.model-check .banner').scrollIntoViewIfNeeded();
+await page.waitForTimeout(3500);
+await r.click(page.getByRole('button', { name: 'Save and continue' }), 1500);
+await r.caption('Backups: encrypted every night with a passphrase you keep somewhere safe.');
+await r.type(page.locator('input[autocomplete="new-password"]').nth(0), 'four unrelated made-up words', 25);
+await r.type(page.locator('input[autocomplete="new-password"]').nth(1), 'four unrelated made-up words', 25);
+await r.click(page.getByRole('button', { name: 'Save and continue' }), 1500);
+await r.caption('Done. Next: add the made-up demo family to look around.');
+await page.waitForTimeout(3500);
+} catch (e) { await page.screenshot({ path: `${OUT}/fail.png` }); console.error('FAILED', e.message.split('\n')[0]); }
+await r.finish('deploy-b');

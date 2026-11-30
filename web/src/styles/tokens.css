@@ -1,0 +1,317 @@
+/*
+ * TabberHealth design tokens. The ONLY file in the app allowed to hold raw
+ * colour values (enforced by `npm run check:tokens`). Everything else uses
+ * var(--…). Light is the default; dark is a second block of the same names.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ground and surfaces */
+  --bg: #F7F8FA;
+  --surface: #FFFFFF;
+  --surface-2: #F5F6F9;
+  --surface-sunken: #F2F3F7;
+  --surface-hover: #F3F4F8;
+  --reading: #FFFFFF; /* plain white for reading screens (Ask, long text) */
+  --glass: rgba(255, 255, 255, 0.86);
+  --scrim: rgba(15, 17, 21, 0.42);
+  /* the camera screen is dark in every theme, like any viewfinder */
+  --viewfinder: #000000;
+  --on-viewfinder: #FFFFFF;
+  --viewfinder-soft: rgba(255, 255, 255, 0.16);
+  --viewfinder-glass: rgba(0, 0, 0, 0.55);
+
+  /* lines */
+  --border: #E6E8EE;
+  --border-strong: #DADDE5;
+  --divider: #EEF0F4;
+
+  /* text */
+  --ink: #0F1115;
+  --ink-2: #3A4150;
+  --muted: #5B6170;
+  --faint: #6B7180; /* still 4.5:1 on white */
+  --on-ink: #FFFFFF;
+
+  /* accent (violet) */
+  --accent: #6D3FC4;
+  --accent-hover: #5B32A8;
+  --accent-text: #6D3FC4;
+  --accent-soft: #F2EDFC;
+  --accent-ring: #E4DAF8;
+  --on-accent: #FFFFFF;
+  --focus: #6D3FC4;
+
+  /* the scan viewer: dark in both themes, as images are read on dark */
+  --viewer-bg: #0B0C0F;
+  --viewer-panel: #1C1F26;
+  --viewer-line: #2C303A;
+  --viewer-ink: #ECEEF2;
+  --viewer-dim: #A9AFBC;
+  --viewer-scrim: rgba(11, 12, 15, 0.72);
+
+
+  /* status: in range (teal-green), borderline (amber), out of range (coral) */
+  --ok-fg: #0F7A52;
+  --ok-bg: #E7F6EF;
+  --ok-line: #9ED8BF;
+  --ok-dot: #0F7A52;
+  --warn-fg: #7A4E00;
+  --warn-bg: #F6EAD2;
+  --warn-line: #E2C285;
+  --warn-dot: #A86B00;
+  --out-fg: #8A3A12;
+  --out-bg: #F7E0D3;
+  --out-line: #E8B49A;
+  --out-dot: #B4441A;
+  --info-fg: #3A4150;
+  --info-bg: #EEF0F4;
+
+  /* charts */
+  --chart-line: #3A4150;
+  --chart-grid: #EEF0F4;
+  --chart-axis: #8A90A0;
+  --chart-band: #E7F6EF;
+  --chart-band-edge: #BFE6D4;
+  --chart-target: #4F46E5;
+  --chart-before: #F2F3F7;
+  --chart-after: #F7F8FF;
+  --chart-pin: #6E4A86;
+  --chart-faint: #C9CDD6;
+  --chart-trend: #4F46E5;
+  /* series: feeling, energy, sleep, mood (validated categorical order; light steps) */
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --chart-zoom: rgba(79, 70, 229, 0.10);
+  --lane-1: #E0E3FF;
+  --lane-1-ink: #3730A3;
+  --lane-2: #EDE7F6;
+  --lane-2-ink: #4E2F63;
+  --lane-3: #E3F1F0;
+  --lane-3-ink: #115E59;
+  --lane-4: #F6EAD2;
+  --lane-4-ink: #6B4500;
+  --heat-none: #F5F6F9;
+
+  /* review page highlight */
+  --highlight: rgba(79, 70, 229, 0.16);
+  --highlight-edge: #4F46E5;
+
+  /* elevation */
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 4px 14px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 10px 30px rgba(16, 24, 40, 0.12), 0 0 0 4px rgba(79, 70, 229, 0.06);
+  --shadow-dialog: 0 24px 60px rgba(16, 24, 40, 0.22);
+
+  /* type */
+  --font: 'Geist Variable', 'Geist', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --t-xs: 12px;
+  --t-sm: 13px;
+  --t-base: 15px;
+  --t-md: 16px;
+  --t-lg: 17px;
+  --t-xl: 20px;
+  --t-2xl: 26px;
+  --t-3xl: 32px;
+  --t-4xl: 40px;
+  --t-hero: 56px;
+  --lh: 1.5;
+  --lh-tight: 1.15;
+
+  /* space (4px grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 28px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+
+  /* radius */
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 18px;
+  --r-pill: 999px;
+
+  /* sizes */
+  --touch: 44px;
+  --sidebar-w: 248px;
+  --rail-w: 380px;
+  --content-max: 1120px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 360ms;
+}
+
+/* Dark theme: same names, second block of values. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #0E1014;
+    --surface: #161920;
+    --surface-2: #1B1F27;
+    --surface-sunken: #12151B;
+    --surface-hover: #1F2430;
+    --reading: #161920;
+    --glass: rgba(22, 25, 32, 0.86);
+    --scrim: rgba(0, 0, 0, 0.6);
+    --border: #262B35;
+    --border-strong: #343A47;
+    --divider: #20242D;
+    --ink: #ECEEF2;
+    --ink-2: #C9CDD6;
+    --muted: #A0A6B3;
+    --faint: #8F96A3;
+    --on-ink: #0E1014;
+    --accent: #7C52D6;
+    --accent-hover: #8E68E0;
+    --accent-text: #C4ADF5;
+    --accent-soft: #2A2145;
+    --accent-ring: #3D2F66;
+    --on-accent: #FFFFFF;
+    --focus: #C4ADF5;
+    --ok-fg: #6FD9AA;
+    --ok-bg: #12342A;
+    --ok-line: #23614A;
+    --ok-dot: #6FD9AA;
+    --warn-fg: #F2C46B;
+    --warn-bg: #3A2C10;
+    --warn-line: #6B5220;
+    --warn-dot: #F2C46B;
+    --out-fg: #F6AD8C;
+    --out-bg: #40221A;
+    --out-line: #74402D;
+    --out-dot: #F6AD8C;
+    --info-fg: #C9CDD6;
+    --info-bg: #20242D;
+    --chart-line: #C9CDD6;
+    --chart-grid: #20242D;
+    --chart-axis: #8F96A3;
+    --chart-band: #12342A;
+    --chart-band-edge: #23614A;
+    --chart-target: #ABA6FF;
+    --chart-before: #1B1F27;
+    --chart-after: #1A1B2E;
+    --chart-pin: #C9A6E4;
+    --chart-faint: #4A5160;
+    --chart-trend: #ABA6FF;
+    /* series: the same hues stepped for the dark surface (validated) */
+    --series-1: #3987e5;
+    --series-2: #d95926;
+    --series-3: #199e70;
+    --series-4: #c98500;
+    --chart-zoom: rgba(171, 166, 255, 0.14);
+    --lane-1: #2A2A55;
+    --lane-1-ink: #D2CFFF;
+    --lane-2: #32253F;
+    --lane-2-ink: #E3CCF2;
+    --lane-3: #163733;
+    --lane-3-ink: #A6E3DA;
+    --lane-4: #3A2C10;
+    --lane-4-ink: #F2C46B;
+    --heat-none: #1B1F27;
+    --highlight: rgba(171, 166, 255, 0.22);
+    --highlight-edge: #ABA6FF;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(171, 166, 255, 0.08);
+    --shadow-dialog: 0 24px 60px rgba(0, 0, 0, 0.6);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0E1014;
+  --surface: #161920;
+  --surface-2: #1B1F27;
+  --surface-sunken: #12151B;
+  --surface-hover: #1F2430;
+  --reading: #161920;
+  --glass: rgba(22, 25, 32, 0.86);
+  --scrim: rgba(0, 0, 0, 0.6);
+  --border: #262B35;
+  --border-strong: #343A47;
+  --divider: #20242D;
+  --ink: #ECEEF2;
+  --ink-2: #C9CDD6;
+  --muted: #A0A6B3;
+  --faint: #8F96A3;
+  --on-ink: #0E1014;
+  --accent: #7C52D6;
+  --accent-hover: #8E68E0;
+  --accent-text: #C4ADF5;
+  --accent-soft: #2A2145;
+  --accent-ring: #3D2F66;
+  --on-accent: #FFFFFF;
+  --focus: #C4ADF5;
+  --ok-fg: #6FD9AA;
+  --ok-bg: #12342A;
+  --ok-line: #23614A;
+  --ok-dot: #6FD9AA;
+  --warn-fg: #F2C46B;
+  --warn-bg: #3A2C10;
+  --warn-line: #6B5220;
+  --warn-dot: #F2C46B;
+  --out-fg: #F6AD8C;
+  --out-bg: #40221A;
+  --out-line: #74402D;
+  --out-dot: #F6AD8C;
+  --info-fg: #C9CDD6;
+  --info-bg: #20242D;
+  --chart-line: #C9CDD6;
+  --chart-grid: #20242D;
+  --chart-axis: #8F96A3;
+  --chart-band: #12342A;
+  --chart-band-edge: #23614A;
+  --chart-target: #ABA6FF;
+  --chart-before: #1B1F27;
+  --chart-after: #1A1B2E;
+  --chart-pin: #C9A6E4;
+  --chart-faint: #4A5160;
+  --chart-trend: #ABA6FF;
+  /* series: the same hues stepped for the dark surface (validated) */
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+  --chart-zoom: rgba(171, 166, 255, 0.14);
+  --lane-1: #2A2A55;
+  --lane-1-ink: #D2CFFF;
+  --lane-2: #32253F;
+  --lane-2-ink: #E3CCF2;
+  --lane-3: #163733;
+  --lane-3-ink: #A6E3DA;
+  --lane-4: #3A2C10;
+  --lane-4-ink: #F2C46B;
+  --heat-none: #1B1F27;
+  --highlight: rgba(171, 166, 255, 0.22);
+  --highlight-edge: #ABA6FF;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(171, 166, 255, 0.08);
+  --shadow-dialog: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Simple mode: larger type and targets for parents. */
+:root[data-simple='true'] {
+  --t-base: 19px;
+  --t-md: 20px;
+  --t-lg: 22px;
+  --t-xl: 26px;
+  --t-2xl: 32px;
+  --t-3xl: 38px;
+  --touch: 60px;
+}

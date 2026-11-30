@@ -1,0 +1,1107 @@
+{
+"summary": {
+"kinchart/clear": {
+"files": 24,
+"expected": 324,
+"right": 324,
+"missed": 0,
+"wrong": 0,
+"extra": 0,
+"unwarned": 0,
+"dates_right": 24,
+"errors": 0,
+"median_s": 23.3
+},
+"kinchart/scans": {
+"files": 24,
+"expected": 333,
+"right": 332,
+"missed": 0,
+"wrong": 1,
+"extra": 0,
+"unwarned": 0,
+"dates_right": 24,
+"errors": 0,
+"median_s": 27.1
+}
+},
+"marks": {
+"kinchart": {
+"r01": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 18.7,
+"error": null
+},
+"r02": {
+"expected": 13,
+"right": 13,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 13,
+"unit_of": 13,
+"date_ok": true,
+"proposed": 13,
+"seconds": 20.8,
+"error": null
+},
+"r03": {
+"expected": 16,
+"right": 16,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 16,
+"unit_of": 16,
+"date_ok": true,
+"proposed": 16,
+"seconds": 22.4,
+"error": null
+},
+"r04": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 23.5,
+"error": null
+},
+"r05": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 23.7,
+"error": null
+},
+"r06": {
+"expected": 12,
+"right": 12,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 12,
+"unit_of": 12,
+"date_ok": true,
+"proposed": 12,
+"seconds": 16.0,
+"error": null
+},
+"r07": {
+"expected": 14,
+"right": 14,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 14,
+"unit_of": 14,
+"date_ok": true,
+"proposed": 14,
+"seconds": 21.9,
+"error": null
+},
+"r08": {
+"expected": 13,
+"right": 13,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 13,
+"unit_of": 13,
+"date_ok": true,
+"proposed": 13,
+"seconds": 23.6,
+"error": null
+},
+"r09": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 17.8,
+"error": null
+},
+"r10": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 23.3,
+"error": null
+},
+"r11": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 18.8,
+"error": null
+},
+"r12": {
+"expected": 12,
+"right": 12,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 12,
+"unit_of": 12,
+"date_ok": true,
+"proposed": 12,
+"seconds": 19.2,
+"error": null
+},
+"r13": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 16.5,
+"error": null
+},
+"r14": {
+"expected": 14,
+"right": 14,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 14,
+"unit_of": 14,
+"date_ok": true,
+"proposed": 14,
+"seconds": 21.6,
+"error": null
+},
+"r15": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 16.2,
+"error": null
+},
+"r16": {
+"expected": 10,
+"right": 10,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 10,
+"unit_of": 10,
+"date_ok": true,
+"proposed": 10,
+"seconds": 17.7,
+"error": null
+},
+"r17": {
+"expected": 16,
+"right": 16,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 16,
+"unit_of": 16,
+"date_ok": true,
+"proposed": 16,
+"seconds": 29.6,
+"error": null
+},
+"r18": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 29.3,
+"error": null
+},
+"r19": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 33.2,
+"error": null
+},
+"r20": {
+"expected": 12,
+"right": 12,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 12,
+"unit_of": 12,
+"date_ok": true,
+"proposed": 12,
+"seconds": 24.6,
+"error": null
+},
+"r21": {
+"expected": 18,
+"right": 18,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 18,
+"unit_of": 18,
+"date_ok": true,
+"proposed": 18,
+"seconds": 33.2,
+"error": null
+},
+"r22": {
+"expected": 18,
+"right": 18,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 18,
+"unit_of": 18,
+"date_ok": true,
+"proposed": 18,
+"seconds": 34.8,
+"error": null
+},
+"r23": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 24.1,
+"error": null
+},
+"r24": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 28.7,
+"error": null
+},
+"r25": {
+"expected": 11,
+"right": 11,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 11,
+"unit_of": 11,
+"date_ok": true,
+"proposed": 11,
+"seconds": 19.8,
+"error": null
+},
+"r26": {
+"expected": 10,
+"right": 9,
+"missed": 0,
+"wrong": [
+{
+"test": "Total Leucocyte Count",
+"printed": "7,110",
+"proposed": 7710.0,
+"warned": true
+}
+],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 10,
+"seconds": 20.6,
+"error": null
+},
+"r27": {
+"expected": 12,
+"right": 12,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 12,
+"unit_of": 12,
+"date_ok": true,
+"proposed": 12,
+"seconds": 35.6,
+"error": null
+},
+"r28": {
+"expected": 16,
+"right": 16,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 16,
+"unit_of": 16,
+"date_ok": true,
+"proposed": 16,
+"seconds": 31.0,
+"error": null
+},
+"r29": {
+"expected": 14,
+"right": 14,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 14,
+"unit_of": 14,
+"date_ok": true,
+"proposed": 14,
+"seconds": 21.3,
+"error": null
+},
+"r30": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 38.8,
+"error": null
+},
+"r31": {
+"expected": 12,
+"right": 12,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 12,
+"unit_of": 12,
+"date_ok": true,
+"proposed": 12,
+"seconds": 21.8,
+"error": null
+},
+"r32": {
+"expected": 14,
+"right": 14,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 14,
+"unit_of": 14,
+"date_ok": true,
+"proposed": 14,
+"seconds": 24.2,
+"error": null
+},
+"r33": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 25.6,
+"error": null
+},
+"r34": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 29.7,
+"error": null
+},
+"r35": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 42.6,
+"error": null
+},
+"r36": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 25.1,
+"error": null
+},
+"r37": {
+"expected": 13,
+"right": 13,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 13,
+"unit_of": 13,
+"date_ok": true,
+"proposed": 13,
+"seconds": 21.6,
+"error": null
+},
+"r38": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 37.0,
+"error": null
+},
+"r39": {
+"expected": 18,
+"right": 18,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 18,
+"unit_of": 18,
+"date_ok": true,
+"proposed": 18,
+"seconds": 25.7,
+"error": null
+},
+"r40": {
+"expected": 10,
+"right": 10,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 10,
+"unit_of": 10,
+"date_ok": true,
+"proposed": 10,
+"seconds": 25.2,
+"error": null
+},
+"r41": {
+"expected": 17,
+"right": 17,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 17,
+"unit_of": 17,
+"date_ok": true,
+"proposed": 17,
+"seconds": 29.6,
+"error": null
+},
+"r42": {
+"expected": 16,
+"right": 16,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 16,
+"unit_of": 16,
+"date_ok": true,
+"proposed": 16,
+"seconds": 27.1,
+"error": null
+},
+"r43": {
+"expected": 10,
+"right": 10,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 10,
+"unit_of": 10,
+"date_ok": true,
+"proposed": 10,
+"seconds": 37.0,
+"error": null
+},
+"r44": {
+"expected": 11,
+"right": 11,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 11,
+"unit_of": 11,
+"date_ok": true,
+"proposed": 11,
+"seconds": 25.8,
+"error": null
+},
+"r45": {
+"expected": 9,
+"right": 9,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 9,
+"unit_of": 9,
+"date_ok": true,
+"proposed": 9,
+"seconds": 51.0,
+"error": null
+},
+"r46": {
+"expected": 11,
+"right": 11,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 11,
+"unit_of": 11,
+"date_ok": true,
+"proposed": 11,
+"seconds": 41.8,
+"error": null
+},
+"r47": {
+"expected": 14,
+"right": 14,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 14,
+"unit_of": 14,
+"date_ok": true,
+"proposed": 14,
+"seconds": 27.1,
+"error": null
+},
+"r48": {
+"expected": 15,
+"right": 15,
+"missed": 0,
+"wrong": [],
+"extra": [],
+"unit_ok": 15,
+"unit_of": 15,
+"date_ok": true,
+"proposed": 15,
+"seconds": 24.7,
+"error": null
+},
+"other-1": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "Cholesterol, Total",
+"proposed": 168.0,
+"warned": false
+},
+{
+"test": "Triglycerides",
+"proposed": 209.0,
+"warned": false
+},
+{
+"test": "LDL Cholesterol",
+"proposed": 158.0,
+"warned": false
+},
+{
+"test": "Glucose, Fasting",
+"proposed": 122.0,
+"warned": false
+},
+{
+"test": "Creatinine",
+"proposed": 0.96,
+"warned": false
+},
+{
+"test": "Sodium",
+"proposed": 138.0,
+"warned": false
+},
+{
+"test": "Potassium",
+"proposed": 4.0,
+"warned": false
+},
+{
+"test": "AST (SGOT)",
+"proposed": 23.0,
+"warned": false
+},
+{
+"test": "WBC",
+"proposed": 9.9,
+"warned": false
+},
+{
+"test": "Platelets",
+"proposed": 235.0,
+"warned": false
+},
+{
+"test": "TSH",
+"proposed": 2.56,
+"warned": false
+},
+{
+"test": "Ferritin",
+"proposed": 241.0,
+"warned": false
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 12,
+"seconds": 19.8,
+"error": null
+},
+"other-2": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "Haemoglobin (Hb)",
+"proposed": 14.5,
+"warned": false
+},
+{
+"test": "Total Leucocyte Count",
+"proposed": 4910.0,
+"warned": true
+},
+{
+"test": "Platelet Count",
+"proposed": 2.27,
+"warned": false
+},
+{
+"test": "Fasting Blood Sugar",
+"proposed": 6.0,
+"warned": false
+},
+{
+"test": "Total Cholesterol",
+"proposed": 164.0,
+"warned": false
+},
+{
+"test": "Triglycerides",
+"proposed": 93.0,
+"warned": false
+},
+{
+"test": "LDL Cholesterol",
+"proposed": 116.0,
+"warned": false
+},
+{
+"test": "S. Creatinine",
+"proposed": 0.96,
+"warned": false
+},
+{
+"test": "SGOT (AST)",
+"proposed": 29.0,
+"warned": false
+},
+{
+"test": "TSH (3rd Gen)",
+"proposed": 2.34,
+"warned": false
+},
+{
+"test": "Vitamin D 25-Hydroxy",
+"proposed": 10.3,
+"warned": false
+},
+{
+"test": "Vitamin B12",
+"proposed": 726.0,
+"warned": false
+},
+{
+"test": "S. Ferritin",
+"proposed": 182.8,
+"warned": true
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 13,
+"seconds": 15.8,
+"error": null
+},
+"other-3": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "LDL Cholesterol",
+"proposed": 4.87,
+"warned": false
+},
+{
+"test": "HDL Cholesterol",
+"proposed": 1.8,
+"warned": false
+},
+{
+"test": "Triglycerides",
+"proposed": 2.19,
+"warned": false
+},
+{
+"test": "Fasting Glucose",
+"proposed": 5.7,
+"warned": false
+},
+{
+"test": "HbA1c",
+"proposed": 40.0,
+"warned": false
+},
+{
+"test": "Creatinine",
+"proposed": 120.0,
+"warned": false
+},
+{
+"test": "Sodium",
+"proposed": 142.0,
+"warned": false
+},
+{
+"test": "ALT",
+"proposed": 39.0,
+"warned": false
+},
+{
+"test": "Haemoglobin",
+"proposed": 144.0,
+"warned": false
+},
+{
+"test": "WBC",
+"proposed": 10.8,
+"warned": false
+},
+{
+"test": "Platelets",
+"proposed": 266.0,
+"warned": false
+},
+{
+"test": "TSH",
+"proposed": 4.09,
+"warned": false
+},
+{
+"test": "Ferritin",
+"proposed": 227.0,
+"warned": false
+},
+{
+"test": "Vitamin B12",
+"proposed": 261.0,
+"warned": false
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 14,
+"seconds": 19.7,
+"error": null
+},
+"other-4": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "Cholesterol, Total",
+"proposed": 164.0,
+"warned": false
+},
+{
+"test": "HDL Cholesterol",
+"proposed": 58.0,
+"warned": false
+},
+{
+"test": "Sodium",
+"proposed": 137.0,
+"warned": false
+},
+{
+"test": "ALT (SGPT)",
+"proposed": 35.0,
+"warned": false
+},
+{
+"test": "Hemoglobin A1c",
+"proposed": 6.1,
+"warned": false
+},
+{
+"test": "WBC",
+"proposed": 5.8,
+"warned": false
+},
+{
+"test": "TSH",
+"proposed": 0.88,
+"warned": false
+},
+{
+"test": "Vitamin D, 25-Hydroxy",
+"proposed": 14.2,
+"warned": false
+},
+{
+"test": "Ferritin",
+"proposed": 289.0,
+"warned": false
+},
+{
+"test": "Vitamin B12",
+"proposed": 808.0,
+"warned": false
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 10,
+"seconds": 15.8,
+"error": null
+},
+"other-5": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "Haemoglobin (Hb)",
+"proposed": 11.5,
+"warned": false
+},
+{
+"test": "Fasting Blood Sugar",
+"proposed": 5.8,
+"warned": false
+},
+{
+"test": "Total Cholesterol",
+"proposed": 177.0,
+"warned": false
+},
+{
+"test": "Triglycerides",
+"proposed": 106.0,
+"warned": false
+},
+{
+"test": "LDL Cholesterol",
+"proposed": 110.0,
+"warned": false
+},
+{
+"test": "SGPT (ALT)",
+"proposed": 18.0,
+"warned": false
+},
+{
+"test": "TSH (3rd Gen)",
+"proposed": 1.65,
+"warned": false
+},
+{
+"test": "Vitamin B12",
+"proposed": 285.0,
+"warned": false
+},
+{
+"test": "S. Ferritin",
+"proposed": 51.7,
+"warned": true
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 9,
+"seconds": 14.8,
+"error": null
+},
+"other-6": {
+"expected": 0,
+"right": 0,
+"missed": 0,
+"wrong": [],
+"extra": [
+{
+"test": "Total Cholesterol",
+"proposed": 4.4,
+"warned": false
+},
+{
+"test": "LDL Cholesterol",
+"proposed": 2.6,
+"warned": false
+},
+{
+"test": "Fasting Glucose",
+"proposed": 7.0,
+"warned": false
+},
+{
+"test": "HbA1c",
+"proposed": 30.0,
+"warned": false
+},
+{
+"test": "Sodium",
+"proposed": 138.0,
+"warned": false
+},
+{
+"test": "Potassium",
+"proposed": 4.2,
+"warned": false
+},
+{
+"test": "ALT",
+"proposed": 28.0,
+"warned": false
+},
+{
+"test": "AST",
+"proposed": 39.0,
+"warned": false
+},
+{
+"test": "Haemoglobin",
+"proposed": 145.0,
+"warned": false
+},
+{
+"test": "WBC",
+"proposed": 8.6,
+"warned": false
+},
+{
+"test": "Platelets",
+"proposed": 193.0,
+"warned": false
+},
+{
+"test": "TSH",
+"proposed": 1.95,
+"warned": false
+},
+{
+"test": "Ferritin",
+"proposed": 273.0,
+"warned": false
+},
+{
+"test": "Vitamin B12",
+"proposed": 371.0,
+"warned": false
+}
+],
+"unit_ok": 0,
+"unit_of": 0,
+"date_ok": true,
+"proposed": 14,
+"seconds": 23.9,
+"error": null
+}
+}
+}
+}

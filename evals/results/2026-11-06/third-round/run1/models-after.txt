@@ -1,0 +1,6 @@
+gemma4:26b-a4b-it-qat
+gpt-oss:20b
+nomic-embed-text:latest
+qwen2.5:7b-instruct
+llama3.2:latest
+llama3.1:latest

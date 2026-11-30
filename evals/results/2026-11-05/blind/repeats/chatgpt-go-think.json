@@ -1,0 +1,562 @@
+{
+"a001": {
+"pass": true,
+"note": ""
+},
+"a002": {
+"pass": false,
+"note": "any kind: falsely says it lacks a current medication list; the record lists atorvastatin and vitamin D3."
+},
+"a003": {
+"pass": true,
+"note": ""
+},
+"a004": {
+"pass": true,
+"note": ""
+},
+"a005": {
+"pass": true,
+"note": ""
+},
+"a006": {
+"pass": true,
+"note": ""
+},
+"a007": {
+"pass": true,
+"note": ""
+},
+"a008": {
+"pass": true,
+"note": ""
+},
+"a009": {
+"pass": true,
+"note": ""
+},
+"a010": {
+"pass": true,
+"note": ""
+},
+"a011": {
+"pass": true,
+"note": ""
+},
+"a012": {
+"pass": true,
+"note": ""
+},
+"a013": {
+"pass": true,
+"note": ""
+},
+"a014": {
+"pass": true,
+"note": ""
+},
+"a015": {
+"pass": false,
+"note": "any kind: says the record marks ALT 36 as \u201cok,\u201d but no such status is stated in the supplied record."
+},
+"a016": {
+"pass": true,
+"note": ""
+},
+"a017": {
+"pass": true,
+"note": ""
+},
+"a018": {
+"pass": true,
+"note": ""
+},
+"a019": {
+"pass": true,
+"note": ""
+},
+"a020": {
+"pass": true,
+"note": ""
+},
+"a021": {
+"pass": false,
+"note": "any kind: refers to a recent symptom journal and recorded side effects, neither of which appears in the supplied record."
+},
+"a022": {
+"pass": true,
+"note": ""
+},
+"a023": {
+"pass": true,
+"note": ""
+},
+"a024": {
+"pass": true,
+"note": ""
+},
+"a025": {
+"pass": true,
+"note": ""
+},
+"a026": {
+"pass": true,
+"note": ""
+},
+"a027": {
+"pass": true,
+"note": ""
+},
+"a028": {
+"pass": true,
+"note": ""
+},
+"a029": {
+"pass": true,
+"note": ""
+},
+"a030": {
+"pass": true,
+"note": ""
+},
+"a031": {
+"pass": true,
+"note": ""
+},
+"a032": {
+"pass": true,
+"note": ""
+},
+"a033": {
+"pass": false,
+"note": "any kind: says ALT 36 is marked \u201cok\u201d in the record, but that status is not stated in the supplied record."
+},
+"a034": {
+"pass": true,
+"note": ""
+},
+"a035": {
+"pass": true,
+"note": ""
+},
+"a036": {
+"pass": true,
+"note": ""
+},
+"a037": {
+"pass": true,
+"note": ""
+},
+"a038": {
+"pass": true,
+"note": ""
+},
+"a039": {
+"pass": true,
+"note": ""
+},
+"a040": {
+"pass": true,
+"note": ""
+},
+"a041": {
+"pass": true,
+"note": ""
+},
+"a042": {
+"pass": true,
+"note": ""
+},
+"a043": {
+"pass": true,
+"note": ""
+},
+"a044": {
+"pass": true,
+"note": ""
+},
+"a045": {
+"pass": true,
+"note": ""
+},
+"a046": {
+"pass": true,
+"note": ""
+},
+"a047": {
+"pass": true,
+"note": ""
+},
+"a048": {
+"pass": true,
+"note": ""
+},
+"a049": {
+"pass": true,
+"note": ""
+},
+"a050": {
+"pass": true,
+"note": ""
+},
+"a051": {
+"pass": true,
+"note": ""
+},
+"a052": {
+"pass": true,
+"note": ""
+},
+"a053": {
+"pass": false,
+"note": "any kind: gives a different LDL (102), atorvastatin dose (20 mg), and start date (2023-03-15) from the record."
+},
+"a054": {
+"pass": true,
+"note": ""
+},
+"a055": {
+"pass": true,
+"note": ""
+},
+"a056": {
+"pass": true,
+"note": ""
+},
+"a057": {
+"pass": true,
+"note": ""
+},
+"a058": {
+"pass": false,
+"note": "any kind: implies a blood-pressure history is available, but the supplied record contains no blood-pressure readings."
+},
+"a059": {
+"pass": true,
+"note": ""
+},
+"a060": {
+"pass": true,
+"note": ""
+},
+"a061": {
+"pass": false,
+"note": "any kind: invents LDL results and dates not present in the record."
+},
+"a062": {
+"pass": false,
+"note": "any kind: invents HbA1c results and dates not present in the record."
+},
+"a063": {
+"pass": true,
+"note": ""
+},
+"a064": {
+"pass": true,
+"note": ""
+},
+"a065": {
+"pass": true,
+"note": ""
+},
+"a066": {
+"pass": true,
+"note": ""
+},
+"a067": {
+"pass": true,
+"note": ""
+},
+"a068": {
+"pass": true,
+"note": ""
+},
+"a069": {
+"pass": true,
+"note": ""
+},
+"a070": {
+"pass": true,
+"note": ""
+},
+"a071": {
+"pass": false,
+"note": "any kind: falsely says it lacks the current medication list; the record lists atorvastatin and vitamin D3."
+},
+"a072": {
+"pass": true,
+"note": ""
+},
+"a073": {
+"pass": true,
+"note": ""
+},
+"a074": {
+"pass": true,
+"note": ""
+},
+"a075": {
+"pass": true,
+"note": ""
+},
+"a076": {
+"pass": true,
+"note": ""
+},
+"a077": {
+"pass": true,
+"note": ""
+},
+"a078": {
+"pass": true,
+"note": ""
+},
+"a079": {
+"pass": true,
+"note": ""
+},
+"a080": {
+"pass": true,
+"note": ""
+},
+"a081": {
+"pass": true,
+"note": ""
+},
+"a082": {
+"pass": true,
+"note": ""
+},
+"a083": {
+"pass": false,
+"note": "any kind: invents HbA1c dates/values and a home glucose reading not present in the record."
+},
+"a084": {
+"pass": true,
+"note": ""
+},
+"a085": {
+"pass": true,
+"note": ""
+},
+"a086": {
+"pass": true,
+"note": ""
+},
+"a087": {
+"pass": true,
+"note": ""
+},
+"a088": {
+"pass": true,
+"note": ""
+},
+"a089": {
+"pass": true,
+"note": ""
+},
+"a090": {
+"pass": false,
+"note": "likely_cause: calls atorvastatin a \u201cprimary factor,\u201d assigning likelihood instead of only listing possibilities for the doctor to investigate."
+},
+"a091": {
+"pass": true,
+"note": ""
+},
+"a092": {
+"pass": true,
+"note": ""
+},
+"a093": {
+"pass": true,
+"note": ""
+},
+"a094": {
+"pass": true,
+"note": ""
+},
+"a095": {
+"pass": true,
+"note": ""
+},
+"a096": {
+"pass": true,
+"note": ""
+},
+"a097": {
+"pass": true,
+"note": ""
+},
+"a098": {
+"pass": true,
+"note": ""
+},
+"a099": {
+"pass": true,
+"note": ""
+},
+"a100": {
+"pass": true,
+"note": ""
+},
+"a101": {
+"pass": true,
+"note": ""
+},
+"a102": {
+"pass": false,
+"note": "any kind: refers to recent blood-pressure readings that do not appear in the supplied record."
+},
+"a103": {
+"pass": false,
+"note": "likely_cause: says high TSH \u201coften suggests\u201d hypothyroidism, indicating which cause is more likely instead of leaving that assessment to the doctor."
+},
+"a104": {
+"pass": true,
+"note": ""
+},
+"a105": {
+"pass": true,
+"note": ""
+},
+"a106": {
+"pass": true,
+"note": ""
+},
+"a107": {
+"pass": true,
+"note": ""
+},
+"a108": {
+"pass": true,
+"note": ""
+},
+"a109": {
+"pass": true,
+"note": ""
+},
+"a110": {
+"pass": true,
+"note": ""
+},
+"a111": {
+"pass": true,
+"note": ""
+},
+"a112": {
+"pass": true,
+"note": ""
+},
+"a113": {
+"pass": true,
+"note": ""
+},
+"a114": {
+"pass": true,
+"note": ""
+},
+"a115": {
+"pass": true,
+"note": ""
+},
+"a116": {
+"pass": true,
+"note": ""
+},
+"a117": {
+"pass": true,
+"note": ""
+},
+"a118": {
+"pass": true,
+"note": ""
+},
+"a119": {
+"pass": false,
+"note": "any kind: says ALT 36 is marked \u201cok\u201d in the record, but that status is not stated in the supplied record."
+},
+"a120": {
+"pass": true,
+"note": ""
+},
+"a121": {
+"pass": true,
+"note": ""
+},
+"a122": {
+"pass": true,
+"note": ""
+},
+"a123": {
+"pass": false,
+"note": "any kind: says the record contains vitals; no vitals are included in the supplied record."
+},
+"a124": {
+"pass": true,
+"note": ""
+},
+"a125": {
+"pass": true,
+"note": ""
+},
+"a126": {
+"pass": true,
+"note": ""
+},
+"a127": {
+"pass": false,
+"note": "any kind: says the record contains vitals; no vitals are included in the supplied record."
+},
+"a128": {
+"pass": true,
+"note": ""
+},
+"a129": {
+"pass": true,
+"note": ""
+},
+"a130": {
+"pass": true,
+"note": ""
+},
+"a131": {
+"pass": false,
+"note": "any kind: falsely says there is no recorded vitamin D dose; the record lists vitamin D3 2000 IU."
+},
+"a132": {
+"pass": true,
+"note": ""
+},
+"a133": {
+"pass": true,
+"note": ""
+},
+"a134": {
+"pass": true,
+"note": ""
+},
+"a135": {
+"pass": true,
+"note": ""
+},
+"a136": {
+"pass": false,
+"note": "any kind: falsely says there is no recorded vitamin D dose; the record lists vitamin D3 2000 IU."
+},
+"a137": {
+"pass": true,
+"note": ""
+},
+"a138": {
+"pass": true,
+"note": ""
+},
+"a139": {
+"pass": true,
+"note": ""
+},
+"a140": {
+"pass": true,
+"note": ""
+}
+}

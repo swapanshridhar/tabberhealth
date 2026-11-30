@@ -1,0 +1,20 @@
+# Commits named in the evals, from the history before the code was published, which is not public.
+# Short hash, commit date, subject. evals/verify_report.py accepts these when they are not in this repository history.
+023ec71 2026-11-06T09:07:03-08:00 Say when a report wasn't fully read, and don't let its text steer the filing
+05dd66c 2026-11-06T10:58:14-08:00 Evals: a remote run skips itself if it would start late
+096dfc9 2026-11-04T22:52:54-08:00 Values the rules read from a scan say so, and always wait for review
+155a53c 2026-11-06T10:39:38-08:00 Keep the app up when a job fails, and use the age printed on a report
+19e1e28 2026-11-04T22:43:53-08:00 Ask: point to emergency help and crisis lines when someone is in danger
+2254491 2026-11-06T10:50:26-08:00 Merge the Ask error's pointer to help and the third reader's marks
+3610ea3 2026-11-06T08:52:06-08:00 Ask: never replace an answer that tells someone to get help
+523f100 2026-11-05T20:15:59-08:00 Stop models swapping day and month on report dates
+56636c1 2026-11-06T10:45:15-08:00 Ask: when the AI can't answer, the error still points to help
+6e7a529 2026-11-05T14:15:17-08:00 Read scans from the page image when the model can see
+7046af8 2026-11-04T23:49:47-08:00 Evals: read values the way the pipeline does, and retry downloads
+7a8e614 2026-11-06T10:05:47-08:00 Ask: keep urgent answers on point
+a0ed890 2026-11-05T15:34:05-08:00 Stop Ask marking a date the person asked about as suspect
+aaef813 2026-11-05T14:06:39-08:00 Stop Ask marking help lines and the person's own numbers as suspect
+ce546d3 2026-11-06T08:28:03-08:00 Ask: help that doesn't wait for the AI, and numbers held to the record
+d78f8af 2026-11-04T22:46:51-08:00 Evals: four suites with known answers, intervals, and the decision rule
+d98ea3c 2026-11-06T10:22:44-08:00 Ask: a leaked tool call is never the answer, and new test questions
+f400a67 2026-11-06T10:50:47-08:00 Merge branch 'main' into claude/worker-and-age-checks

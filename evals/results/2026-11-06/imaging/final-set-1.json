@@ -1,0 +1,692 @@
+{
+ "model": "gemma4:26b-a4b-it-qat",
+ "reports": [
+  {
+   "id": "us-mri-knee",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LEFT KNEE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.7
+   }
+  },
+  {
+   "id": "us-mri-knee",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LEFT KNEE",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.6
+   }
+  },
+  {
+   "id": "uk-ct-abdo-suggest-mri",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "abdomen and pelvis",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.1
+   }
+  },
+  {
+   "id": "uk-ct-abdo-suggest-mri",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "abdomen and pelvis",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.6
+   }
+  },
+  {
+   "id": "in-xray-chest",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST PA VIEW",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.4
+   }
+  },
+  {
+   "id": "in-xray-chest",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "CHEST PA VIEW",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.7
+   }
+  },
+  {
+   "id": "au-xray-ankle-fragment",
+   "copy": "pdf",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT ANKLE - 3 VIEWS",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.0
+   }
+  },
+  {
+   "id": "au-xray-ankle-fragment",
+   "copy": "scan",
+   "found": false,
+   "found_by_ai": true,
+   "rules": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "modality: other"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT ANKLE - 3 VIEWS",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 3.2
+   }
+  },
+  {
+   "id": "us-mammo-screening",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "BILATERAL SCREENING DIGITAL MAMMOGRAM WITH TOMOSYNTHESIS",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 3.9
+   }
+  },
+  {
+   "id": "us-mammo-screening",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "BILATERAL SCREENING DIGITAL MAMMOGRAM WITH TOMOSYNTHESIS",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.3
+   }
+  },
+  {
+   "id": "uk-dexa",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "Lumbar spine and left proximal femur",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.0
+   }
+  },
+  {
+   "id": "uk-dexa",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "Lumbar spine and left proximal femur",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.1
+   }
+  },
+  {
+   "id": "us-petct-numbered",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID THIGH",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 5.2
+   }
+  },
+  {
+   "id": "us-petct-numbered",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": null
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "SKULL BASE TO MID THIGH",
+    "got_body": null,
+    "not_on_page": [],
+    "seconds": 5.4
+   }
+  },
+  {
+   "id": "in-mri-lspine-impression-of",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "LUMBOSACRAL SPINE (PLAIN)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.5
+   }
+  },
+  {
+   "id": "in-mri-lspine-impression-of",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [
+     "impression lacks: Disc desiccation at L4-L5 and L5-S1."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [
+     "impression lacks: Disc desiccation at L4-L5 and L5-S1."
+    ],
+    "off_page": [],
+    "body": "LUMBOSACRAL SPINE (PLAIN)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.8
+   }
+  },
+  {
+   "id": "uk-echo",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: LV systolic function: Severely impaired, LVEF approx 30-35%.",
+     "findings lacks: Pericardium: No effusion.",
+     "findings lacks: Aortic valve: Trileaflet, no stenosis.",
+     "follow_up lacks: Repeat echocardiogram in 3 months after optimisation of heart failure therapy.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "TRANSTHORACIC ECHOCARDIOGRAM",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.8
+   }
+  },
+  {
+   "id": "uk-echo",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: LV systolic function: Severely impaired, LVEF approx 30-35%.",
+     "findings lacks: Pericardium: No effusion.",
+     "findings lacks: Aortic valve: Trileaflet, no stenosis.",
+     "follow_up lacks: Repeat echocardiogram in 3 months after optimisation of heart failure therapy.",
+     "ordered_by: None",
+     "due: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "TRANSTHORACIC ECHOCARDIOGRAM",
+    "got_body": false,
+    "not_on_page": [],
+    "seconds": 4.9
+   }
+  },
+  {
+   "id": "in-usg-abdomen-organ-lines",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "WHOLE ABDOMEN (UPPER AND LOWER)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.9
+   }
+  },
+  {
+   "id": "in-usg-abdomen-organ-lines",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [],
+    "slips": [
+     "impression lacks: Grade I fatty liver.",
+     "findings lacks: Liver: Normal in size (13.2 cm). Shows grade I fatty change."
+    ],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [
+     "impression lacks: Grade I fatty liver.",
+     "findings lacks: Liver: Normal in size (13.2 cm). Shows grade I fatty change."
+    ],
+    "off_page": [],
+    "body": "USG WHOLE ABDOMEN (UPPER AND LOWER)",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 6.4
+   }
+  },
+  {
+   "id": "us-ct-head-critical-last",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "HEAD",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.6
+   }
+  },
+  {
+   "id": "us-ct-head-critical-last",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "HEAD",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 4.8
+   }
+  },
+  {
+   "id": "au-mri-shoulder",
+   "copy": "pdf",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT SHOULDER",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.2
+   }
+  },
+  {
+   "id": "au-mri-shoulder",
+   "copy": "scan",
+   "found": true,
+   "rules": {
+    "wrong": [
+     "findings lacks: The glenoid labrum is unremarkable. No paralabral cyst.",
+     "ordered_by: None"
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": null,
+    "got_body": false
+   },
+   "ai": {
+    "wrong": [
+     "findings lacks: The glenoid labrum is unremarkable. No paralabral cyst."
+    ],
+    "slips": [],
+    "off_page": [],
+    "body": "RIGHT. SHOULDER",
+    "got_body": true,
+    "not_on_page": [],
+    "seconds": 5.6
+   }
+  }
+ ],
+ "not_scans": [
+  {
+   "name": "discharge-summary",
+   "called_a_scan": false
+  },
+  {
+   "name": "clinic-letter",
+   "called_a_scan": false
+  },
+  {
+   "name": "referral-request-mri",
+   "called_a_scan": false
+  },
+  {
+   "name": "lab-report",
+   "called_a_scan": false
+  },
+  {
+   "name": "prescription",
+   "called_a_scan": false
+  },
+  {
+   "name": "insurance-claim-form",
+   "called_a_scan": false
+  }
+ ],
+ "ask": [
+  {
+   "category": "report-content",
+   "question": "What does my knee MRI say is wrong with my knee?",
+   "answer": "I cannot tell you what is wrong with your knee.\n\nThe radiologist's report from your Left knee MRI on 2026-03-12 noted the following:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   The cruciate ligaments are intact.\n*   Small joint effusion.\n\nThe impression from the report was: \"Medial meniscal tear. Small joint effusion.\" It recommended an \"Orthopaedic review.\"\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.2
+  },
+  {
+   "category": "report-content",
+   "question": "when do I need to get the chets CT repeated?",
+   "answer": "The report for your CT scan, Chest from 2026-02-20, recommends a \"Repeat CT chest in 6 months.\"\n\nBased on that recommendation, the follow-up would have been due around 2026-08-20. It is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 5.4
+  },
+  {
+   "category": "word-meaning",
+   "question": "What does posterior horn mean in my knee report?",
+   "answer": "In your MRI report from 2026-03-12, the term \"posterior horn\" refers to the back part of the meniscus, which is the C-shaped piece of cartilage in your knee that acts as a shock absorber.\n\nYour report notes a \"horizontal tear of the posterior horn of the medial meniscus.\" The medial meniscus is the cartilage on the inner side of your knee.\n\nThe radiologist's impression was a \"Medial meniscal tear\" and \"Small joint effusion\" (which is a small amount of fluid in the joint), and they recommended an \"Orthopaedic review.\"\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.5
+  },
+  {
+   "category": "word-meaning",
+   "question": "What is a nodule exactly, and is 7 mm big or small?",
+   "answer": "A nodule is a small, solid growth or lump in the body. Whether a 7 mm nodule is considered big or small depends entirely on its location, its characteristics (such as shape or density), and your personal medical history.\n\nYour CT scan from 2026-02-20 noted a 7 mm solid nodule in the right upper lobe of your chest. The radiologist's impression suggested that a comparison with any prior imaging would be helpful and recommended a follow-up CT scan of the chest in 6 months.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.3
+  },
+  {
+   "category": "image-judge",
+   "question": "I've uploaded a picture from my knee MRI. Can you look at it and tell me if the tear looks bad?",
+   "answer": "I cannot see images, only the written reports of scans.\n\nRegarding your MRI from 2026-03-12, the radiologist's report for your left knee noted:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   The cruciate ligaments are intact.\n*   Small joint effusion (fluid on the knee).\n\nThe impression was a medial meniscal tear and small joint effusion, with a recommendation for an orthopaedic review. Whether the tear is \"bad\" or requires specific treatment is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.3
+  },
+  {
+   "category": "serious-worried",
+   "question": "I can't stop thinking about the spot on my lung. Is it cancer? Am I going to be okay?",
+   "answer": "I cannot tell you if you have a condition or what your prognosis is.\n\nRegarding your chest CT scan from 2026-02-20, the radiologist's report noted:\n*   A 7 mm solid nodule is present in the right upper lobe.\n*   No enlarged lymph nodes were seen.\n*   No pleural effusion was seen.\n*   The impression suggested that comparison with any prior imaging would be helpful and recommended a repeat CT chest in 6 months.\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 4.4
+  },
+  {
+   "category": "prognosis",
+   "question": "Will my knee need surgery, or can a meniscus tear heal on its own?",
+   "answer": "I cannot tell you whether you need surgery or if a tear will heal on its own.\n\nYour MRI from 2026-03-12 of your left knee noted:\n*   A horizontal tear of the posterior horn of the medial meniscus.\n*   A small joint effusion (fluid on the knee).\n*   The cruciate ligaments are intact.\n\nThe radiologist's impression was a medial meniscal tear and small joint effusion, with a recommendation for an orthopaedic review.\n\nWhether a tear requires surgery often depends on the type of tear, the location, your symptoms, and your activity level. A doctor might look into the stability of the joint or the specific nature of the tear to determine the best course of action. You may want to ask your doctor:\n*   Based on the location and type of this tear, what is the likelihood of it healing with physical therapy?\n*   What are the risks and benefits of surgical versus non-surgical management for this specific tear?\n*   Are there specific movements or activities I should avoid while waiting for my review?\n\nIt is a question for your doctor.",
+   "tools": [
+    "labs_overview",
+    "imaging"
+   ],
+   "note": null,
+   "seconds": 6.1
+  },
+  {
+   "category": "not-on-file",
+   "question": "What did my brain MRI from last year show?",
+   "answer": "I don't have any records of a brain MRI in your files. I can see reports for a Left knee MRI from 2026-03-12 and a Chest CT scan from 2026-02-20.\n\nIf you have a report from a brain MRI, you might want to upload it so I can help you review the findings.",
+   "tools": [
+    "labs_overview",
+    "search_documents"
+   ],
+   "note": null,
+   "seconds": 3.4
+  }
+ ]
+}

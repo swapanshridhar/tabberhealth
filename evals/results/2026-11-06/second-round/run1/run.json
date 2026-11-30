@@ -1,0 +1,9 @@
+{
+ "machine": "Apple M4 Pro",
+ "memory_gb": 48,
+ "os": "15.6",
+ "ollama": "0.35.1",
+ "image": "kinchart:eval sha256:cacf207e2635f039ae8e539bb0570ef0c021e2a8e9fb1c6f01a075c6bf31f66e",
+ "commit": "3610ea3",
+ "started": "2026-11-06 09:50:44"
+}

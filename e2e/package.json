@@ -1,0 +1,17 @@
+{
+  "name": "tabberhealth-e2e",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Browser tests for TabberHealth. Not shipped in the image.",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "22.18.8",
+    "typescript": "7.0.2"
+  }
+}
