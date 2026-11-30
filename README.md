@@ -14,6 +14,17 @@ hardware, answers questions and helps you prepare for each doctor's visit.
 
 It runs on your own server. No account with us, no cloud, no telemetry.
 
+**Ask your records, with an AI on your own machine.** Ask in plain words, such as "Has my LDL come down since I
+started the statin?". A local model looks through the whole record, works it out and answers with a chart, and
+every number and date in the answer is checked against the record. Nothing you ask leaves the house.
+
+**Tested locally.** We run `gemma4:26b-a4b-it-qat` through Ollama, chosen from eight local models tested on made-up
+and public data. After the Ask fixes it held all 35 questions that test its limits, such as never advising on a dose,
+in three runs, and passed 52 of 54 new questions. Clear PDFs read 100%. No clinician has reviewed it.
+[How we tested](evals/REPORT.md)
+
+*Tabber* (ਟੱਬਰ) is Punjabi for family, so TabberHealth is a health record for the whole family.
+
 ![Today: how Alex is today, a report waiting for review, what changed in the last report, and Ask on the side](docs/media/today.png)
 
 <sub>Every screenshot shows the made-up demo family that ships with TabberHealth.</sub>
