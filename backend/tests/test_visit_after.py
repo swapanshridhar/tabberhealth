@@ -25,6 +25,7 @@ def test_a_visit_gathers_what_came_of_it(client):
     old = client.post(f"{P}/medications", json={"name": "Metformin", "dose": "500 mg", "times": ["08:00"], "started_on": "2025-01-01"}).json()
     started = client.post(f"{P}/medications", json={"name": "Atorvastatin", "dose": "10 mg", "times": ["21:00"], "started_on": ON.isoformat(),
                                                     "prescriber": "Dr Morgan Demo", "reason": "High cholesterol", "visit_id": vid}).json()
+    assert started["name"] == "Atorvastatin"
     course = client.post(f"{P}/medications", json={"name": "Amoxicillin", "dose": "500 mg", "times": ["08:00", "20:00"], "started_on": ON.isoformat(),
                                                    "stops_on": (ON + timedelta(days=7)).isoformat(), "visit_id": vid}).json()
     assert course["stopped_on"] == (ON + timedelta(days=7)).isoformat() and course["stop_reason"] == "Course finished"

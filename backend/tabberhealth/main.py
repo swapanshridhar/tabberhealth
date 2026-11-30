@@ -11,15 +11,14 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Redirect
 from fastapi.staticfiles import StaticFiles
 
 from . import __version__, logs
-from .config import get_settings
 from .api import (
     ask,
     care,
     connections,
     doctors,
     exercise,
-    mail,
     health,
+    mail,
     paperwork,
     people,
     phone,
@@ -31,6 +30,7 @@ from .api import (
     session,
     system,
 )
+from .config import get_settings
 
 WEB_DIST = Path(__file__).parent / "web"  # filled by the Docker build
 

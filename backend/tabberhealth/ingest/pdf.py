@@ -11,11 +11,11 @@ import threading
 from pathlib import Path
 
 import pypdfium2 as pdfium
+from pypdf import PdfReader
 
 # pdfium isn't thread-safe, and the web server answers on several threads: two pictures of a two-page PDF drawn at once,
 # or one drawn while the worker reads another, could bring the whole process down. Every use takes this, one at a time.
 PDFIUM = threading.RLock()
-from pypdf import PdfReader
 
 MIN_TEXT_CHARS = 40  # below this a page is treated as scanned
 

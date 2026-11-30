@@ -6,10 +6,10 @@ from __future__ import annotations
 import json
 import uuid
 
+from fake_sources import obs
 from sqlalchemy import select
 from test_api import setup_alex
 
-from fake_sources import obs
 from tabberhealth.ingest import pipeline, storage
 from tabberhealth.models import Connection, Document, Setting, Vital
 
