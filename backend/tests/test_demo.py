@@ -28,6 +28,7 @@ from tabberhealth.models import (
     Role,
     Visit,
     Vital,
+    Workout,
 )
 
 
@@ -120,6 +121,11 @@ def test_seed_demo(db, admin):
     others = [v.value for d, v in recovery.items() if d not in cramp_mornings]
     for d in cramp_mornings:
         assert recovery[d].value < min(others) and sleep[d].value < 6
+    workouts = db.scalars(select(Workout).where(Workout.person_id == alex.id, Workout.source == "whoop")).all()
+    assert len(workouts) > 50 and {w.kind for w in workouts} == {"walk", "cycle"}
+    assert not {w.day for w in workouts} & set(cramp_mornings)  # none the day after a broken night
+    assert all(w.day.weekday() == 6 for w in workouts if w.kind == "cycle")
+    assert all(w.strain and w.avg_hr and w.energy and len(w.zone_minutes) == 5 for w in workouts)
     wyze = readings("weight", "wyze")
     assert len(wyze) >= 20 and all(v.origin == "Wyze scale" for v in wyze.values())
     fat, muscle = readings("body_fat", "wyze"), readings("muscle_mass", "wyze")

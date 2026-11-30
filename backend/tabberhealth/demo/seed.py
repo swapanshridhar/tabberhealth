@@ -22,6 +22,7 @@ from datetime import date, datetime, time, timedelta
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from .. import exercise
 from ..ai.llm import LLMConfig
 from ..ingest import pdf, pipeline, storage
 from ..ingest.pipeline import Candidate, build_result, process_document
@@ -333,7 +334,8 @@ CRAMP_MORNINGS = {date(2026, 9, 13), date(2026, 9, 27), date(2026, 10, 10), date
 def _alex_wearables(db: Session, pid, today: date) -> None:
     """Three months from a Whoop and a Wyze scale. Each night's sleep and the next morning's recovery
     come in as Whoop's daily figures; the mornings after the journal's calf cramps are short, broken
-    nights with low recovery. Each weigh-in in that time also brings the scale's body composition."""
+    nights with low recovery. The Whoop also brings the evening walks the journal started in July, and
+    a Sunday ride. Each weigh-in in that time also brings the scale's body composition."""
     rng = random.Random(23)  # its own, so the rest of the demo stays the same
     for back in range(WHOOP_DAYS, 0, -1):
         day = today - timedelta(days=back)
@@ -352,6 +354,20 @@ def _alex_wearables(db: Session, pid, today: date) -> None:
         for metric, (value, unit, digits) in figures.items():
             db.add(Vital(person_id=pid, metric=metric, value=round(value, digits), unit=unit, at=on_day(day),
                          source="whoop", origin="Whoop"))
+        sunday = day.weekday() == 6
+        if not poor and (sunday or rng.random() < 0.7):
+            minutes = round(rng.uniform(45, 70)) if sunday else round(rng.uniform(25, 40))
+            began = _at(day, 8 if sunday else 19, 30)
+            exercise.add_imported(db, pid, source="whoop", external_id=f"demo-{day.isoformat()}", started_at=began,
+                                  kind="cycle" if sunday else "walk", day=day, minutes=minutes,
+                                  distance=round(minutes * (0.33 if sunday else 0.09), 1), distance_unit="km",
+                                  activity="Cycling" if sunday else "Walking",
+                                  strain=round(rng.uniform(9, 12.5) if sunday else rng.uniform(4, 7), 1),
+                                  avg_hr=round(rng.gauss(132, 5) if sunday else rng.gauss(104, 4)),
+                                  max_hr=round(rng.gauss(158, 5) if sunday else rng.gauss(121, 4)),
+                                  energy=round(minutes * (9.5 if sunday else 4.6)),
+                                  zone_minutes=[round(minutes * z) for z in ((0.1, 0.25, 0.4, 0.2, 0.05) if sunday
+                                                                               else (0.45, 0.45, 0.1, 0, 0))])
     start = today - timedelta(days=182)
     for k in range(0, 182, 4):  # the same mornings as the weigh-ins in _alex_life
         if k < 182 - WYZE_DAYS:
