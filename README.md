@@ -8,7 +8,7 @@
 
 <p align="center">
   Named after <i>tabbar</i>, the Punjabi word for family: ਟੱਬਰ in Punjabi, टब्बर in Hindi.<br>
-  Say it <i>TAB-ber health</i> <a href="https://swapanshridhar.github.io/tabberhealth/#say" title="Hear how to say it">🔊</a>
+  Say it <i>TAB-ber health</i>. <a href="https://swapanshridhar.github.io/tabberhealth/#say" title="Opens a page that says the name aloud">Hear it 🔊</a>
 </p>
 
 <p align="center">
