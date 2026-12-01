@@ -22,3 +22,6 @@ inbox/
 secret.key
 
 .DS_Store
+
+# fetched from the release when Pages deploys
+site/walkthrough.mp4

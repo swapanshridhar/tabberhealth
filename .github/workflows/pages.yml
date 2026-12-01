@@ -1,4 +1,5 @@
-# Publish site/ (how to say the name, for now) to GitHub Pages when it changes on main.
+# Publish site/ (how to say the name, and the walkthrough) to GitHub Pages when it changes on main.
+# The walkthrough video lives on a release, not in git; it's fetched into the site here so it plays as video/mp4.
 # Pages is set once: Settings → Pages → Source: GitHub Actions.
 name: pages
 on:
@@ -18,6 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - name: Fetch the walkthrough video from its release
+        run: curl -fsSL -o site/walkthrough.mp4 "$VIDEO"
+        env:
+          VIDEO: https://github.com/swapanshridhar/tabberhealth/releases/download/v0.2.0/tabberhealth-walkthrough.mp4
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa  # v3.0.1
         with: { path: site }
   deploy:

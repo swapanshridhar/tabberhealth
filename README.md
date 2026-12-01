@@ -35,6 +35,10 @@ and public data. After the Ask fixes it held all 35 questions that test its limi
 in three runs, and passed 52 of 54 new questions. Clear PDFs read 100%. No clinician has reviewed it.
 [How we tested](evals/REPORT.md)
 
+<p align="center">
+  <a href="https://swapanshridhar.github.io/tabberhealth/walkthrough.html"><img src="docs/media/walkthrough.jpg" alt="Watch the walkthrough, 3 minutes 47: installing TabberHealth, setting it up, and every feature, with the made-up demo family" width="720"></a>
+</p>
+
 ![Today: how Alex is today, a report waiting for review, what changed in the last report, and Ask on the side](docs/media/today.png)
 
 <sub>Every screenshot shows the made-up demo family that ships with TabberHealth.</sub>

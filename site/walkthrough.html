@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabberHealth walkthrough</title>
+<meta name="description" content="A 3:47 walkthrough of TabberHealth: installing it, setting it up, and every feature, with the made-up demo family.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --bg: #F7F4FD; --ink: #1F1633; --muted: #5B5370; --violet: #6D3FC4; --card: #FFFFFF; --ring: #E4DCF6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16121F; --ink: #F2EEFA; --muted: #B5ACC8; --violet: #A98BF0; --card: #211B2E; --ring: #3A3150; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; padding: 24px 16px; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  header img { width: 40px; height: 40px; }
+  h1 { font-size: 26px; margin: 0; }
+  video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 14px; border: 1px solid var(--ring); background: #000; }
+  p { color: var(--muted); line-height: 1.55; margin: 14px 0 0; }
+  a { color: var(--violet); }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="logo.svg" alt=""><h1>TabberHealth walkthrough</h1></header>
+  <video controls preload="metadata" poster="walkthrough-poster.jpg" src="walkthrough.mp4"></video>
+  <p>Installing it, setting it up, and every feature, in 3:47. Every screen is the made-up demo family that ships with
+    TabberHealth, and the answers come from a local model in Ollama. The narration is the author's own voice, made with ElevenLabs.</p>
+  <p><a href="https://github.com/swapanshridhar/tabberhealth">TabberHealth on GitHub</a> ·
+    <a href="https://github.com/swapanshridhar/tabberhealth/releases/download/v0.2.0/tabberhealth-walkthrough.mp4">Download the video</a></p>
+</main>
+</body>
+</html>
